@@ -1,42 +1,96 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { RefreshCw, Sun, Moon, Landmark, AlertCircle } from 'lucide-react';
-import IndexCardsGrid from './components/IndexCardsGrid.jsx';
-import IndexOverviewPanel from './components/IndexOverviewPanel.jsx';
-import StockTable from './components/StockTable.jsx';
-import StockDetailDrawer from './components/StockDetailDrawer.jsx';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Landmark,
+  HelpCircle,
+  RefreshCw,
+  Moon,
+  Sun,
+  AlertCircle
+} from 'lucide-react';
+import IndexTabs from './components/IndexTabs.jsx';
+import IndexSummarySection from './components/IndexSummarySection.jsx';
+import CompaniesSection from './components/CompaniesSection.jsx';
+import CompanySidePanel from './components/CompanySidePanel.jsx';
+import WhatIsIndexModal from './components/WhatIsIndexModal.jsx';
+import {
+  fetchUkIndices,
+  fetchIndexConstituents,
+  clearServerCache,
+  loadFollowing,
+  saveFollowing,
+  PERIODS
+} from './lib/market-data.js';
+
+const VALID_INDICES = new Set(['FTSE100', 'FTSE250', 'FTSE350', 'FTSESMALL', 'FTSEALL', 'FTSEAIM']);
+const VALID_PERIODS = new Set(PERIODS.map((p) => p.id));
+const VALID_FILTERS = new Set(['biggest', 'rising', 'falling', 'following']);
+
+function readInitialUrlState() {
+  if (typeof window === 'undefined') {
+    return { indexId: 'FTSE100', periodId: '3m', filter: 'biggest' };
+  }
+  const params = new URLSearchParams(window.location.search);
+  const rawIdx = (params.get('index') || '').toUpperCase();
+  const rawPeriod = (params.get('period') || '').toLowerCase();
+  const rawFilter = (params.get('filter') || '').toLowerCase();
+
+  return {
+    indexId: VALID_INDICES.has(rawIdx) ? rawIdx : 'FTSE100',
+    periodId: VALID_PERIODS.has(rawPeriod) ? rawPeriod : '3m',
+    filter: VALID_FILTERS.has(rawFilter) ? rawFilter : 'biggest'
+  };
+}
 
 export default function App() {
-  const [theme, setTheme] = useState('dark');
-  const [unitMode, setUnitMode] = useState('native'); // 'native' (GBp pence) | 'GBP' (£)
+  const initial = useMemo(() => readInitialUrlState(), []);
+
+  const [darkMode, setDarkMode] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
+
   const [indices, setIndices] = useState([]);
   const [indicesLoading, setIndicesLoading] = useState(true);
-  const [selectedIndexId, setSelectedIndexId] = useState('FTSE100');
+
+  const [selectedIndexId, setSelectedIndexId] = useState(initial.indexId);
+  const [periodId, setPeriodId] = useState(initial.periodId);
+  const [activeFilter, setActiveFilter] = useState(initial.filter);
+  const [selectedSector, setSelectedSector] = useState('ALL');
+
   const [constituentData, setConstituentData] = useState(null);
   const [constituentsLoading, setConstituentsLoading] = useState(true);
-  const [selectedSector, setSelectedSector] = useState('ALL');
-  const [selectedStock, setSelectedStock] = useState(null);
+
+  const [followingList, setFollowingList] = useState(() => loadFollowing());
+  const [selectedCompany, setSelectedCompany] = useState(null);
+
   const [refreshing, setRefreshing] = useState(false);
-  const [lastUpdated, setLastUpdated] = useState(null);
   const [error, setError] = useState(null);
 
-  // Client-side cache by indexId so switching back and forth is instantaneous
   const cacheRef = useRef(new Map());
 
+  const followingSet = useMemo(() => new Set(followingList), [followingList]);
+
+  // Apply .dark class to <html> cleanly (default is warm paper light mode)
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-  }, [theme]);
+    document.documentElement.classList.toggle('dark', darkMode);
+  }, [darkMode]);
+
+  // Keep URL query params in sync so views can be shared
+  useEffect(() => {
+    const params = new URLSearchParams();
+    params.set('index', selectedIndexId);
+    params.set('period', periodId);
+    params.set('filter', activeFilter);
+    const nextUrl = `${window.location.pathname}?${params.toString()}`;
+    window.history.replaceState(null, '', nextUrl);
+  }, [selectedIndexId, periodId, activeFilter]);
 
   const loadIndices = useCallback(async (forceRefresh = false) => {
     setIndicesLoading(true);
     setError(null);
     try {
-      const res = await fetch(`/api/indices${forceRefresh ? '?refresh=1' : ''}`);
-      if (!res.ok) throw new Error(`Failed to fetch UK indices (HTTP ${res.status})`);
-      const json = await res.json();
+      const json = await fetchUkIndices({ forceRefresh });
       setIndices(json.indices || []);
-      setLastUpdated(json.updatedAt || new Date().toISOString());
     } catch (err) {
-      setError(err.message || 'Unable to load UK stock market indices');
+      setError(err.message || 'Unable to load UK market indices right now.');
     } finally {
       setIndicesLoading(false);
     }
@@ -52,16 +106,11 @@ export default function App() {
     setConstituentsLoading(true);
     setError(null);
     try {
-      const params = new URLSearchParams({ index: indexId });
-      if (forceRefresh) params.set('refresh', '1');
-      const res = await fetch(`/api/constituents?${params}`);
-      if (!res.ok) throw new Error(`Failed to load ${indexId} constituents (HTTP ${res.status})`);
-      const json = await res.json();
+      const json = await fetchIndexConstituents(indexId, { forceRefresh });
       cacheRef.current.set(indexId, json);
       setConstituentData(json);
-      setLastUpdated(json.updatedAt || new Date().toISOString());
     } catch (err) {
-      setError(err.message || 'Unable to load constituent stocks');
+      setError(err.message || 'Unable to load companies for this index right now.');
     } finally {
       setConstituentsLoading(false);
     }
@@ -72,138 +121,172 @@ export default function App() {
   }, [loadIndices]);
 
   useEffect(() => {
-    setSelectedSector('ALL');
     loadConstituents(selectedIndexId, false);
   }, [selectedIndexId, loadConstituents]);
 
-  async function handleRefreshAll() {
+  function handleSelectIndex(nextIndexId) {
+    if (nextIndexId === selectedIndexId) return;
+    setSelectedIndexId(nextIndexId);
+    setActiveFilter('biggest'); // Section 6: Selecting resets list filter to "Biggest"
+    setSelectedSector('ALL');
+  }
+
+  function handleToggleFollow(symbol) {
+    setFollowingList((prev) => {
+      const exists = prev.includes(symbol);
+      const next = exists ? prev.filter((s) => s !== symbol) : [...prev, symbol];
+      saveFollowing(next);
+      return next;
+    });
+  }
+
+  async function handleRefresh() {
     setRefreshing(true);
     cacheRef.current.clear();
     try {
-      await fetch('/api/cache-clear', { method: 'POST' }).catch(() => {});
+      await clearServerCache();
       await Promise.all([loadIndices(true), loadConstituents(selectedIndexId, true)]);
     } finally {
       setRefreshing(false);
     }
   }
 
-  function handleSelectStockBySymbol(symbol) {
-    const match = constituentData?.stocks?.find((s) => s.symbol === symbol);
-    if (match) setSelectedStock(match);
-  }
-
   const activeIndexMeta =
     indices.find((i) => i.id === selectedIndexId) || constituentData?.index || null;
-
-  const marketState = activeIndexMeta?.marketState || 'CLOSED';
-  const isMarketOpen = marketState === 'REGULAR';
+  const activeIndexName = activeIndexMeta?.name || 'FTSE 100';
+  const isMarketOpen = activeIndexMeta?.marketState === 'REGULAR';
 
   return (
-    <div className="app-shell">
-      <header className="topbar">
-        <div className="topbar-inner">
-          <div className="brand">
-            <div className="brand-mark">
-              <Landmark size={20} />
-            </div>
-            <div>
-              <h1>UK Stock Market Terminal</h1>
-              <span className="brand-sub">London Stock Exchange · Indices, Market Cap &amp; 3-Month Prices</span>
-            </div>
+    <div className="page-shell">
+      {/* Header */}
+      <header className="site-header">
+        <div className="site-header-inner">
+          <div className="brand-lockup min-w-0">
+            <span className="brand-logo" aria-hidden="true">
+              <Landmark size={18} className="shrink-0" />
+            </span>
+            <span className="brand-name truncate">UK Markets Made Simple</span>
           </div>
 
-          <div className="topbar-actions">
-            <div className={`market-pill ${isMarketOpen ? 'open' : 'closed'}`}>
-              <span className="status-dot" />
-              <span>LSE {isMarketOpen ? 'Live' : 'Closed / Delayed'}</span>
-            </div>
+          <div className="header-right">
+            <button
+              type="button"
+              className="guide-pill-btn"
+              onClick={() => setShowGuide(true)}
+            >
+              <HelpCircle size={15} className="shrink-0" aria-hidden="true" />
+              <span className="hide-xs">What is an index?</span>
+            </button>
 
-            {lastUpdated && (
-              <span className="updated-label mono muted">
-                Updated {new Date(lastUpdated).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
-              </span>
-            )}
+            <div className={`status-pill ${isMarketOpen ? 'is-open' : ''}`}>
+              <span className="status-dot" aria-hidden="true" />
+              <span>{isMarketOpen ? 'Market open · live' : 'Market closed · delayed'}</span>
+            </div>
 
             <button
               type="button"
-              className="action-btn"
-              onClick={handleRefreshAll}
+              className="round-icon-btn"
+              onClick={handleRefresh}
               disabled={refreshing}
-              title="Refresh live quotes & 3-month histories"
+              title="Refresh latest prices"
+              aria-label="Refresh latest prices"
             >
-              <RefreshCw size={15} className={refreshing ? 'spin' : ''} />
-              <span>{refreshing ? 'Refreshing...' : 'Refresh'}</span>
+              <RefreshCw size={16} className={`shrink-0 ${refreshing ? 'spin' : ''}`} />
             </button>
 
             <button
               type="button"
-              className="icon-btn"
-              onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-              title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+              className="round-icon-btn"
+              onClick={() => setDarkMode((d) => !d)}
+              title={darkMode ? 'Switch to warm light theme' : 'Switch to dark theme'}
               aria-label="Toggle colour theme"
             >
-              {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+              {darkMode ? (
+                <Sun size={16} className="shrink-0" />
+              ) : (
+                <Moon size={16} className="shrink-0" />
+              )}
             </button>
           </div>
         </div>
       </header>
 
-      <main className="main-container">
+      {/* Main Content */}
+      <main className="page-main">
+        {/* Hero Title + Index Tabs */}
+        <section className="hero-section">
+          <h1>How is the UK market doing?</h1>
+          <p className="hero-subtitle">
+            London Stock Exchange indices and shares, explained in plain English. Pick an index
+            below to see the companies inside it.
+          </p>
+
+          <IndexTabs
+            indices={indices}
+            selectedIndexId={selectedIndexId}
+            onSelectIndex={handleSelectIndex}
+            loading={indicesLoading}
+          />
+        </section>
+
         {error && (
-          <div className="error-banner" role="alert">
-            <AlertCircle size={18} />
+          <div className="error-alert" role="alert">
+            <AlertCircle size={18} className="shrink-0" />
             <span>{error}</span>
           </div>
         )}
 
-        <IndexCardsGrid
-          indices={indices}
-          selectedIndexId={selectedIndexId}
-          onSelectIndex={setSelectedIndexId}
-          loading={indicesLoading}
-        />
-
-        <IndexOverviewPanel
-          data={constituentData}
-          loading={constituentsLoading}
-          selectedSector={selectedSector}
-          onSelectSector={setSelectedSector}
-          onSelectStockBySymbol={handleSelectStockBySymbol}
-        />
-
-        <StockTable
+        {/* Index Panel (2/3) + Daily Highlights (1/3) */}
+        <IndexSummarySection
           indexMeta={activeIndexMeta}
+          constituentData={constituentData}
+          periodId={periodId}
+          onSelectPeriod={setPeriodId}
+          onSelectCompany={setSelectedCompany}
+          loading={constituentsLoading}
+        />
+
+        {/* Companies List */}
+        <CompaniesSection
+          indexName={activeIndexName}
           stocks={constituentData?.stocks || []}
           sectorBreakdown={constituentData?.sectorBreakdown || []}
+          activeFilter={activeFilter}
+          onChangeFilter={setActiveFilter}
           selectedSector={selectedSector}
           onSelectSector={setSelectedSector}
-          unitMode={unitMode}
-          onToggleUnitMode={setUnitMode}
-          onSelectStock={setSelectedStock}
-          selectedStockSymbol={selectedStock?.symbol || null}
+          followingSet={followingSet}
+          onToggleFollow={handleToggleFollow}
+          onSelectCompany={setSelectedCompany}
+          selectedSymbol={selectedCompany?.symbol || null}
           loading={constituentsLoading}
         />
       </main>
 
-      <footer className="app-footer">
-        <div className="footer-inner">
-          <span>
-            UK Stock Market Terminal — Live LSE quotes, market capitalisations &amp; 3-month daily histories via Yahoo Finance.
-          </span>
-          <span className="muted">
-            Share prices on LSE are natively quoted in British pence (GBp); toggle GBP (£) in the toolbar anytime.
-          </span>
+      {/* Footer Disclaimer */}
+      <footer className="site-footer">
+        <div className="site-footer-inner">
+          <p>
+            Live and delayed London Stock Exchange market data provided via Yahoo Finance for
+            general information only — <strong>not financial advice</strong>. Share values can go
+            down as well as up.
+          </p>
         </div>
       </footer>
 
-      {selectedStock && (
-        <StockDetailDrawer
-          stock={selectedStock}
-          parentIndex={activeIndexMeta}
-          unitMode={unitMode}
-          onClose={() => setSelectedStock(null)}
+      {/* Side Sheet for Company Details */}
+      {selectedCompany && (
+        <CompanySidePanel
+          company={selectedCompany}
+          indexName={activeIndexName}
+          isFollowed={followingSet.has(selectedCompany.symbol)}
+          onToggleFollow={handleToggleFollow}
+          onClose={() => setSelectedCompany(null)}
         />
       )}
+
+      {/* First-Time Visitor Explainer Modal */}
+      {showGuide && <WhatIsIndexModal onClose={() => setShowGuide(false)} />}
     </div>
   );
 }

@@ -30,7 +30,7 @@ export default function Sparkline({
   const stepX = width / (values.length - 1);
 
   const isUp = positive != null ? positive : values[values.length - 1] >= values[0];
-  const color = isUp ? 'var(--up)' : 'var(--down)';
+  const color = isUp ? 'var(--gain)' : 'var(--loss)';
 
   const coords = values.map((v, i) => {
     const x = i * stepX;
@@ -66,7 +66,7 @@ export default function Sparkline({
         x2={width}
         y1={startY}
         y2={startY}
-        stroke="var(--border-strong)"
+        stroke="var(--border)"
         strokeWidth="0.75"
         strokeDasharray="2 2"
       />
