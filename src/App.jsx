@@ -52,9 +52,9 @@ export default function App() {
     setConstituentsLoading(true);
     setError(null);
     try {
-      const res = await fetch(
-        `/api/indices/${encodeURIComponent(indexId)}/constituents${forceRefresh ? '?refresh=1' : ''}`
-      );
+      const params = new URLSearchParams({ index: indexId });
+      if (forceRefresh) params.set('refresh', '1');
+      const res = await fetch(`/api/constituents?${params}`);
       if (!res.ok) throw new Error(`Failed to load ${indexId} constituents (HTTP ${res.status})`);
       const json = await res.json();
       cacheRef.current.set(indexId, json);
@@ -80,7 +80,7 @@ export default function App() {
     setRefreshing(true);
     cacheRef.current.clear();
     try {
-      await fetch('/api/cache/clear', { method: 'POST' }).catch(() => {});
+      await fetch('/api/cache-clear', { method: 'POST' }).catch(() => {});
       await Promise.all([loadIndices(true), loadConstituents(selectedIndexId, true)]);
     } finally {
       setRefreshing(false);

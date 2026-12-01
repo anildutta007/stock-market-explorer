@@ -115,9 +115,9 @@ export default function StockDetailDrawer({
       setLoading(true);
       setError(null);
       try {
-        const params = new URLSearchParams({ range });
+        const params = new URLSearchParams({ symbol: stock.symbol, range });
         if (parentIndex?.symbol) params.set('compare', parentIndex.symbol);
-        const res = await fetch(`/api/stocks/${encodeURIComponent(stock.symbol)}/history?${params}`);
+        const res = await fetch(`/api/stock-history?${params}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
         if (!cancelled) setDetail(json);

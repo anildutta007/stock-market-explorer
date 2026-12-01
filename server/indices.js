@@ -1,18 +1,10 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DATA_PATH = path.resolve(__dirname, './data/constituents.json');
-
-let cachedData = null;
+const require = createRequire(import.meta.url);
+const constituentsData = require('./data/constituents.json');
 
 export function loadConstituentsData() {
-  if (!cachedData) {
-    const raw = fs.readFileSync(DATA_PATH, 'utf-8');
-    cachedData = JSON.parse(raw);
-  }
-  return cachedData;
+  return constituentsData;
 }
 
 export const UK_INDICES = [
