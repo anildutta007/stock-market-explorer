@@ -1,0 +1,3415 @@
+{
+  "updatedAt": "2026-12-01T18:21:58.928Z",
+  "indices": {
+    "FTSE100": [
+      {
+        "name": "3i",
+        "epic": "III",
+        "symbol": "III.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "3I GROUP PLC ORD 73 19/22P"
+      },
+      {
+        "name": "Aberdeen Group",
+        "epic": "ABDN",
+        "symbol": "ABDN.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "ABERDEEN GROUP PLC ORD 13 61/63"
+      },
+      {
+        "name": "Admiral Group",
+        "epic": "ADM",
+        "symbol": "ADM.L",
+        "sector": "Non-life Insurance",
+        "yahooName": "ADMIRAL GROUP PLC ORD 0.1P"
+      },
+      {
+        "name": "Airtel Africa",
+        "epic": "AAF",
+        "symbol": "AAF.L",
+        "sector": "Telecommunications Service Providers",
+        "yahooName": "AIRTEL AFRICA PLC ORD USD0.50"
+      },
+      {
+        "name": "Alliance Witan",
+        "epic": "ALW",
+        "symbol": "ALW.L",
+        "sector": "Closed End Investments",
+        "yahooName": "ALLIANCE WITAN PLC ORD 2.5P"
+      },
+      {
+        "name": "Anglo American plc",
+        "epic": "AAL",
+        "symbol": "AAL.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "ANGLO AMERICAN PLC ORD USD0.623"
+      },
+      {
+        "name": "Antofagasta plc",
+        "epic": "ANTO",
+        "symbol": "ANTO.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "ANTOFAGASTA PLC ORD 5P"
+      },
+      {
+        "name": "Associated British Foods",
+        "epic": "ABF",
+        "symbol": "ABF.L",
+        "sector": "Food Producers",
+        "yahooName": "ASSOCIATED BRITISH FOODS PLC OR"
+      },
+      {
+        "name": "AstraZeneca",
+        "epic": "AZN",
+        "symbol": "AZN.L",
+        "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
+        "yahooName": "ASTRAZENECA PLC ORD SHS $0.25"
+      },
+      {
+        "name": "Autotrader Group",
+        "epic": "AUTO",
+        "symbol": "AUTO.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "AUTOTRADER GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Aviva",
+        "epic": "AV",
+        "symbol": "AV.L",
+        "sector": "Life Insurance",
+        "yahooName": "AVIVA PLC ORD 32 17/19P"
+      },
+      {
+        "name": "Babcock International",
+        "epic": "BAB",
+        "symbol": "BAB.L",
+        "sector": "Aerospace and Defense",
+        "yahooName": "BABCOCK INTERNATIONAL GROUP PLC"
+      },
+      {
+        "name": "BAE Systems",
+        "epic": "BA",
+        "symbol": "BA.L",
+        "sector": "Aerospace and Defense",
+        "yahooName": "BAE SYSTEMS PLC ORD 2.5P"
+      },
+      {
+        "name": "Balfour Beatty",
+        "epic": "BBY",
+        "symbol": "BBY.L",
+        "sector": "Construction and Materials",
+        "yahooName": "BALFOUR BEATTY PLC ORD 50P"
+      },
+      {
+        "name": "Barclays",
+        "epic": "BARC",
+        "symbol": "BARC.L",
+        "sector": "Banks",
+        "yahooName": "BARCLAYS PLC ORD 25P"
+      },
+      {
+        "name": "Barratt Redrow",
+        "epic": "BTRW",
+        "symbol": "BTRW.L",
+        "sector": "Household Goods and Home Construction",
+        "yahooName": "BARRATT REDROW PLC ORD 10P"
+      },
+      {
+        "name": "BP",
+        "epic": "BP",
+        "symbol": "BP.L",
+        "sector": "Non-Renewable Energy",
+        "yahooName": "BP PLC $0.25"
+      },
+      {
+        "name": "British American Tobacco",
+        "epic": "BATS",
+        "symbol": "BATS.L",
+        "sector": "Tobacco",
+        "yahooName": "BRITISH AMERICAN TOBACCO PLC OR"
+      },
+      {
+        "name": "British Land",
+        "epic": "BLND",
+        "symbol": "BLND.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "BRITISH LAND COMPANY PLC ORD 25"
+      },
+      {
+        "name": "BT Group",
+        "epic": "BT.A",
+        "symbol": "BT-A.L",
+        "sector": "Telecommunications Service Providers",
+        "yahooName": "BT GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Bunzl",
+        "epic": "BNZL",
+        "symbol": "BNZL.L",
+        "sector": "General Industrials",
+        "yahooName": "BUNZL PLC ORD 32 1/7P"
+      },
+      {
+        "name": "Burberry Group",
+        "epic": "BRBY",
+        "symbol": "BRBY.L",
+        "sector": "Personal Goods",
+        "yahooName": "BURBERRY GROUP PLC ORD 0.05P"
+      },
+      {
+        "name": "Centrica",
+        "epic": "CNA",
+        "symbol": "CNA.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "CENTRICA PLC ORD 6 14/81P"
+      },
+      {
+        "name": "Coca-Cola Europacific Partners",
+        "epic": "CCEP",
+        "symbol": "CCEP.L",
+        "sector": "Beverages",
+        "yahooName": "COCA-COLA EUROPACIFIC PARTNERS "
+      },
+      {
+        "name": "Coca-Cola HBC",
+        "epic": "CCH",
+        "symbol": "CCH.L",
+        "sector": "Beverages",
+        "yahooName": "COCA-COLA HBC AG ORD CHF6.70 (C"
+      },
+      {
+        "name": "Compass Group",
+        "epic": "CPG",
+        "symbol": "CPG.L",
+        "sector": "Consumer Services",
+        "yahooName": "COMPASS GROUP PLC ORD 11 1/20P"
+      },
+      {
+        "name": "Computacenter",
+        "epic": "CCC",
+        "symbol": "CCC.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "COMPUTACENTER PLC ORD 7 5/9P"
+      },
+      {
+        "name": "Convatec",
+        "epic": "CTEC",
+        "symbol": "CTEC.L",
+        "sector": "Medical Equipment and Services",
+        "yahooName": "CONVATEC GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Croda International",
+        "epic": "CRDA",
+        "symbol": "CRDA.L",
+        "sector": "Chemicals",
+        "yahooName": "CRODA INTERNATIONAL PLC ORD 10."
+      },
+      {
+        "name": "DCC Energy",
+        "epic": "DCC",
+        "symbol": "DCC.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "DCC ENERGY PLC ORD EUR0.25 (CDI"
+      },
+      {
+        "name": "Diageo",
+        "epic": "DGE",
+        "symbol": "DGE.L",
+        "sector": "Beverages",
+        "yahooName": "DIAGEO PLC ORD 28 101/108P"
+      },
+      {
+        "name": "Diploma",
+        "epic": "DPLM",
+        "symbol": "DPLM.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "DIPLOMA PLC ORD 5P"
+      },
+      {
+        "name": "EasyJet",
+        "epic": "EZJ",
+        "symbol": "EZJ.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "EASYJET PLC ORD 27 2/7P"
+      },
+      {
+        "name": "Endeavour Mining",
+        "epic": "EDV",
+        "symbol": "EDV.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "ENDEAVOUR MINING PLC ORD USD0.0"
+      },
+      {
+        "name": "Experian",
+        "epic": "EXPN",
+        "symbol": "EXPN.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "EXPERIAN PLC ORD USD0.10"
+      },
+      {
+        "name": "F & C Investment Trust",
+        "epic": "FCIT",
+        "symbol": "FCIT.L",
+        "sector": "Closed End Investments",
+        "yahooName": "F&C INVESTMENT TRUST PLC ORD 6."
+      },
+      {
+        "name": "Fresnillo plc",
+        "epic": "FRES",
+        "symbol": "FRES.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "FRESNILLO PLC ORD USD0.50"
+      },
+      {
+        "name": "Games Workshop",
+        "epic": "GAW",
+        "symbol": "GAW.L",
+        "sector": "Leisure Goods",
+        "yahooName": "GAMES WORKSHOP GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Glencore",
+        "epic": "GLEN",
+        "symbol": "GLEN.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "GLENCORE PLC ORD USD0.01"
+      },
+      {
+        "name": "GSK plc",
+        "epic": "GSK",
+        "symbol": "GSK.L",
+        "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
+        "yahooName": "GSK PLC ORD 31 1/4P"
+      },
+      {
+        "name": "Haleon",
+        "epic": "HLN",
+        "symbol": "HLN.L",
+        "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
+        "yahooName": "HALEON PLC ORD GBP0.01"
+      },
+      {
+        "name": "Halma plc",
+        "epic": "HLMA",
+        "symbol": "HLMA.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "HALMA PLC ORD 10P"
+      },
+      {
+        "name": "Hiscox",
+        "epic": "HSX",
+        "symbol": "HSX.L",
+        "sector": "Non-life Insurance",
+        "yahooName": "HISCOX LTD ORD 6.5P (DI)"
+      },
+      {
+        "name": "Howdens Joinery",
+        "epic": "HWDN",
+        "symbol": "HWDN.L",
+        "sector": "Retailers",
+        "yahooName": "HOWDEN JOINERY GROUP PLC ORD 10"
+      },
+      {
+        "name": "HSBC",
+        "epic": "HSBA",
+        "symbol": "HSBA.L",
+        "sector": "Banks",
+        "yahooName": "HSBC HOLDINGS PLC ORD $0.50 (UK"
+      },
+      {
+        "name": "ICG",
+        "epic": "ICG",
+        "symbol": "ICG.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "ICG PLC ORD 26 1/4P"
+      },
+      {
+        "name": "IG Group",
+        "epic": "IGG",
+        "symbol": "IGG.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "IG GROUP HOLDINGS PLC ORD 0.005"
+      },
+      {
+        "name": "IHG Hotels & Resorts",
+        "epic": "IHG",
+        "symbol": "IHG.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "INTERCONTINENTAL HOTELS GROUP P"
+      },
+      {
+        "name": "IMI",
+        "epic": "IMI",
+        "symbol": "IMI.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "IMI PLC ORD 28 4/7P"
+      },
+      {
+        "name": "Imperial Brands",
+        "epic": "IMB",
+        "symbol": "IMB.L",
+        "sector": "Tobacco",
+        "yahooName": "IMPERIAL BRANDS PLC ORD 10P"
+      },
+      {
+        "name": "Informa",
+        "epic": "INF",
+        "symbol": "INF.L",
+        "sector": "Media",
+        "yahooName": "INFORMA PLC ORD 0.1P"
+      },
+      {
+        "name": "International Airlines Group",
+        "epic": "IAG",
+        "symbol": "IAG.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "INTERNATIONAL CONSOLIDATED AIRL"
+      },
+      {
+        "name": "Intertek",
+        "epic": "ITRK",
+        "symbol": "ITRK.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "INTERTEK GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Investec",
+        "epic": "INVP",
+        "symbol": "INVP.L",
+        "sector": "Banks",
+        "yahooName": "INVESTEC PLC ORD GBP0.0002"
+      },
+      {
+        "name": "Ithaca Energy",
+        "epic": "ITH",
+        "symbol": "ITH.L",
+        "sector": "Non-Renewable Energy",
+        "yahooName": "ITHACA ENERGY PLC ORD 1P"
+      },
+      {
+        "name": "JD Sports",
+        "epic": "JD",
+        "symbol": "JD.L",
+        "sector": "Retailers",
+        "yahooName": "JD SPORTS FASHION PLC ORD 0.05P"
+      },
+      {
+        "name": "Lion Finance Group",
+        "epic": "BGEO",
+        "symbol": "BGEO.L",
+        "sector": "Banks",
+        "yahooName": "LION FINANCE GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Kingfisher plc",
+        "epic": "KGF",
+        "symbol": "KGF.L",
+        "sector": "Retailers",
+        "yahooName": "KINGFISHER PLC ORD 15 5/7P"
+      },
+      {
+        "name": "Land Securities",
+        "epic": "LAND",
+        "symbol": "LAND.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "LAND SECURITIES GROUP PLC ORD 1"
+      },
+      {
+        "name": "Legal & General",
+        "epic": "LGEN",
+        "symbol": "LGEN.L",
+        "sector": "Life Insurance",
+        "yahooName": "LEGAL & GENERAL GROUP PLC ORD 2"
+      },
+      {
+        "name": "Lloyds Banking Group",
+        "epic": "LLOY",
+        "symbol": "LLOY.L",
+        "sector": "Banks",
+        "yahooName": "LLOYDS BANKING GROUP PLC ORD 10"
+      },
+      {
+        "name": "LondonMetric Property",
+        "epic": "LMP",
+        "symbol": "LMP.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "LONDONMETRIC PROPERTY PLC ORD 1"
+      },
+      {
+        "name": "London Stock Exchange Group",
+        "epic": "LSEG",
+        "symbol": "LSEG.L",
+        "sector": "Finance and Credit Services",
+        "yahooName": "LONDON STOCK EXCHANGE GROUP PLC"
+      },
+      {
+        "name": "M&G",
+        "epic": "MNG",
+        "symbol": "MNG.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "M&G PLC"
+      },
+      {
+        "name": "Marks & Spencer",
+        "epic": "MKS",
+        "symbol": "MKS.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "MARKS AND SPENCER GROUP PLC ORD"
+      },
+      {
+        "name": "Melrose Industries",
+        "epic": "MRO",
+        "symbol": "MRO.L",
+        "sector": "Aerospace and Defense",
+        "yahooName": "MELROSE INDUSTRIES PLC ORD GBP0"
+      },
+      {
+        "name": "Metlen Energy & Metals",
+        "epic": "MTLN",
+        "symbol": "MTLN.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "METLEN ENERGY & METALS PLC ORD "
+      },
+      {
+        "name": "National Grid plc",
+        "epic": "NG",
+        "symbol": "NG.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "NATIONAL GRID PLC ORD 12 204/47"
+      },
+      {
+        "name": "NatWest Group",
+        "epic": "NWG",
+        "symbol": "NWG.L",
+        "sector": "Banks",
+        "yahooName": "NATWEST GROUP PLC ORD 107.69P"
+      },
+      {
+        "name": "Next plc",
+        "epic": "NXT",
+        "symbol": "NXT.L",
+        "sector": "Retailers",
+        "yahooName": "NEXT PLC ORD 10P"
+      },
+      {
+        "name": "Pearson plc",
+        "epic": "PSON",
+        "symbol": "PSON.L",
+        "sector": "Media",
+        "yahooName": "PEARSON PLC ORD 25P"
+      },
+      {
+        "name": "Pershing Square Holdings",
+        "epic": "PSH",
+        "symbol": "PSH.L",
+        "sector": "Closed End Investments",
+        "yahooName": "PERSHING SQUARE HOLDINGS LTD OR"
+      },
+      {
+        "name": "Polar Capital Technology Trust",
+        "epic": "PCT",
+        "symbol": "PCT.L",
+        "sector": "Closed End Investments",
+        "yahooName": "POLAR CAPITAL TECHNOLOGY TRUST "
+      },
+      {
+        "name": "Prudential plc",
+        "epic": "PRU",
+        "symbol": "PRU.L",
+        "sector": "Life Insurance",
+        "yahooName": "PRUDENTIAL PLC ORD 5P"
+      },
+      {
+        "name": "Reckitt",
+        "epic": "RKT",
+        "symbol": "RKT.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "RECKITT BENCKISER GROUP PLC ORD"
+      },
+      {
+        "name": "RELX",
+        "epic": "REL",
+        "symbol": "REL.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "RELX PLC ORD 14 51/116P"
+      },
+      {
+        "name": "Rentokil Initial",
+        "epic": "RTO",
+        "symbol": "RTO.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "RENTOKIL INITIAL PLC ORD 1P"
+      },
+      {
+        "name": "Rio Tinto",
+        "epic": "RIO",
+        "symbol": "RIO.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "RIO TINTO PLC ORD 10P"
+      },
+      {
+        "name": "Rolls-Royce Holdings",
+        "epic": "RR",
+        "symbol": "RR.L",
+        "sector": "Aerospace and Defense",
+        "yahooName": "ROLLS-ROYCE HOLDINGS PLC ORD SH"
+      },
+      {
+        "name": "Sage Group",
+        "epic": "SGE",
+        "symbol": "SGE.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "THE SAGE GROUP PLC ORD 1 4/77P"
+      },
+      {
+        "name": "Sainsbury's",
+        "epic": "SBRY",
+        "symbol": "SBRY.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "SAINSBURY (J) PLC ORD 28 4/7P"
+      },
+      {
+        "name": "Scottish Mortgage Investment Trust",
+        "epic": "SMT",
+        "symbol": "SMT.L",
+        "sector": "Closed End Investments",
+        "yahooName": "SCOTTISH MORTGAGE INVESTMENT TR"
+      },
+      {
+        "name": "Segro",
+        "epic": "SGRO",
+        "symbol": "SGRO.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "SEGRO PLC ORD 10P"
+      },
+      {
+        "name": "Severn Trent",
+        "epic": "SVT",
+        "symbol": "SVT.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "SEVERN TRENT PLC ORD 97 17/19P"
+      },
+      {
+        "name": "Shell plc",
+        "epic": "SHEL",
+        "symbol": "SHEL.L",
+        "sector": "Non-Renewable Energy",
+        "yahooName": "SHELL PLC ORD EUR0.07"
+      },
+      {
+        "name": "Smiths Group",
+        "epic": "SMIN",
+        "symbol": "SMIN.L",
+        "sector": "General Industrials",
+        "yahooName": "SMITHS GROUP PLC ORD 37.5P"
+      },
+      {
+        "name": "Smith & Nephew",
+        "epic": "SN",
+        "symbol": "SN.L",
+        "sector": "Medical Equipment and Services",
+        "yahooName": "SMITH & NEPHEW PLC ORD USD0.20"
+      },
+      {
+        "name": "Spirax Group",
+        "epic": "SPX",
+        "symbol": "SPX.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "SPIRAX GROUP PLC ORD 26 12/13P"
+      },
+      {
+        "name": "SSE plc",
+        "epic": "SSE",
+        "symbol": "SSE.L",
+        "sector": "Electricity",
+        "yahooName": "SSE PLC ORD 50P"
+      },
+      {
+        "name": "Standard Chartered",
+        "epic": "STAN",
+        "symbol": "STAN.L",
+        "sector": "Banks",
+        "yahooName": "STANDARD CHARTERED PLC ORD USD0"
+      },
+      {
+        "name": "Standard Life",
+        "epic": "SDLF",
+        "symbol": "SDLF.L",
+        "sector": "Life Insurance",
+        "yahooName": "STANDARD LIFE PLC ORD 10P"
+      },
+      {
+        "name": "St. James's Place",
+        "epic": "STJ",
+        "symbol": "STJ.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "ST. JAMES'S PLACE PLC ORD 15P"
+      },
+      {
+        "name": "Tesco",
+        "epic": "TSCO",
+        "symbol": "TSCO.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "TESCO PLC ORD 6 1/3P"
+      },
+      {
+        "name": "Tritax Big Box REIT",
+        "epic": "BBOX",
+        "symbol": "BBOX.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "TRITAX BIG BOX REIT PLC ORD 1P"
+      },
+      {
+        "name": "Unilever",
+        "epic": "ULVR",
+        "symbol": "ULVR.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "UNILEVER PLC ORD 3.5P"
+      },
+      {
+        "name": "United Utilities",
+        "epic": "UU",
+        "symbol": "UU.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "UNITED UTILITIES GROUP PLC ORD "
+      },
+      {
+        "name": "Vodafone Group",
+        "epic": "VOD",
+        "symbol": "VOD.L",
+        "sector": "Telecommunications Service Providers",
+        "yahooName": "VODAFONE GROUP PLC ORD USD0.20 "
+      },
+      {
+        "name": "Weir",
+        "epic": "WEIR",
+        "symbol": "WEIR.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "WEIR PLC ORD 12.5P"
+      },
+      {
+        "name": "Whitbread",
+        "epic": "WTB",
+        "symbol": "WTB.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "WHITBREAD PLC ORD 76 122/153P"
+      },
+      {
+        "name": "WPP",
+        "epic": "WPP",
+        "symbol": "WPP.L",
+        "sector": "Media",
+        "yahooName": "WPP PLC ORD 10P"
+      }
+    ],
+    "FTSE250": [
+      {
+        "name": "3i Infrastructure",
+        "epic": "3IN",
+        "symbol": "3IN.L",
+        "sector": "Financial Services",
+        "yahooName": "3I INFRASTRUCTURE PLC ORD NPV"
+      },
+      {
+        "name": "4imprint",
+        "epic": "FOUR",
+        "symbol": "FOUR.L",
+        "sector": "Media",
+        "yahooName": "4IMPRINT GROUP PLC ORD 38 6/13P"
+      },
+      {
+        "name": "Aberdeen Asia Focus",
+        "epic": "AAS",
+        "symbol": "AAS.L",
+        "sector": "Investment Trusts",
+        "yahooName": "ABERDEEN ASIA FOCUS PLC ORD 5P"
+      },
+      {
+        "name": "Aberforth Smaller Companies Trust",
+        "epic": "ASL",
+        "symbol": "ASL.L",
+        "sector": "Investment Trusts",
+        "yahooName": "ABERFORTH SMALLER COMPANIES TRU"
+      },
+      {
+        "name": "AEP Plantations",
+        "epic": "AEP",
+        "symbol": "AEP.L",
+        "sector": "Food Producers",
+        "yahooName": "AEP PLANTATIONS PLC ORD 2.5P"
+      },
+      {
+        "name": "Alfa Financial Software",
+        "epic": "ALFA",
+        "symbol": "ALFA.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "ALFA FINANCIAL SOFTWARE HOLDING"
+      },
+      {
+        "name": "Allianz Technology Trust",
+        "epic": "ATT",
+        "symbol": "ATT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "ALLIANZ TECHNOLOGY TRUST PLC OR"
+      },
+      {
+        "name": "Amaroq",
+        "epic": "AMRQ",
+        "symbol": "AMRQ.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "AMAROQ LTD. COM SHS NPV (DI)"
+      },
+      {
+        "name": "AO World",
+        "epic": "AO",
+        "symbol": "AO.L",
+        "sector": "Retail",
+        "yahooName": "AO WORLD PLC ORD 0.25P"
+      },
+      {
+        "name": "Applied Nutrition",
+        "epic": "APN",
+        "symbol": "APN.L",
+        "sector": "Food Producers",
+        "yahooName": "APPLIED NUTRITION PLC ORD GBP0."
+      },
+      {
+        "name": "Ashmore Group",
+        "epic": "ASHM",
+        "symbol": "ASHM.L",
+        "sector": "Financial Services",
+        "yahooName": "ASHMORE GROUP PLC ORD 0.01P"
+      },
+      {
+        "name": "Ashoka India Equity Investment Trust",
+        "epic": "AIE",
+        "symbol": "AIE.L",
+        "sector": "Investment Trusts",
+        "yahooName": "ASHOKA INDIA EQUITY INVESTMENT "
+      },
+      {
+        "name": "ASOS",
+        "epic": "ASC",
+        "symbol": "ASC.L",
+        "sector": "Retailers",
+        "yahooName": "ASOS PLC ORD 3.5P"
+      },
+      {
+        "name": "Atalaya Mining",
+        "epic": "ATYM",
+        "symbol": "ATYM.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "ATALAYA MINING COPPER, S.A. ORD"
+      },
+      {
+        "name": "Auction Technology Group",
+        "epic": "ATG",
+        "symbol": "ATG.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "AUCTION TECHNOLOGY GROUP PLC OR"
+      },
+      {
+        "name": "AVI Global Trust",
+        "epic": "AGT",
+        "symbol": "AGT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "AVI GLOBAL TRUST PLC ORD 2P"
+      },
+      {
+        "name": "Avon Technologies",
+        "epic": "AVON",
+        "symbol": "AVON.L",
+        "sector": "Industrial Goods and Services",
+        "yahooName": "AVON TECHNOLOGIES PLC ORD #1"
+      },
+      {
+        "name": "B&M",
+        "epic": "BME",
+        "symbol": "BME.L",
+        "sector": "Retailers",
+        "yahooName": "B&M EUROPEAN VALUE RETAIL PLC O"
+      },
+      {
+        "name": "Baillie Gifford Japan Trust",
+        "epic": "BGFD",
+        "symbol": "BGFD.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BAILLIE GIFFORD JAPAN TRUST PLC"
+      },
+      {
+        "name": "Baillie Gifford US Growth Trust",
+        "epic": "USA",
+        "symbol": "USA.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BAILLIE GIFFORD US GROWTH TRUST"
+      },
+      {
+        "name": "Baltic Classifieds",
+        "epic": "BCG",
+        "symbol": "BCG.L",
+        "sector": "Consumer Digital Services",
+        "yahooName": "BALTIC CLASSIFIEDS GROUP PLC OR"
+      },
+      {
+        "name": "Bankers Investment Trust",
+        "epic": "BNKR",
+        "symbol": "BNKR.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BANKERS INVESTMENT TRUST PLC OR"
+      },
+      {
+        "name": "A.G. Barr",
+        "epic": "BAG",
+        "symbol": "BAG.L",
+        "sector": "Beverages",
+        "yahooName": "BARR (A.G.) PLC ORD 4 1/6P"
+      },
+      {
+        "name": "AJ Bell",
+        "epic": "AJB",
+        "symbol": "AJB.L",
+        "sector": "Financial Services",
+        "yahooName": "AJ BELL PLC ORD GBP0.000125"
+      },
+      {
+        "name": "Bellway",
+        "epic": "BWY",
+        "symbol": "BWY.L",
+        "sector": "Home Construction",
+        "yahooName": "BELLWAY PLC ORD 12.5P"
+      },
+      {
+        "name": "Berkeley Group Holdings",
+        "epic": "BKG",
+        "symbol": "BKG.L",
+        "sector": "Household goods & home construction",
+        "yahooName": "BERKELEY GROUP HOLDINGS (THE) P"
+      },
+      {
+        "name": "BH Macro",
+        "epic": "BHMG",
+        "symbol": "BHMG.L",
+        "sector": "Hedge Funds",
+        "yahooName": "BH MACRO LIMITED ORD NPV (GBP)"
+      },
+      {
+        "name": "Big Yellow Group",
+        "epic": "BYG",
+        "symbol": "BYG.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "BIG YELLOW GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Biopharma Credit",
+        "epic": "BPCR",
+        "symbol": "BPCR.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BIOPHARMA CREDIT PLC ORD USD0.0"
+      },
+      {
+        "name": "BlackRock Greater Europe Investment Trust",
+        "epic": "BRGE",
+        "symbol": "BRGE.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BLACKROCK GREATER EUROPE INVEST"
+      },
+      {
+        "name": "BlackRock Smaller Companies Trust",
+        "epic": "BRSC",
+        "symbol": "BRSC.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BLACKROCK SMALLER CO TRUST PLC "
+      },
+      {
+        "name": "BlackRock World Mining Trust",
+        "epic": "BRWM",
+        "symbol": "BRWM.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BLACKROCK WORLD MINING TRUST PL"
+      },
+      {
+        "name": "Bloomsbury Publishing",
+        "epic": "BMY",
+        "symbol": "BMY.L",
+        "sector": "Media",
+        "yahooName": "BLOOMSBURY PUBLISHING PLC ORD 1"
+      },
+      {
+        "name": "Bodycote",
+        "epic": "BOY",
+        "symbol": "BOY.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "BODYCOTE PLC ORD 17 3/11P"
+      },
+      {
+        "name": "Breedon Group",
+        "epic": "BREE",
+        "symbol": "BREE.L",
+        "sector": "Construction & Materials",
+        "yahooName": "BREEDON GROUP PLC ORD GBP0.01"
+      },
+      {
+        "name": "Bridgepoint Group",
+        "epic": "BPT",
+        "symbol": "BPT.L",
+        "sector": "Financial Services",
+        "yahooName": "BRIDGEPOINT GROUP PLC ORD GBP0."
+      },
+      {
+        "name": "Brunner Investment Trust",
+        "epic": "BUT",
+        "symbol": "BUT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "BRUNNER INVESTMENT TRUST PLC OR"
+      },
+      {
+        "name": "Bytes Technology Group",
+        "epic": "BYIT",
+        "symbol": "BYIT.L",
+        "sector": "Aerospace & Defence",
+        "yahooName": "BYTES TECHNOLOGY GROUP PLC ORD "
+      },
+      {
+        "name": "Caledonia Investments",
+        "epic": "CLDN",
+        "symbol": "CLDN.L",
+        "sector": "Investment Trusts",
+        "yahooName": "CALEDONIA INVESTMENTS PLC ORD 0"
+      },
+      {
+        "name": "Capital Gearing Trust",
+        "epic": "CGT",
+        "symbol": "CGT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "CAPITAL GEARING TRUST PLC ORD G"
+      },
+      {
+        "name": "Ceres Power",
+        "epic": "CWR",
+        "symbol": "CWR.L",
+        "sector": "Alternative Energy",
+        "yahooName": "CERES POWER HOLDINGS PLC ORD 10"
+      },
+      {
+        "name": "Chemring Group",
+        "epic": "CHG",
+        "symbol": "CHG.L",
+        "sector": "Aerospace & Defence",
+        "yahooName": "CHEMRING GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Chesnara",
+        "epic": "CSN",
+        "symbol": "CSN.L",
+        "sector": "Life Insurance",
+        "yahooName": "CHESNARA PLC ORD 5P"
+      },
+      {
+        "name": "City of London Investment Trust",
+        "epic": "CTY",
+        "symbol": "CTY.L",
+        "sector": "Investment Trusts",
+        "yahooName": "CITY OF LONDON INVESTMENT TRUST"
+      },
+      {
+        "name": "Clarkson",
+        "epic": "CKN",
+        "symbol": "CKN.L",
+        "sector": "Industrial Transportation",
+        "yahooName": "CLARKSON PLC ORD 25P"
+      },
+      {
+        "name": "Close Brothers Group",
+        "epic": "CBG",
+        "symbol": "CBG.L",
+        "sector": "Financial Services",
+        "yahooName": "CLOSE BROTHERS GROUP PLC ORD 25"
+      },
+      {
+        "name": "CMC Markets",
+        "epic": "CMCX",
+        "symbol": "CMCX.L",
+        "sector": "Financial Services",
+        "yahooName": "CMC MARKETS PLC ORD 25P"
+      },
+      {
+        "name": "Coats Group",
+        "epic": "COA",
+        "symbol": "COA.L",
+        "sector": "Consumer Staples",
+        "yahooName": "COATS GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Cordiant Digital Infrastructure",
+        "epic": "CORD",
+        "symbol": "CORD.L",
+        "sector": "Investment Trusts",
+        "yahooName": "CORDIANT DIGITAL INFRASTRUCTURE"
+      },
+      {
+        "name": "Costain Group",
+        "epic": "COST",
+        "symbol": "COST.L",
+        "sector": "Engineering and Construction",
+        "yahooName": "COSTAIN GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Cranswick",
+        "epic": "CWK",
+        "symbol": "CWK.L",
+        "sector": "Food Producers",
+        "yahooName": "CRANSWICK PLC ORD 10P"
+      },
+      {
+        "name": "Currys",
+        "epic": "CURY",
+        "symbol": "CURY.L",
+        "sector": "Retailers",
+        "yahooName": "CURRYS PLC ORD 0.1P"
+      },
+      {
+        "name": "CVS Group",
+        "epic": "CVSG",
+        "symbol": "CVSG.L",
+        "sector": "Health Care",
+        "yahooName": "CVS GROUP PLC ORD 0.2P"
+      },
+      {
+        "name": "Derwent London",
+        "epic": "DLN",
+        "symbol": "DLN.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "DERWENT LONDON PLC ORD 5P"
+      },
+      {
+        "name": "discoverIE",
+        "epic": "DSCV",
+        "symbol": "DSCV.L",
+        "sector": "Support Services",
+        "yahooName": "DISCOVERIE GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Domino's Pizza",
+        "epic": "DOM",
+        "symbol": "DOM.L",
+        "sector": "Travel & Leisure",
+        "yahooName": "DOMINO'S PIZZA GROUP PLC ORD 25"
+      },
+      {
+        "name": "Drax Group",
+        "epic": "DRX",
+        "symbol": "DRX.L",
+        "sector": "Electricity",
+        "yahooName": "DRAX GROUP PLC ORD 11 16/29P"
+      },
+      {
+        "name": "Dr. Martens",
+        "epic": "DOCS",
+        "symbol": "DOCS.L",
+        "sector": "Retailers",
+        "yahooName": "DR. MARTENS PLC ORD GBP0.01"
+      },
+      {
+        "name": "Dunelm Group",
+        "epic": "DNLM",
+        "symbol": "DNLM.L",
+        "sector": "Retailers",
+        "yahooName": "DUNELM GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Edinburgh Investment Trust",
+        "epic": "EDIN",
+        "symbol": "EDIN.L",
+        "sector": "Investment Trusts",
+        "yahooName": "EDINBURGH INVESTMENT TRUST PLC "
+      },
+      {
+        "name": "Edinburgh Worldwide Investment Trust",
+        "epic": "EWI",
+        "symbol": "EWI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "EDINBURGH WORLDWIDE INVESTMENT "
+      },
+      {
+        "name": "Elementis",
+        "epic": "ELM",
+        "symbol": "ELM.L",
+        "sector": "Chemicals",
+        "yahooName": "ELEMENTIS PLC ORD 5P"
+      },
+      {
+        "name": "Energean",
+        "epic": "ENOG",
+        "symbol": "ENOG.L",
+        "sector": "Oil & Gas Producers",
+        "yahooName": "ENERGEAN PLC ORD 1P"
+      },
+      {
+        "name": "EnQuest",
+        "epic": "ENQ",
+        "symbol": "ENQ.L",
+        "sector": "Oil & Gas Producers",
+        "yahooName": "ENQUEST PLC ORD 5P"
+      },
+      {
+        "name": "Entain",
+        "epic": "ENT",
+        "symbol": "ENT.L",
+        "sector": "Travel & leisure",
+        "yahooName": "ENTAIN PLC ORD EUR0.01"
+      },
+      {
+        "name": "European Smaller Companies Trust",
+        "epic": "ESCT",
+        "symbol": "ESCT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "THE EUROPEAN SMALLER COMPANIES "
+      },
+      {
+        "name": "Eurowag",
+        "epic": "EWG",
+        "symbol": "EWG.L",
+        "sector": "Financial Services",
+        "yahooName": "W.A.G PAYMENT SOLUTIONS PLC ORD"
+      },
+      {
+        "name": "Fidelity China Special Situations",
+        "epic": "FCSS",
+        "symbol": "FCSS.L",
+        "sector": "Investment Trusts",
+        "yahooName": "FIDELITY CHINA SPECIAL SITUATIO"
+      },
+      {
+        "name": "Fidelity Emerging Markets",
+        "epic": "FEML",
+        "symbol": "FEML.L",
+        "sector": "Investment Trusts",
+        "yahooName": "FIDELITY EMERGING MARKETS LIMIT"
+      },
+      {
+        "name": "Fidelity European Trust",
+        "epic": "FEV",
+        "symbol": "FEV.L",
+        "sector": "Investment Trusts",
+        "yahooName": "FIDELITY EUROPEAN TRUST PLC ORD"
+      },
+      {
+        "name": "Fidelity Special Values",
+        "epic": "FSV",
+        "symbol": "FSV.L",
+        "sector": "Investment Trusts",
+        "yahooName": "FIDELITY SPECIAL VALUES PLC ORD"
+      },
+      {
+        "name": "Finsbury Growth & Income Trust",
+        "epic": "FGT",
+        "symbol": "FGT.L",
+        "sector": "Equity Investments",
+        "yahooName": "FINSBURY GROWTH & INCOME TRUST "
+      },
+      {
+        "name": "FirstGroup",
+        "epic": "FGP",
+        "symbol": "FGP.L",
+        "sector": "Travel & Leisure",
+        "yahooName": "FIRSTGROUP PLC ORD 5P"
+      },
+      {
+        "name": "Foresight Environmental Infrastructure",
+        "epic": "FGEN",
+        "symbol": "FGEN.L",
+        "sector": "Investment Trusts",
+        "yahooName": "FORESIGHT ENVIRONMENTAL INFRAST"
+      },
+      {
+        "name": "Foresight Group",
+        "epic": "FSG",
+        "symbol": "FSG.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "FORESIGHT GROUP HOLDINGS LIMITE"
+      },
+      {
+        "name": "Frasers Group",
+        "epic": "FRAS",
+        "symbol": "FRAS.L",
+        "sector": "Retailers",
+        "yahooName": "FRASERS GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Funding Circle",
+        "epic": "FCH",
+        "symbol": "FCH.L",
+        "sector": "Financial Services",
+        "yahooName": "FUNDING CIRCLE HOLDINGS PLC ORD"
+      },
+      {
+        "name": "Galliford Try",
+        "epic": "GFRD",
+        "symbol": "GFRD.L",
+        "sector": "Construction",
+        "yahooName": "GALLIFORD TRY HOLDINGS PLC ORD "
+      },
+      {
+        "name": "Gamma Communications",
+        "epic": "GAMA",
+        "symbol": "GAMA.L",
+        "sector": "Telecommunications",
+        "yahooName": "GAMMA COMMUNICATIONS PLC ORD 0."
+      },
+      {
+        "name": "GCP Infrastructure Investments",
+        "epic": "GCP",
+        "symbol": "GCP.L",
+        "sector": "General Financial",
+        "yahooName": "GCP INFRASTRUCTURE INVESTMENTS "
+      },
+      {
+        "name": "Genuit Group",
+        "epic": "GEN",
+        "symbol": "GEN.L",
+        "sector": "Construction & Materials",
+        "yahooName": "GENUIT GROUP PLC ORD GBP0.001"
+      },
+      {
+        "name": "Genus",
+        "epic": "GNS",
+        "symbol": "GNS.L",
+        "sector": "Pharmaceuticals & Biotechnology",
+        "yahooName": "GENUS PLC ORD 10P"
+      },
+      {
+        "name": "GlobalData",
+        "epic": "DATA",
+        "symbol": "DATA.L",
+        "sector": "Industrial Goods and Services",
+        "yahooName": "GLOBALDATA PLC ORD 1/100P"
+      },
+      {
+        "name": "Global Smaller Companies Trust",
+        "epic": "GSCT",
+        "symbol": "GSCT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "THE GLOBAL SMALLER COMPANIES TR"
+      },
+      {
+        "name": "Goodwin",
+        "epic": "GDWN",
+        "symbol": "GDWN.L",
+        "sector": "General Industrials",
+        "yahooName": "GOODWIN PLC ORD 10P"
+      },
+      {
+        "name": "Grafton Group",
+        "epic": "GFTU",
+        "symbol": "GFTU.L",
+        "sector": "Support Services",
+        "yahooName": "GRAFTON GROUP PLC UT (1 ORD) (C"
+      },
+      {
+        "name": "Grainger",
+        "epic": "GRI",
+        "symbol": "GRI.L",
+        "sector": "Real Estate Investment & Services",
+        "yahooName": "GRAINGER PLC ORD 5P"
+      },
+      {
+        "name": "Great Portland Estates",
+        "epic": "GPE",
+        "symbol": "GPE.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "GREAT PORTLAND ESTATES PLC ORD "
+      },
+      {
+        "name": "Greencoat UK Wind",
+        "epic": "UKW",
+        "symbol": "UKW.L",
+        "sector": "Gas, Water & Multiutilities",
+        "yahooName": "GREENCOAT UK WIND PLC ORD 1P"
+      },
+      {
+        "name": "Greencore",
+        "epic": "GNC",
+        "symbol": "GNC.L",
+        "sector": "Food, Beverage and Tobacco",
+        "yahooName": "GREENCORE GROUP PLC ORD 1P (CDI"
+      },
+      {
+        "name": "Greggs",
+        "epic": "GRG",
+        "symbol": "GRG.L",
+        "sector": "Food & Drug Retailers",
+        "yahooName": "GREGGS PLC ORD 2P"
+      },
+      {
+        "name": "Halfords",
+        "epic": "HFD",
+        "symbol": "HFD.L",
+        "sector": "Retailers",
+        "yahooName": "HALFORDS GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Hammerson",
+        "epic": "HMSO",
+        "symbol": "HMSO.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "HAMMERSON PLC ORD 5P"
+      },
+      {
+        "name": "Hansa Investment Company",
+        "epic": "HANA",
+        "symbol": "HANA.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HANSA INVESTMENT COMPANY LIMITE"
+      },
+      {
+        "name": "Harbour Energy",
+        "epic": "HBR",
+        "symbol": "HBR.L",
+        "sector": "Oil & Gas Producers",
+        "yahooName": "HARBOUR ENERGY PLC ORD 0.002P"
+      },
+      {
+        "name": "HarbourVest Global Private Equity",
+        "epic": "HVPE",
+        "symbol": "HVPE.L",
+        "sector": "Equity Investments",
+        "yahooName": "HARBOURVEST GLOBAL PRIVATE EQUI"
+      },
+      {
+        "name": "Hays",
+        "epic": "HAS",
+        "symbol": "HAS.L",
+        "sector": "Support Services",
+        "yahooName": "HAYS PLC ORD 1P"
+      },
+      {
+        "name": "Helios Towers",
+        "epic": "HTWS",
+        "symbol": "HTWS.L",
+        "sector": "Telecomms",
+        "yahooName": "HELIOS TOWERS PLC ORD 1P"
+      },
+      {
+        "name": "Henderson Far East Income",
+        "epic": "HFEL",
+        "symbol": "HFEL.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HENDERSON FAR EAST INCOME LIMIT"
+      },
+      {
+        "name": "Henderson Smaller Companies Investment Trust",
+        "epic": "HSL",
+        "symbol": "HSL.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HENDERSON SMALLER COMPANIES INV"
+      },
+      {
+        "name": "Herald Investment Trust",
+        "epic": "HRI",
+        "symbol": "HRI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HERALD INVESTMENT TRUST PLC ORD"
+      },
+      {
+        "name": "Hg Capital Trust",
+        "epic": "HGT",
+        "symbol": "HGT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HG CAPITAL TRUST PLC ORD 2.5P"
+      },
+      {
+        "name": "HICL Infrastructure Company",
+        "epic": "HICL",
+        "symbol": "HICL.L",
+        "sector": "Investment Trusts",
+        "yahooName": "HICL INFRASTRUCTURE PLC ORD 0.0"
+      },
+      {
+        "name": "Hikma Pharmaceuticals",
+        "epic": "HIK",
+        "symbol": "HIK.L",
+        "sector": "Pharmaceuticals and Biotechnology",
+        "yahooName": "HIKMA PHARMACEUTICALS PLC ORD S"
+      },
+      {
+        "name": "Hill & Smith",
+        "epic": "HILS",
+        "symbol": "HILS.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "HILL & SMITH PLC ORD 25P"
+      },
+      {
+        "name": "Hilton Food Group",
+        "epic": "HFG",
+        "symbol": "HFG.L",
+        "sector": "Food Producers",
+        "yahooName": "HILTON FOOD GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Hochschild Mining",
+        "epic": "HOC",
+        "symbol": "HOC.L",
+        "sector": "Basic Resources",
+        "yahooName": "HOCHSCHILD MINING PLC ORD 1P"
+      },
+      {
+        "name": "Hollywood Bowl Group",
+        "epic": "BOWL",
+        "symbol": "BOWL.L",
+        "sector": "Travel and leisure",
+        "yahooName": "HOLLYWOOD BOWL GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Hunting",
+        "epic": "HTG",
+        "symbol": "HTG.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "HUNTING PLC ORD 25P"
+      },
+      {
+        "name": "ICG Enterprise Trust",
+        "epic": "ICGT",
+        "symbol": "ICGT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "ICG ENTERPRISE TRUST PLC ORD 10"
+      },
+      {
+        "name": "Inchcape",
+        "epic": "INCH",
+        "symbol": "INCH.L",
+        "sector": "Retailers",
+        "yahooName": "INCHCAPE PLC ORD 10P"
+      },
+      {
+        "name": "IntegraFin Holdings",
+        "epic": "IHP",
+        "symbol": "IHP.L",
+        "sector": "Financial Services",
+        "yahooName": "INTEGRAFIN HOLDINGS PLC ORD 1P"
+      },
+      {
+        "name": "International Public Partnerships",
+        "epic": "INPP",
+        "symbol": "INPP.L",
+        "sector": "Financial Services",
+        "yahooName": "INTERNATIONAL PUBLIC PARTNERSHI"
+      },
+      {
+        "name": "International Workplace Group",
+        "epic": "IWG",
+        "symbol": "IWG.L",
+        "sector": "Support Services",
+        "yahooName": "INTERNATIONAL WORKPLACE GROUP P"
+      },
+      {
+        "name": "Invesco Asia Dragon Trust",
+        "epic": "IAD",
+        "symbol": "IAD.L",
+        "sector": "Investment Trusts",
+        "yahooName": "INVESCO ASIA DRAGON TRUST PLC O"
+      },
+      {
+        "name": "IP Group",
+        "epic": "IPO",
+        "symbol": "IPO.L",
+        "sector": "Financial Services",
+        "yahooName": "IP GROUP PLC ORD 2P"
+      },
+      {
+        "name": "ITV",
+        "epic": "ITV",
+        "symbol": "ITV.L",
+        "sector": "Media",
+        "yahooName": "ITV PLC ORD 10P"
+      },
+      {
+        "name": "Johnson Matthey",
+        "epic": "JMAT",
+        "symbol": "JMAT.L",
+        "sector": "Chemicals",
+        "yahooName": "JOHNSON MATTHEY PLC ORD 147 143"
+      },
+      {
+        "name": "Johnson Service Group",
+        "epic": "JSG",
+        "symbol": "JSG.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "JOHNSON SERVICE GROUP PLC ORD 1"
+      },
+      {
+        "name": "JPMorgan American Investment Trust",
+        "epic": "JAM",
+        "symbol": "JAM.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN AMERICAN INVESTMENT TR"
+      },
+      {
+        "name": "JPMorgan Claverhouse Investment Trust",
+        "epic": "JCH",
+        "symbol": "JCH.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN CLAVERHOUSE INVESTMENT"
+      },
+      {
+        "name": "JPMorgan Emerging Markets Dividend Income",
+        "epic": "JEMI",
+        "symbol": "JEMI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN EMERGING MARKETS DIVID"
+      },
+      {
+        "name": "JPMorgan Emerging Markets Growth & Income",
+        "epic": "JMGI",
+        "symbol": "JMGI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN EMERGING MARKETS GROWT"
+      },
+      {
+        "name": "JPMorgan European Discovery",
+        "epic": "JEDT",
+        "symbol": "JEDT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN EUROPEAN DISCOVERY TRU"
+      },
+      {
+        "name": "JPMorgan European Growth & Income",
+        "epic": "JEGI",
+        "symbol": "JEGI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN EUROPEAN GROWTH & INCO"
+      },
+      {
+        "name": "JPMorgan Global Growth & Income",
+        "epic": "JGGI",
+        "symbol": "JGGI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN GLOBAL GROWTH & INCOME"
+      },
+      {
+        "name": "JPMorgan Japanese Investment Trust",
+        "epic": "JFJ",
+        "symbol": "JFJ.L",
+        "sector": "Investment Trusts",
+        "yahooName": "JPMORGAN JAPANESE INVESTMENT TR"
+      },
+      {
+        "name": "Jupiter Fund Management",
+        "epic": "JUP",
+        "symbol": "JUP.L",
+        "sector": "Financial Services",
+        "yahooName": "JUPITER FUND MANAGEMENT PLC ORD"
+      },
+      {
+        "name": "Kainos",
+        "epic": "KNOS",
+        "symbol": "KNOS.L",
+        "sector": "Software & Computer Services",
+        "yahooName": "KAINOS GROUP PLC ORD 0.5P"
+      },
+      {
+        "name": "Keller Group",
+        "epic": "KLR",
+        "symbol": "KLR.L",
+        "sector": "Construction & Materials",
+        "yahooName": "KELLER GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Kier Group",
+        "epic": "KIE",
+        "symbol": "KIE.L",
+        "sector": "Construction & Materials",
+        "yahooName": "KIER GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Lancashire Holdings",
+        "epic": "LRE",
+        "symbol": "LRE.L",
+        "sector": "Nonlife Insurance",
+        "yahooName": "LANCASHIRE HOLDINGS LIMITED COM"
+      },
+      {
+        "name": "Law Debenture",
+        "epic": "LWDB",
+        "symbol": "LWDB.L",
+        "sector": "Investment Trusts",
+        "yahooName": "LAW DEBENTURE CORPORATION PLC O"
+      },
+      {
+        "name": "Man Group",
+        "epic": "EMG",
+        "symbol": "EMG.L",
+        "sector": "Investment Trusts",
+        "yahooName": "MAN GROUP PLC ORD USD0.03428571"
+      },
+      {
+        "name": "ME Group International",
+        "epic": "MEGP",
+        "symbol": "MEGP.L",
+        "sector": "Leisure Goods",
+        "yahooName": "ME GROUP INTERNATIONAL PLC ORD "
+      },
+      {
+        "name": "Mercantile Investment Trust",
+        "epic": "MRC",
+        "symbol": "MRC.L",
+        "sector": "Collective Investments",
+        "yahooName": "MERCANTILE INVESTMENT TRUST (TH"
+      },
+      {
+        "name": "Merchants Trust",
+        "epic": "MRCH",
+        "symbol": "MRCH.L",
+        "sector": "Investment Trusts",
+        "yahooName": "MERCHANTS TRUST PLC ORD 25P"
+      },
+      {
+        "name": "Meridian Mining",
+        "epic": "MNO",
+        "symbol": "MNO.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "MERIDIAN MINING PLC ORD EUR0.01"
+      },
+      {
+        "name": "Metro Bank",
+        "epic": "MTRO",
+        "symbol": "MTRO.L",
+        "sector": "Banks",
+        "yahooName": "METRO BANK HOLDINGS PLC ORD 0.0"
+      },
+      {
+        "name": "Michael Page",
+        "epic": "PAGE",
+        "symbol": "PAGE.L",
+        "sector": "Support Services",
+        "yahooName": "MICHAEL PAGE PLC ORD 1P"
+      },
+      {
+        "name": "Mitchells & Butlers",
+        "epic": "MAB",
+        "symbol": "MAB.L",
+        "sector": "Travel & Leisure",
+        "yahooName": "MITCHELLS & BUTLERS PLC ORD 8 1"
+      },
+      {
+        "name": "Mitie",
+        "epic": "MTO",
+        "symbol": "MTO.L",
+        "sector": "Support Services",
+        "yahooName": "MITIE GROUP PLC ORD 2.5P"
+      },
+      {
+        "name": "Molten Ventures",
+        "epic": "GROW",
+        "symbol": "GROW.L",
+        "sector": "Financial Services",
+        "yahooName": "MOLTEN VENTURES PLC ORD GBP0.01"
+      },
+      {
+        "name": "Mondi",
+        "epic": "MNDI",
+        "symbol": "MNDI.L",
+        "sector": "Containers & packaging",
+        "yahooName": "MONDI PLC ORD EUR 0.22"
+      },
+      {
+        "name": "Monks Investment Trust",
+        "epic": "MNKS",
+        "symbol": "MNKS.L",
+        "sector": "Investment Trusts",
+        "yahooName": "MONKS INVESTMENT TRUST PLC ORD "
+      },
+      {
+        "name": "MONY Group",
+        "epic": "MONY",
+        "symbol": "MONY.L",
+        "sector": "Media",
+        "yahooName": "MONY GROUP PLC ORD 0.02P"
+      },
+      {
+        "name": "Moonpig",
+        "epic": "MOON",
+        "symbol": "MOON.L",
+        "sector": "Retailers",
+        "yahooName": "MOONPIG GROUP PLC ORD 10P"
+      },
+      {
+        "name": "Morgan Advanced Materials",
+        "epic": "MGAM",
+        "symbol": "MGAM.L",
+        "sector": "Electronic & Electrical Equipment",
+        "yahooName": "MORGAN ADVANCED MATERIALS PLC O"
+      },
+      {
+        "name": "Morgan Sindall Group",
+        "epic": "MGNS",
+        "symbol": "MGNS.L",
+        "sector": "Construction & Materials",
+        "yahooName": "MORGAN SINDALL GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Murray Income Trust",
+        "epic": "MUT",
+        "symbol": "MUT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "MURRAY INCOME TRUST PLC ORD 25P"
+      },
+      {
+        "name": "Murray International Trust",
+        "epic": "MYI",
+        "symbol": "MYI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "MURRAY INTERNATIONAL TRUST PLC "
+      },
+      {
+        "name": "NCC Group",
+        "epic": "NCC",
+        "symbol": "NCC.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "NCC GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Neuberger Private Equity Partners",
+        "epic": "NBPE",
+        "symbol": "NBPE.L",
+        "sector": "Collective Investments",
+        "yahooName": "NEUBERGER PRIVATE EQUITY PARTNE"
+      },
+      {
+        "name": "Ninety One",
+        "epic": "N91",
+        "symbol": "N91.L",
+        "sector": "Financial Services",
+        "yahooName": "NINETY ONE PLC"
+      },
+      {
+        "name": "North American Income Trust",
+        "epic": "NAIT",
+        "symbol": "NAIT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "NORTH AMERICAN INCOME TRUST (TH"
+      },
+      {
+        "name": "North Atlantic Smaller Companies Investment Trust",
+        "epic": "NAS",
+        "symbol": "NAS.L",
+        "sector": "Investment Trusts",
+        "yahooName": "NORTH ATLANTIC SMALLER COMPANIE"
+      },
+      {
+        "name": "Oakley Capital Investments",
+        "epic": "OCI",
+        "symbol": "OCI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "OAKLEY CAPITAL INVESTMENTS LIMI"
+      },
+      {
+        "name": "Ocado Group",
+        "epic": "OCDO",
+        "symbol": "OCDO.L",
+        "sector": "Food & drug retailers",
+        "yahooName": "OCADO GROUP PLC ORD 2P"
+      },
+      {
+        "name": "OSB Group",
+        "epic": "OSB",
+        "symbol": "OSB.L",
+        "sector": "Banks",
+        "yahooName": "OSB GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Oxford Biomedica",
+        "epic": "OXB",
+        "symbol": "OXB.L",
+        "sector": "Pharmaceuticals and Biotechnology",
+        "yahooName": "OXFORD BIOMEDICA PLC ORD 50P"
+      },
+      {
+        "name": "Oxford Instruments",
+        "epic": "OXIG",
+        "symbol": "OXIG.L",
+        "sector": "Electronic & Electrical Equipment",
+        "yahooName": "OXFORD INSTRUMENTS PLC ORD 5P"
+      },
+      {
+        "name": "Oxford Nanopore Technologies",
+        "epic": "ONT",
+        "symbol": "ONT.L",
+        "sector": "Health Care",
+        "yahooName": "OXFORD NANOPORE TECHNOLOGIES PL"
+      },
+      {
+        "name": "Pacific Horizon Investment Trust",
+        "epic": "PHI",
+        "symbol": "PHI.L",
+        "sector": "Investment Trusts",
+        "yahooName": "PACIFIC HORIZON INVESTMENT TRUS"
+      },
+      {
+        "name": "Pan African Resources",
+        "epic": "PAF",
+        "symbol": "PAF.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "PAN AFRICAN RESOURCES PLC ORD 1"
+      },
+      {
+        "name": "Pantheon Infrastructure",
+        "epic": "PINT",
+        "symbol": "PINT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "PANTHEON INFRASTRUCTURE PLC ORD"
+      },
+      {
+        "name": "Pantheon International",
+        "epic": "PIN",
+        "symbol": "PIN.L",
+        "sector": "Equity Investments",
+        "yahooName": "PANTHEON INTERNATIONAL PLC ORD "
+      },
+      {
+        "name": "Paragon Banking Group",
+        "epic": "PAG",
+        "symbol": "PAG.L",
+        "sector": "Financial Services",
+        "yahooName": "PARAGON BANKING GROUP PLC ORD 1"
+      },
+      {
+        "name": "Partners Group Private Equity",
+        "epic": "PEY",
+        "symbol": "PEY.L",
+        "sector": "Investment Trusts",
+        "yahooName": "PARTNERS GROUP PRIVATE EQUITY L"
+      },
+      {
+        "name": "Patria Private Equity Trust",
+        "epic": "PPET",
+        "symbol": "PPET.L",
+        "sector": "Financial Services",
+        "yahooName": "PATRIA PRIVATE EQUITY TRUST PLC"
+      },
+      {
+        "name": "Pennon Group",
+        "epic": "PNN",
+        "symbol": "PNN.L",
+        "sector": "Gas, Water & Multiutilities",
+        "yahooName": "PENNON GROUP PLC ORD 61 1/20P"
+      },
+      {
+        "name": "Persimmon",
+        "epic": "PSN",
+        "symbol": "PSN.L",
+        "sector": "Household goods & home construction",
+        "yahooName": "PERSIMMON PLC ORD 10P"
+      },
+      {
+        "name": "Personal Assets Trust",
+        "epic": "PNL",
+        "symbol": "PNL.L",
+        "sector": "Investment Trusts",
+        "yahooName": "PERSONAL ASSETS TRUST PLC ORD G"
+      },
+      {
+        "name": "Pets at Home",
+        "epic": "PETS",
+        "symbol": "PETS.L",
+        "sector": "Retailers",
+        "yahooName": "PETS AT HOME GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Playtech",
+        "epic": "PTEC",
+        "symbol": "PTEC.L",
+        "sector": "Software & Computer Services",
+        "yahooName": "PLAYTECH PLC ORD NPV"
+      },
+      {
+        "name": "Plus500",
+        "epic": "PLUS",
+        "symbol": "PLUS.L",
+        "sector": "Financial Services",
+        "yahooName": "PLUS500 LTD ORD ILS0.01 (DI)"
+      },
+      {
+        "name": "Polar Capital Global Healthcare Trust",
+        "epic": "PCGH",
+        "symbol": "PCGH.L",
+        "sector": "Investment Trusts",
+        "yahooName": "POLAR CAPITAL GLOBAL HEALTHCARE"
+      },
+      {
+        "name": "Pollen Street Group",
+        "epic": "POLN",
+        "symbol": "POLN.L",
+        "sector": "Financial Services",
+        "yahooName": "POLLEN STREET GROUP LIMITED ORD"
+      },
+      {
+        "name": "PPHE Hotel Group",
+        "epic": "PPH",
+        "symbol": "PPH.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "PPHE HOTEL GROUP LIMITED ORD NP"
+      },
+      {
+        "name": "Premier Foods",
+        "epic": "PFD",
+        "symbol": "PFD.L",
+        "sector": "Food & Drug Retailers",
+        "yahooName": "PREMIER FOODS PLC ORD 10P"
+      },
+      {
+        "name": "Primary Health Properties",
+        "epic": "PHP",
+        "symbol": "PHP.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "PRIMARY HEALTH PROPERTIES PLC O"
+      },
+      {
+        "name": "Princes Group",
+        "epic": "PRN",
+        "symbol": "PRN.L",
+        "sector": "Food and drink",
+        "yahooName": "PRINCES GROUP PLC ORD GBP0.10"
+      },
+      {
+        "name": "Qinetiq",
+        "epic": "QQ",
+        "symbol": "QQ.L",
+        "sector": "Aerospace & Defence",
+        "yahooName": "QINETIQ GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Quilter",
+        "epic": "QLT",
+        "symbol": "QLT.L",
+        "sector": "Financial Services",
+        "yahooName": "QUILTER PLC ORD 8 1/6P"
+      },
+      {
+        "name": "Rank Group",
+        "epic": "RNK",
+        "symbol": "RNK.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "RANK GROUP PLC ORD 13 8/9P"
+      },
+      {
+        "name": "Raspberry Pi Holdings",
+        "epic": "RPI",
+        "symbol": "RPI.L",
+        "sector": "Technology",
+        "yahooName": "RASPBERRY PI HOLDINGS PLC ORD 0"
+      },
+      {
+        "name": "Rathbones",
+        "epic": "RAT",
+        "symbol": "RAT.L",
+        "sector": "Financial Services",
+        "yahooName": "RATHBONES GROUP PLC ORD 5P"
+      },
+      {
+        "name": "Renishaw",
+        "epic": "RSW",
+        "symbol": "RSW.L",
+        "sector": "Electronic & Electrical Equipment",
+        "yahooName": "RENISHAW PLC ORD 20P"
+      },
+      {
+        "name": "RHI Magnesita",
+        "epic": "RHIM",
+        "symbol": "RHIM.L",
+        "sector": "Support Services",
+        "yahooName": "RHI MAGNESITA N.V. ORD EUR1.00 "
+      },
+      {
+        "name": "Rightmove",
+        "epic": "RMV",
+        "symbol": "RMV.L",
+        "sector": "Media",
+        "yahooName": "RIGHTMOVE PLC ORD 0.1P"
+      },
+      {
+        "name": "RIT Capital Partners",
+        "epic": "RCP",
+        "symbol": "RCP.L",
+        "sector": "Investment Trusts",
+        "yahooName": "\"RIT Capital Partners\""
+      },
+      {
+        "name": "Rosebank Industries",
+        "epic": "ROSE",
+        "symbol": "ROSE.L",
+        "sector": "Industrial Goods and Services",
+        "yahooName": "ROSEBANK INDUSTRIES PLC ORD NPV"
+      },
+      {
+        "name": "Rotork",
+        "epic": "ROR",
+        "symbol": "ROR.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "ROTORK PLC ORD 0.5P"
+      },
+      {
+        "name": "RS Group",
+        "epic": "RS1",
+        "symbol": "RS1.L",
+        "sector": "Industrials",
+        "yahooName": "RS GROUP PLC ORD 10P"
+      },
+      {
+        "name": "RTW Biotech Opportunities",
+        "epic": "RTW",
+        "symbol": "RTW.L",
+        "sector": "Investment Trusts",
+        "yahooName": "RTW BIOTECH OPPORTUNITIES LTD O"
+      },
+      {
+        "name": "Ruffer Investment Company",
+        "epic": "RICA",
+        "symbol": "RICA.L",
+        "sector": "Investment Trusts",
+        "yahooName": "RUFFER INVESTMENT COMPANY LTD R"
+      },
+      {
+        "name": "Safestore",
+        "epic": "SAFE",
+        "symbol": "SAFE.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "SAFESTORE HOLDINGS PLC ORD 1P"
+      },
+      {
+        "name": "Saga",
+        "epic": "SAGA",
+        "symbol": "SAGA.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "SAGA PLC ORD 15P"
+      },
+      {
+        "name": "Savills",
+        "epic": "SVS",
+        "symbol": "SVS.L",
+        "sector": "Real Estate Investment & Services",
+        "yahooName": "SAVILLS PLC ORD 2.5P"
+      },
+      {
+        "name": "Schiehallion Fund",
+        "epic": "MNTN",
+        "symbol": "MNTN.L",
+        "sector": "Investment Trusts",
+        "yahooName": "THE SCHIEHALLION FUND LIMITED O"
+      },
+      {
+        "name": "Schroder Asian Total Return Investment Company",
+        "epic": "ATR",
+        "symbol": "ATR.L",
+        "sector": "Investment Trusts",
+        "yahooName": "SCHRODER ASIAN TOTAL RETURN INV"
+      },
+      {
+        "name": "Schroder AsiaPacific Fund",
+        "epic": "SDP",
+        "symbol": "SDP.L",
+        "sector": "Investment Trusts",
+        "yahooName": "SCHRODER ASIAPACIFIC FUND PLC O"
+      },
+      {
+        "name": "Schroder Oriental Income Fund",
+        "epic": "SOI",
+        "symbol": "SOI.L",
+        "sector": "Financial Services",
+        "yahooName": "SCHRODER ORIENTAL INCOME FUND L"
+      },
+      {
+        "name": "Scottish American Investment Company",
+        "epic": "SAIN",
+        "symbol": "SAIN.L",
+        "sector": "Investment Trusts",
+        "yahooName": "SCOTTISH AMERICAN INVESTMENT CO"
+      },
+      {
+        "name": "SDCL Efficiency Income Trust",
+        "epic": "SEIT",
+        "symbol": "SEIT.L",
+        "sector": "Energy",
+        "yahooName": "SDCL EFFICIENCY INCOME TRUST PL"
+      },
+      {
+        "name": "Sequoia Economic Infrastructure Income Fund",
+        "epic": "SEQI",
+        "symbol": "SEQI.L",
+        "sector": "Financial Services",
+        "yahooName": "SEQUOIA ECONOMIC INFRASTRUCTURE"
+      },
+      {
+        "name": "Seraphim Space Investment Trust",
+        "epic": "SSIT",
+        "symbol": "SSIT.L",
+        "sector": "Investment Trusts",
+        "yahooName": "SERAPHIM SPACE INVESTMENT TRUST"
+      },
+      {
+        "name": "Serco",
+        "epic": "SRP",
+        "symbol": "SRP.L",
+        "sector": "Support Services",
+        "yahooName": "SERCO GROUP PLC ORD 2P"
+      },
+      {
+        "name": "Shaftesbury Capital",
+        "epic": "SHC",
+        "symbol": "SHC.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "SHAFTESBURY CAPITAL PLC ORD 25P"
+      },
+      {
+        "name": "Shawbrook Bank",
+        "epic": "SHAW",
+        "symbol": "SHAW.L",
+        "sector": "Banking",
+        "yahooName": "SHAWBROOK GROUP PLC ORD GBP0.00"
+      },
+      {
+        "name": "Sirius Real Estate",
+        "epic": "SRE",
+        "symbol": "SRE.L",
+        "sector": "Real Estate",
+        "yahooName": "SIRIUS REAL ESTATE LD ORD NPV"
+      },
+      {
+        "name": "Softcat",
+        "epic": "SCT",
+        "symbol": "SCT.L",
+        "sector": "Software & Computer Services",
+        "yahooName": "SOFTCAT PLC"
+      },
+      {
+        "name": "Spire Healthcare",
+        "epic": "SPI",
+        "symbol": "SPI.L",
+        "sector": "Health Care Equipment & Services",
+        "yahooName": "SPIRE HEALTHCARE GROUP PLC ORD "
+      },
+      {
+        "name": "SSP Group",
+        "epic": "SSPG",
+        "symbol": "SSPG.L",
+        "sector": "Retailers",
+        "yahooName": "SSP GROUP PLC ORD 1 17/200P"
+      },
+      {
+        "name": "Supermarket Income REIT",
+        "epic": "SUPR",
+        "symbol": "SUPR.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "SUPERMARKET INCOME REIT PLC ORD"
+      },
+      {
+        "name": "Syncona",
+        "epic": "SYNC",
+        "symbol": "SYNC.L",
+        "sector": "Pharmaceuticals & Biotechnology",
+        "yahooName": "SYNCONA LIMITED ORD NPV"
+      },
+      {
+        "name": "Target Healthcare REIT",
+        "epic": "THRL",
+        "symbol": "THRL.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "TARGET HEALTHCARE REIT PLC ORD "
+      },
+      {
+        "name": "Tate & Lyle",
+        "epic": "TATE",
+        "symbol": "TATE.L",
+        "sector": "Food Producers",
+        "yahooName": "TATE & LYLE PLC ORD 29 1/6P"
+      },
+      {
+        "name": "Taylor Wimpey",
+        "epic": "TW",
+        "symbol": "TW.L",
+        "sector": "Household goods & home construction",
+        "yahooName": "TAYLOR WIMPEY PLC ORD 1P"
+      },
+      {
+        "name": "TBC Bank",
+        "epic": "TBCG",
+        "symbol": "TBCG.L",
+        "sector": "Banks",
+        "yahooName": "TBC BANK GROUP PLC ORD GBP0.01"
+      },
+      {
+        "name": "Telecom Plus",
+        "epic": "TEP",
+        "symbol": "TEP.L",
+        "sector": "Telecomms",
+        "yahooName": "TELECOM PLUS PLC ORD 5P"
+      },
+      {
+        "name": "Temple Bar Investment Trust",
+        "epic": "TMPL",
+        "symbol": "TMPL.L",
+        "sector": "Collective Investments",
+        "yahooName": "TEMPLE BAR INVESTMENT TRUST PLC"
+      },
+      {
+        "name": "Templeton Emerging Markets Investment Trust",
+        "epic": "TEM",
+        "symbol": "TEM.L",
+        "sector": "Investment Trusts",
+        "yahooName": "TEMPLETON EMERGING MARKETS INVE"
+      },
+      {
+        "name": "The Renewables Infrastructure Group",
+        "epic": "TRIG",
+        "symbol": "TRIG.L",
+        "sector": "Investment Trusts",
+        "yahooName": "THE RENEWABLES INFRASTRUCTURE G"
+      },
+      {
+        "name": "THG",
+        "epic": "THG",
+        "symbol": "THG.L",
+        "sector": "Personal Products",
+        "yahooName": "THG PLC ORD GBP0.005"
+      },
+      {
+        "name": "TP ICAP",
+        "epic": "TCAP",
+        "symbol": "TCAP.L",
+        "sector": "Support Services",
+        "yahooName": "TP ICAP GROUP PLC ORD 25P"
+      },
+      {
+        "name": "Trainline",
+        "epic": "TRN",
+        "symbol": "TRN.L",
+        "sector": "Industrial Transportation",
+        "yahooName": "TRAINLINE PLC ORD 1P"
+      },
+      {
+        "name": "Travis Perkins",
+        "epic": "TPK",
+        "symbol": "TPK.L",
+        "sector": "Support Services",
+        "yahooName": "TRAVIS PERKINS PLC"
+      },
+      {
+        "name": "TR Property Investment Trust",
+        "epic": "TRY",
+        "symbol": "TRY.L",
+        "sector": "Investment Trusts",
+        "yahooName": "TR PROPERTY INVESTMENT TRUST PL"
+      },
+      {
+        "name": "Trustpilot",
+        "epic": "TRST",
+        "symbol": "TRST.L",
+        "sector": "Technology",
+        "yahooName": "TRUSTPILOT GROUP PLC ORD GBP0.0"
+      },
+      {
+        "name": "Twentyfour Income Fund",
+        "epic": "TFIF",
+        "symbol": "TFIF.L",
+        "sector": "Investment Trusts",
+        "yahooName": "TWENTYFOUR INCOME FUND LIMITED "
+      },
+      {
+        "name": "Unite Group",
+        "epic": "UTG",
+        "symbol": "UTG.L",
+        "sector": "Real estate investment trusts",
+        "yahooName": "UNITE GROUP PLC ORD 25P"
+      },
+      {
+        "name": "Utilico Emerging Markets",
+        "epic": "UEM",
+        "symbol": "UEM.L",
+        "sector": "Investment Trusts",
+        "yahooName": "UTILICO EMERGING MARKETS TRUST "
+      },
+      {
+        "name": "Vesuvius",
+        "epic": "VSVS",
+        "symbol": "VSVS.L",
+        "sector": "General Industrials",
+        "yahooName": "VESUVIUS PLC ORD 10P"
+      },
+      {
+        "name": "Victrex",
+        "epic": "VCT",
+        "symbol": "VCT.L",
+        "sector": "Chemicals",
+        "yahooName": "VICTREX PLC ORD 1P"
+      },
+      {
+        "name": "Vietnam Enterprise Investments",
+        "epic": "VEIL",
+        "symbol": "VEIL.L",
+        "sector": "General Financial",
+        "yahooName": "VIETNAM ENTERPRISE INVESTMENTS "
+      },
+      {
+        "name": "VinaCapital Vietnam Opportunity Fund",
+        "epic": "VOF",
+        "symbol": "VOF.L",
+        "sector": "General Financial",
+        "yahooName": "VINACAPITAL VIETNAM OPPORTUNITY"
+      },
+      {
+        "name": "Vistry Group",
+        "epic": "VTY",
+        "symbol": "VTY.L",
+        "sector": "Home Construction",
+        "yahooName": "VISTRY GROUP PLC ORD 50P"
+      },
+      {
+        "name": "Volex",
+        "epic": "VLX",
+        "symbol": "VLX.L",
+        "sector": "Industrial Goods and Services",
+        "yahooName": "VOLEX PLC ORD 25P"
+      },
+      {
+        "name": "Volution Group",
+        "epic": "FAN",
+        "symbol": "FAN.L",
+        "sector": "Construction & Materials",
+        "yahooName": "VOLUTION GROUP PLC ORD GBP0.01"
+      },
+      {
+        "name": "Watches of Switzerland",
+        "epic": "WOSG",
+        "symbol": "WOSG.L",
+        "sector": "Personal Goods",
+        "yahooName": "WATCHES OF SWITZERLAND GROUP PL"
+      },
+      {
+        "name": "Wetherspoons",
+        "epic": "JDW",
+        "symbol": "JDW.L",
+        "sector": "Travel & Leisure",
+        "yahooName": "WETHERSPOON ( J.D.) PLC ORD 2P"
+      },
+      {
+        "name": "WHSmith",
+        "epic": "SMWH",
+        "symbol": "SMWH.L",
+        "sector": "Retailers",
+        "yahooName": "WH SMITH PLC ORD 22 6/67P"
+      },
+      {
+        "name": "Wickes",
+        "epic": "WIX",
+        "symbol": "WIX.L",
+        "sector": "Retailers",
+        "yahooName": "WICKES GROUP PLC ORD GBP0.10"
+      },
+      {
+        "name": "Wizz Air",
+        "epic": "WIZZ",
+        "symbol": "WIZZ.L",
+        "sector": "Travel & Leisure",
+        "yahooName": "WIZZ AIR HOLDINGS PLC ORD GBP0."
+      },
+      {
+        "name": "Workspace Group",
+        "epic": "WKP",
+        "symbol": "WKP.L",
+        "sector": "Real Estate Investment Trusts",
+        "yahooName": "WORKSPACE GROUP PLC ORD GBP1"
+      },
+      {
+        "name": "Worldwide Healthcare Trust",
+        "epic": "WWH",
+        "symbol": "WWH.L",
+        "sector": "Investment Trusts",
+        "yahooName": "WORLDWIDE HEALTHCARE TRUST PLC "
+      },
+      {
+        "name": "XP Power",
+        "epic": "XPP",
+        "symbol": "XPP.L",
+        "sector": "Industrial Goods and Services",
+        "yahooName": "XP POWER LIMITED ORD 1P (DI)"
+      },
+      {
+        "name": "XPS Pensions",
+        "epic": "XPS",
+        "symbol": "XPS.L",
+        "sector": "Financial Services",
+        "yahooName": "XPS PENSIONS GROUP PLC ORD GBP0"
+      },
+      {
+        "name": "Young's",
+        "epic": "YNGA",
+        "symbol": "YNGA.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "YOUNG & CO'S BREWERY PLC  A' OR"
+      },
+      {
+        "name": "Zigup",
+        "epic": "ZIG",
+        "symbol": "ZIG.L",
+        "sector": "Support Services",
+        "yahooName": "ZIGUP PLC ORD 50P"
+      }
+    ],
+    "FTSESMALL": [
+      {
+        "name": "AEW UK REIT",
+        "epic": "AEWU",
+        "symbol": "AEWU.L",
+        "sector": "REIT",
+        "yahooName": "AEW UK REIT PLC ORD GBP0.01"
+      },
+      {
+        "name": "Aptitude Software Group",
+        "epic": "APTD",
+        "symbol": "APTD.L",
+        "sector": "Software",
+        "yahooName": "APTITUDE SOFTWARE GROUP PLC ORD"
+      },
+      {
+        "name": "Baillie Gifford European Growth Trust",
+        "epic": "BGEU",
+        "symbol": "BGEU.L",
+        "sector": "Investment Trust",
+        "yahooName": "BAILLIE GIFFORD EUROPEAN GROWTH"
+      },
+      {
+        "name": "Baillie Gifford Shin Nippon",
+        "epic": "BGS",
+        "symbol": "BGS.L",
+        "sector": "Investment Trust",
+        "yahooName": "BAILLIE GIFFORD SHIN NIPPON PLC"
+      },
+      {
+        "name": "CAB Payments",
+        "epic": "CABP",
+        "symbol": "CABP.L",
+        "sector": "Financial Services",
+        "yahooName": "CAB PAYMENTS HOLDINGS PLC ORD 0"
+      },
+      {
+        "name": "Capita",
+        "epic": "CPI",
+        "symbol": "CPI.L",
+        "sector": "Specialty Business Services",
+        "yahooName": "CAPITA PLC ORD 31P"
+      },
+      {
+        "name": "Capital Limited",
+        "epic": "CAPD",
+        "symbol": "CAPD.L",
+        "sector": "Other Industrial Metals & Mining",
+        "yahooName": "CAPITAL LIMITED COMM SHS USD0.0"
+      },
+      {
+        "name": "Capricorn Energy",
+        "epic": "CNE",
+        "symbol": "CNE.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "CAPRICORN ENERGY PLC ORD 799/12"
+      },
+      {
+        "name": "Card Factory",
+        "epic": "CARD",
+        "symbol": "CARD.L",
+        "sector": "Specialty Retail",
+        "yahooName": "CARD FACTORY PLC ORD 1P"
+      },
+      {
+        "name": "City of London Investment Group",
+        "epic": "CLIG",
+        "symbol": "CLIG.L",
+        "sector": "Asset Management",
+        "yahooName": "CITY OF LONDON INVESTMENT GROUP"
+      },
+      {
+        "name": "CLS Holdings",
+        "epic": "CLI",
+        "symbol": "CLI.L",
+        "sector": "Real Estate Investment and Services",
+        "yahooName": "CLS HOLDINGS PLC ORD 2.5P"
+      },
+      {
+        "name": "CQS Natural Resources",
+        "epic": "CYN",
+        "symbol": "CYN.L",
+        "sector": "Investment Trust",
+        "yahooName": "CQS NATURAL RESOURCES GROWTH AN"
+      },
+      {
+        "name": "CT Private Equity Trust",
+        "epic": "CTPE",
+        "symbol": "CTPE.L",
+        "sector": "Investment Trust",
+        "yahooName": "CT PRIVATE EQUITY TRUST PLC ORD"
+      },
+      {
+        "name": "Custodian Reit",
+        "epic": "CREI",
+        "symbol": "CREI.L",
+        "sector": "Investment Trust",
+        "yahooName": "CUSTODIAN PROPERTY INCOME REIT "
+      },
+      {
+        "name": "DFS Furniture",
+        "epic": "DFS",
+        "symbol": "DFS.L",
+        "sector": "Furnishings, Fixtures & Appliances",
+        "yahooName": "DFS FURNITURE PLC ORD GBP0.10"
+      },
+      {
+        "name": "Digital 9 Infrastructure",
+        "epic": "DGI9",
+        "symbol": "DGI9.L",
+        "sector": "Investment Trust",
+        "yahooName": "DIGITAL 9 INFRASTRUCTURE PLC OR"
+      },
+      {
+        "name": "Evoke",
+        "epic": "EVOK",
+        "symbol": "EVOK.L",
+        "sector": "Gambling",
+        "yahooName": "EVOKE PLC ORD 0.5P (DI)"
+      },
+      {
+        "name": "Fidelity Asian Values",
+        "epic": "FAS",
+        "symbol": "FAS.L",
+        "sector": "Investment Trust",
+        "yahooName": "FIDELITY ASIAN VALUES PLC ORD 2"
+      },
+      {
+        "name": "Forterra",
+        "epic": "FORT",
+        "symbol": "FORT.L",
+        "sector": "Building Materials",
+        "yahooName": "FORTERRA PLC ORD 1P"
+      },
+      {
+        "name": "Foxtons",
+        "epic": "FOXT",
+        "symbol": "FOXT.L",
+        "sector": "Real Estate Services",
+        "yahooName": "FOXTONS GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Fuller, Smith & Turner",
+        "epic": "FSTA",
+        "symbol": "FSTA.L",
+        "sector": "Restaurants",
+        "yahooName": "FULLER, SMITH & TURNER PLC 'A' "
+      },
+      {
+        "name": "Gulf Marine Services",
+        "epic": "GMS",
+        "symbol": "GMS.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "GULF MARINE SERVICES PLC ORD 2P"
+      },
+      {
+        "name": "Helical",
+        "epic": "HLCL",
+        "symbol": "HLCL.L",
+        "sector": "Real Estate Services",
+        "yahooName": "HELICAL PLC ORD 1.05P"
+      },
+      {
+        "name": "Henry Boot",
+        "epic": "BOOT",
+        "symbol": "BOOT.L",
+        "sector": "Real Estate - Diversified",
+        "yahooName": "BOOT (HENRY) PLC ORD 10P"
+      },
+      {
+        "name": "Hostelworld Group",
+        "epic": "HSW",
+        "symbol": "HSW.L",
+        "sector": "Travel Services",
+        "yahooName": "HOSTELWORLD GROUP PLC ORD EUR0."
+      },
+      {
+        "name": "James Fisher & Sons",
+        "epic": "FSJ",
+        "symbol": "FSJ.L",
+        "sector": "Marine Shipping",
+        "yahooName": "FISHER (JAMES) & SONS PLC ORD 2"
+      },
+      {
+        "name": "JZ Capital Partners",
+        "epic": "JZCP",
+        "symbol": "JZCP.L",
+        "sector": "Closed End Investments",
+        "yahooName": "JZ CAPITAL PARTNERS LIMITED ORD"
+      },
+      {
+        "name": "Kenmare Resources",
+        "epic": "KMR",
+        "symbol": "KMR.L",
+        "sector": "Other Industrial Metals & Mining",
+        "yahooName": "KENMARE RESOURCES PLC ORD EUR0."
+      },
+      {
+        "name": "Lindsell Train",
+        "epic": "LTI",
+        "symbol": "LTI.L",
+        "sector": "Investment Trust",
+        "yahooName": "LINDSELL TRAIN INVESTMENT TRUST"
+      },
+      {
+        "name": "Liontrust Asset Management",
+        "epic": "LIO",
+        "symbol": "LIO.L",
+        "sector": "Asset Management",
+        "yahooName": "LIONTRUST ASSET MANAGEMENT PLC "
+      },
+      {
+        "name": "Lowland Investment Company",
+        "epic": "LWI",
+        "symbol": "LWI.L",
+        "sector": "Investment Trust",
+        "yahooName": "LOWLAND INVESTMENT COMPANY PLC "
+      },
+      {
+        "name": "LSL Property Services",
+        "epic": "LSL",
+        "symbol": "LSL.L",
+        "sector": "Real Estate Services",
+        "yahooName": "LSL PROPERTY SERVICES PLC ORD 0"
+      },
+      {
+        "name": "Luceco",
+        "epic": "LUCE",
+        "symbol": "LUCE.L",
+        "sector": "Electrical Equipment & Parts",
+        "yahooName": "LUCECO PLC ORD GBP0.0005"
+      },
+      {
+        "name": "Macfarlane Group",
+        "epic": "MACF",
+        "symbol": "MACF.L",
+        "sector": "Packaging & Containers",
+        "yahooName": "MACFARLANE GROUP PLC ORD 25P"
+      },
+      {
+        "name": "Majedie Investments",
+        "epic": "MAJE",
+        "symbol": "MAJE.L",
+        "sector": "Investment Trust",
+        "yahooName": "MAJEDIE INVESTMENTS PLC 10P"
+      },
+      {
+        "name": "Marston's",
+        "epic": "MARS",
+        "symbol": "MARS.L",
+        "sector": "Restaurants",
+        "yahooName": "MARSTON'S PLC ORD 7.375P"
+      },
+      {
+        "name": "Mears Group",
+        "epic": "MER",
+        "symbol": "MER.L",
+        "sector": "Personal Services",
+        "yahooName": "MEARS GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Mid Wynd International Investment Trust",
+        "epic": "MWY",
+        "symbol": "MWY.L",
+        "sector": "Investment Trust",
+        "yahooName": "MID-WYND INTERNATIONAL INVESTME"
+      },
+      {
+        "name": "M J Gleeson",
+        "epic": "GLE",
+        "symbol": "GLE.L",
+        "sector": "Residential Construction",
+        "yahooName": "MJ GLEESON PLC ORD 2P"
+      },
+      {
+        "name": "Mobius Investment Trust",
+        "epic": "MMIT",
+        "symbol": "MMIT.L",
+        "sector": "Investment Trust",
+        "yahooName": "MOBIUS INVESTMENT TRUST PLC ORD"
+      },
+      {
+        "name": "Motorpoint Group",
+        "epic": "MOTR",
+        "symbol": "MOTR.L",
+        "sector": "Auto & Truck Dealerships",
+        "yahooName": "MOTORPOINT GROUP PLC ORD 1P"
+      },
+      {
+        "name": "NewRiver",
+        "epic": "NRR",
+        "symbol": "NRR.L",
+        "sector": "REIT",
+        "yahooName": "NEWRIVER REIT PLC ORD 1P"
+      },
+      {
+        "name": "Norcros",
+        "epic": "NXR",
+        "symbol": "NXR.L",
+        "sector": "Building Products & Equipment",
+        "yahooName": "NORCROS PLC ORD 10P"
+      },
+      {
+        "name": "On The Beach Group",
+        "epic": "OTB",
+        "symbol": "OTB.L",
+        "sector": "Travel Services",
+        "yahooName": "ON THE BEACH GROUP PLC ORD 1P"
+      },
+      {
+        "name": "Palace Capital",
+        "epic": "PCA",
+        "symbol": "PCA.L",
+        "sector": "REIT",
+        "yahooName": "PALACE CAPITAL PLC ORD 10P"
+      },
+      {
+        "name": "Petra Diamonds",
+        "epic": "PDL",
+        "symbol": "PDL.L",
+        "sector": "Other Precious Metals & Mining",
+        "yahooName": "PETRA DIAMONDS LIMITED ORD GBP0"
+      },
+      {
+        "name": "Pharos Energy",
+        "epic": "PHAR",
+        "symbol": "PHAR.L",
+        "sector": "Oil & Gas E&P",
+        "yahooName": "PHAROS ENERGY PLC ORD 5P"
+      },
+      {
+        "name": "Phoenix Spree Deutschland",
+        "epic": "PSDL",
+        "symbol": "PSDL.L",
+        "sector": "Investment Trust",
+        "yahooName": "PHOENIX SPREE DEUTSCHLAND LIMIT"
+      },
+      {
+        "name": "Porvair",
+        "epic": "PRV",
+        "symbol": "PRV.L",
+        "sector": "Pollution & Treatment Controls",
+        "yahooName": "PORVAIR PLC ORD 2P"
+      },
+      {
+        "name": "Reach",
+        "epic": "RCH",
+        "symbol": "RCH.L",
+        "sector": "Publishing",
+        "yahooName": "REACH PLC ORD 10P"
+      },
+      {
+        "name": "Record",
+        "epic": "REC",
+        "symbol": "REC.L",
+        "sector": "Asset Management",
+        "yahooName": "RECORD PLC ORD 0.025P"
+      },
+      {
+        "name": "Riverstone Energy",
+        "epic": "RSE",
+        "symbol": "RSE.L",
+        "sector": "Investment Trust",
+        "yahooName": "RIVERSTONE ENERGY LIMITED ORD N"
+      },
+      {
+        "name": "Robert Walters",
+        "epic": "RWA",
+        "symbol": "RWA.L",
+        "sector": "Staffing & Employment Services",
+        "yahooName": "ROBERT WALTERS PLC ORD 20P"
+      },
+      {
+        "name": "S & U",
+        "epic": "SUS",
+        "symbol": "SUS.L",
+        "sector": "Credit Services",
+        "yahooName": "S & U PLC ORD 12 1/2P"
+      },
+      {
+        "name": "Sabre Insurance",
+        "epic": "SBRE",
+        "symbol": "SBRE.L",
+        "sector": "Insurance Brokers",
+        "yahooName": "SABRE INSURANCE GROUP PLC ORD G"
+      },
+      {
+        "name": "Schroder Income Growth Fund",
+        "epic": "SCF",
+        "symbol": "SCF.L",
+        "sector": "Investment Trust",
+        "yahooName": "SCHRODER INCOME GROWTH FUND PLC"
+      },
+      {
+        "name": "Schroders Capital Global Innovation Trust",
+        "epic": "INOV",
+        "symbol": "INOV.L",
+        "sector": "Investment Trust",
+        "yahooName": "SCHRODERS CAPITAL GLOBAL INNOVA"
+      },
+      {
+        "name": "Secure Trust Bank",
+        "epic": "STB",
+        "symbol": "STB.L",
+        "sector": "Banks - Regional",
+        "yahooName": "SECURE TRUST BANK PLC ORD 40P"
+      },
+      {
+        "name": "Severfield",
+        "epic": "SFR",
+        "symbol": "SFR.L",
+        "sector": "Engineering & Construction",
+        "yahooName": "SEVERFIELD PLC ORD 2.5P"
+      },
+      {
+        "name": "SIG",
+        "epic": "SHI",
+        "symbol": "SHI.L",
+        "sector": "Industrial Distribution",
+        "yahooName": "SIG PLC ORD 10P"
+      },
+      {
+        "name": "Smiths News",
+        "epic": "SNWS",
+        "symbol": "SNWS.L",
+        "sector": "Publishing",
+        "yahooName": "SMITHS NEWS PLC ORD 5P"
+      },
+      {
+        "name": "Speedy Hire",
+        "epic": "SDY",
+        "symbol": "SDY.L",
+        "sector": "Rental & Leasing Services",
+        "yahooName": "SPEEDY HIRE PLC ORD 5P"
+      },
+      {
+        "name": "Strategic Equity Capital",
+        "epic": "SEC",
+        "symbol": "SEC.L",
+        "sector": "Investment Trust",
+        "yahooName": "STRATEGIC EQUITY CAPITAL PLC OR"
+      },
+      {
+        "name": "STV Group",
+        "epic": "STVG",
+        "symbol": "STVG.L",
+        "sector": "Broadcasting",
+        "yahooName": "STV GROUP PLC ORD 50P"
+      },
+      {
+        "name": "Synthomer",
+        "epic": "SYNT",
+        "symbol": "SYNT.L",
+        "sector": "Specialty Chemicals",
+        "yahooName": "SYNTHOMER PLC ORD 1P"
+      },
+      {
+        "name": "The Gym Group",
+        "epic": "GYM",
+        "symbol": "GYM.L",
+        "sector": "Leisure",
+        "yahooName": "THE GYM GROUP PLC ORD 0.01P"
+      },
+      {
+        "name": "Topps Tiles",
+        "epic": "TPT",
+        "symbol": "TPT.L",
+        "sector": "Home Improvement Retail",
+        "yahooName": "TOPPS TILES PLC ORD 3 1/3P"
+      },
+      {
+        "name": "Trifast",
+        "epic": "TRI",
+        "symbol": "TRI.L",
+        "sector": "Tools & Accessories",
+        "yahooName": "TRIFAST PLC ORD 5P"
+      },
+      {
+        "name": "TT Electronics",
+        "epic": "TTG",
+        "symbol": "TTG.L",
+        "sector": "Electronic Components",
+        "yahooName": "TT ELECTRONICS PLC ORD 25P"
+      },
+      {
+        "name": "Ultimate Products",
+        "epic": "ULTP",
+        "symbol": "ULTP.L",
+        "sector": "Household Goods and Home Construction",
+        "yahooName": "ULTIMATE PRODUCTS PLC ORDS 0.25"
+      },
+      {
+        "name": "Vanquis Banking Group",
+        "epic": "VANQ",
+        "symbol": "VANQ.L",
+        "sector": "Credit Services",
+        "yahooName": "VANQUIS BANKING GROUP PLC ORD 2"
+      },
+      {
+        "name": "Videndum",
+        "epic": "VID",
+        "symbol": "VID.L",
+        "sector": "Consumer Electronics",
+        "yahooName": "VIDENDUM PLC ORD 1P"
+      },
+      {
+        "name": "Xaar",
+        "epic": "XAR",
+        "symbol": "XAR.L",
+        "sector": "Computer Hardware",
+        "yahooName": "XAAR PLC ORD 10P"
+      },
+      {
+        "name": "Zotefoams",
+        "epic": "ZTF",
+        "symbol": "ZTF.L",
+        "sector": "Specialty Chemicals",
+        "yahooName": "ZOTEFOAMS PLC ORD 5P"
+      }
+    ],
+    "FTSEAIM": [
+      {
+        "name": "Jet2",
+        "epic": "JET2",
+        "symbol": "JET2.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "JET2 PLC ORD 1.25P"
+      },
+      {
+        "name": "GlobalData",
+        "epic": "DATA",
+        "symbol": "DATA.L",
+        "sector": "Media",
+        "yahooName": "GLOBALDATA PLC ORD 1/100P"
+      },
+      {
+        "name": "Renew Holdings",
+        "epic": "RNWH",
+        "symbol": "RNWH.L",
+        "sector": "Construction and Materials",
+        "yahooName": "RENEW HOLDINGS PLC ORD 10P"
+      },
+      {
+        "name": "Fevertree Drinks",
+        "epic": "FEVR",
+        "symbol": "FEVR.L",
+        "sector": "Beverages",
+        "yahooName": "FEVERTREE DRINKS PLC ORD 0.25P"
+      },
+      {
+        "name": "Gamma Communications",
+        "epic": "GAMA",
+        "symbol": "GAMA.L",
+        "sector": "Telecommunications Service Providers",
+        "yahooName": "GAMMA COMMUNICATIONS PLC ORD 0."
+      },
+      {
+        "name": "Ashtead Technology",
+        "epic": "AT.",
+        "symbol": "AT.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "ASHTEAD TECHNOLOGY HOLDINGS PLC"
+      },
+      {
+        "name": "CVS Group",
+        "epic": "CVSG",
+        "symbol": "CVSG.L",
+        "sector": "General Retailers",
+        "yahooName": "CVS GROUP PLC ORD 0.2P"
+      },
+      {
+        "name": "Craneware",
+        "epic": "CRW",
+        "symbol": "CRW.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "CRANEWARE PLC ORD 1P"
+      },
+      {
+        "name": "Cohort",
+        "epic": "CHRT",
+        "symbol": "CHRT.L",
+        "sector": "Aerospace and Defense",
+        "yahooName": "COHORT PLC ORD 10P"
+      },
+      {
+        "name": "Judges Scientific",
+        "epic": "JDG",
+        "symbol": "JDG.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "JUDGES SCIENTIFIC PLC ORD 5P"
+      },
+      {
+        "name": "Yellow Cake",
+        "epic": "YCA",
+        "symbol": "YCA.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "YELLOW CAKE PLC ORD GBP0.01"
+      },
+      {
+        "name": "Greatland Gold",
+        "epic": "GGP",
+        "symbol": "GGP.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "GREATLAND RESOURCES LIMITED ORD"
+      },
+      {
+        "name": "Pan African Resources",
+        "epic": "PAF",
+        "symbol": "PAF.L",
+        "sector": "Precious Metals and Mining",
+        "yahooName": "PAN AFRICAN RESOURCES PLC ORD 1"
+      },
+      {
+        "name": "Central Asia Metals",
+        "epic": "CAML",
+        "symbol": "CAML.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "CENTRAL ASIA METALS PLC ORD USD"
+      },
+      {
+        "name": "Rockhopper Exploration",
+        "epic": "RKH",
+        "symbol": "RKH.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "ROCKHOPPER EXPLORATION PLC ORD "
+      },
+      {
+        "name": "Volex",
+        "epic": "VLX",
+        "symbol": "VLX.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "VOLEX PLC ORD 25P"
+      },
+      {
+        "name": "Nichols",
+        "epic": "NICL",
+        "symbol": "NICL.L",
+        "sector": "Beverages",
+        "yahooName": "NICHOLS PLC ORD 10P"
+      },
+      {
+        "name": "Young & Co.'s Brewery",
+        "epic": "YNGA",
+        "symbol": "YNGA.L",
+        "sector": "Travel and Leisure",
+        "yahooName": "YOUNG & CO'S BREWERY PLC  A' OR"
+      },
+      {
+        "name": "Boku",
+        "epic": "BOKU",
+        "symbol": "BOKU.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "BOKU, INC. CMN SHS USD0.0001 (D"
+      },
+      {
+        "name": "Cerillion",
+        "epic": "CER",
+        "symbol": "CER.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "CERILLION PLC ORD 0.5P"
+      },
+      {
+        "name": "Fonix",
+        "epic": "FNX",
+        "symbol": "FNX.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "FONIX PLC ORD 0.1P"
+      },
+      {
+        "name": "Tatton Asset Management",
+        "epic": "TAM",
+        "symbol": "TAM.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "TATTON ASSET MANAGEMENT PLC ORD"
+      },
+      {
+        "name": "Polar Capital Holdings",
+        "epic": "POLR",
+        "symbol": "POLR.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "POLAR CAPITAL HOLDINGS PLC ORD "
+      },
+      {
+        "name": "Impax Asset Management",
+        "epic": "IPX",
+        "symbol": "IPX.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "IMPAX ASSET MANAGEMENT GROUP PL"
+      },
+      {
+        "name": "Brooks Macdonald Group",
+        "epic": "BRK",
+        "symbol": "BRK.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "BROOKS MACDONALD GROUP PLC ORD "
+      },
+      {
+        "name": "Warpaint London",
+        "epic": "W7L",
+        "symbol": "W7L.L",
+        "sector": "Personal Care, Drug and Grocery Stores",
+        "yahooName": "WARPAINT LONDON PLC ORD 25P"
+      },
+      {
+        "name": "Elixirr International",
+        "epic": "ELIX",
+        "symbol": "ELIX.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "ELIXIRR INTERNATIONAL PLC ORD 0"
+      },
+      {
+        "name": "Keystone Law Group",
+        "epic": "KEYS",
+        "symbol": "KEYS.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "KEYSTONE LAW GROUP PLC ORD 0.2P"
+      },
+      {
+        "name": "M.P. Evans Group",
+        "epic": "MPE",
+        "symbol": "MPE.L",
+        "sector": "Food Producers",
+        "yahooName": "M.P. EVANS GROUP PLC ORD 10P"
+      },
+      {
+        "name": "YouGov",
+        "epic": "YOU",
+        "symbol": "YOU.L",
+        "sector": "Media",
+        "yahooName": "YOUGOV PLC ORD 0.2P"
+      },
+      {
+        "name": "Next 15 Group",
+        "epic": "NFG",
+        "symbol": "NFG.L",
+        "sector": "Media",
+        "yahooName": "NEXT 15 GROUP PLC ORD 2.5P"
+      },
+      {
+        "name": "Frontier Developments",
+        "epic": "FDEV",
+        "symbol": "FDEV.L",
+        "sector": "Leisure Goods",
+        "yahooName": "FRONTIER DEVELOPMENTS PLC ORD 0"
+      },
+      {
+        "name": "Everplay Group",
+        "epic": "EVPL",
+        "symbol": "EVPL.L",
+        "sector": "Leisure Goods",
+        "yahooName": "EVERPLAY GROUP PLC ORD GBP0.01"
+      },
+      {
+        "name": "RWS Holdings",
+        "epic": "RWS",
+        "symbol": "RWS.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "RWS HOLDINGS PLC ORD 1P"
+      },
+      {
+        "name": "FW Thorpe",
+        "epic": "TFW",
+        "symbol": "TFW.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "THORPE (F.W.) PLC ORD 1P"
+      },
+      {
+        "name": "Vertu Motors",
+        "epic": "VTU",
+        "symbol": "VTU.L",
+        "sector": "General Retailers",
+        "yahooName": "VERTU MOTORS PLC ORD 10P"
+      },
+      {
+        "name": "Solid State",
+        "epic": "SOLI",
+        "symbol": "SOLI.L",
+        "sector": "Electronic and Electrical Equipment",
+        "yahooName": "SOLID STATE PLC ORD 5P"
+      },
+      {
+        "name": "Quartix Technologies",
+        "epic": "QTX",
+        "symbol": "QTX.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "QUARTIX TECHNOLOGIES PLC ORD 1P"
+      },
+      {
+        "name": "AB Dynamics",
+        "epic": "ABDP",
+        "symbol": "ABDP.L",
+        "sector": "Industrial Engineering",
+        "yahooName": "AB DYNAMICS PLC ORD 1P"
+      },
+      {
+        "name": "Atalaya Mining",
+        "epic": "ATYM",
+        "symbol": "ATYM.L",
+        "sector": "Industrial Metals and Mining",
+        "yahooName": "ATALAYA MINING COPPER, S.A. ORD"
+      },
+      {
+        "name": "Big Technologies",
+        "epic": "BIG",
+        "symbol": "BIG.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "BIG TECHNOLOGIES PLC ORD GBP0.0"
+      },
+      {
+        "name": "Fintel",
+        "epic": "FNTL",
+        "symbol": "FNTL.L",
+        "sector": "Investment Banking and Brokerage Services",
+        "yahooName": "FINTEL PLC ORD GBP0.01"
+      },
+      {
+        "name": "FRP Advisory Group",
+        "epic": "FRP",
+        "symbol": "FRP.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "FRP ADVISORY GROUP PLC ORD 0.1P"
+      },
+      {
+        "name": "GB Group",
+        "epic": "GBG",
+        "symbol": "GBG.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "GB GROUP PLC ORD 2.5P"
+      },
+      {
+        "name": "hVIVO",
+        "epic": "HVO",
+        "symbol": "HVO.L",
+        "sector": "Pharmaceuticals and Biotechnology",
+        "yahooName": "HVIVO PLC ORD 0.1P"
+      },
+      {
+        "name": "Iomart Group",
+        "epic": "IOM",
+        "symbol": "IOM.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "IOMART GROUP PLC ORD 1P"
+      },
+      {
+        "name": "James Halstead",
+        "epic": "JHD",
+        "symbol": "JHD.L",
+        "sector": "Construction and Materials",
+        "yahooName": "JAMES HALSTEAD PLC ORD 5P"
+      },
+      {
+        "name": "Kainos Group",
+        "epic": "KNOS",
+        "symbol": "KNOS.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "KAINOS GROUP PLC ORD 0.5P"
+      },
+      {
+        "name": "Midwich Group",
+        "epic": "MIDW",
+        "symbol": "MIDW.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "MIDWICH GROUP PLC ORD GBP0.01"
+      },
+      {
+        "name": "Mortgage Advice Bureau",
+        "epic": "MAB1",
+        "symbol": "MAB1.L",
+        "sector": "Finance and Credit Services",
+        "yahooName": "MORTGAGE ADVICE BUREAU (HOLDING"
+      },
+      {
+        "name": "Netcall",
+        "epic": "NET",
+        "symbol": "NET.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "NETCALL PLC ORD 5P"
+      },
+      {
+        "name": "Sigmaroc",
+        "epic": "SRC",
+        "symbol": "SRC.L",
+        "sector": "Construction and Materials",
+        "yahooName": "SIGMAROC PLC ORD 1P"
+      },
+      {
+        "name": "Victoria",
+        "epic": "VCP",
+        "symbol": "VCP.L",
+        "sector": "Household Goods and Home Construction",
+        "yahooName": "VICTORIA PLC ORD 5P"
+      },
+      {
+        "name": "Watkin Jones",
+        "epic": "WJG",
+        "symbol": "WJG.L",
+        "sector": "Household Goods and Home Construction",
+        "yahooName": "WATKIN JONES PLC ORD 1P"
+      },
+      {
+        "name": "Yu Group",
+        "epic": "YU.",
+        "symbol": "YU.L",
+        "sector": "Gas, Water and Multi-utilities",
+        "yahooName": "YU GROUP PLC ORD GBP0.005"
+      },
+      {
+        "name": "Johnson Service Group",
+        "epic": "JSG",
+        "symbol": "JSG.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "JOHNSON SERVICE GROUP PLC ORD 1"
+      },
+      {
+        "name": "Hargreaves Services",
+        "epic": "HSP",
+        "symbol": "HSP.L",
+        "sector": "Industrial Support Services",
+        "yahooName": "HARGREAVES SERVICES PLC ORD 10P"
+      },
+      {
+        "name": "Ramsdens Holdings",
+        "epic": "RFX",
+        "symbol": "RFX.L",
+        "sector": "Finance and Credit Services",
+        "yahooName": "RAMSDENS HOLDINGS PLC ORD GBP0."
+      },
+      {
+        "name": "Dotdigital Group",
+        "epic": "DOTD",
+        "symbol": "DOTD.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "DOTDIGITAL GROUP PLC ORD 0.5P"
+      },
+      {
+        "name": "Accesso Technology Group",
+        "epic": "ACSO",
+        "symbol": "ACSO.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "ACCESSO TECHNOLOGY GROUP PLC OR"
+      },
+      {
+        "name": "Bango",
+        "epic": "BGO",
+        "symbol": "BGO.L",
+        "sector": "Software and Computer Services",
+        "yahooName": "BANGO PLC ORD 20P"
+      },
+      {
+        "name": "Serica Energy",
+        "epic": "SQZ",
+        "symbol": "SER.L",
+        "sector": "Oil, Gas and Coal",
+        "yahooName": "Serica Energy"
+      }
+    ]
+  }
+}

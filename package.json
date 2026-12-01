@@ -1,0 +1,28 @@
+{
+  "name": "uk-stock-market-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "UK Stock Market Indices, Constituents, Market Capitalisation & 3-Month Price Explorer",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"node server/index.js\" \"vite\"",
+    "server": "node server/index.js",
+    "client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "sync-constituents": "node scripts/sync-constituents.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.1.0"
+  }
+}
