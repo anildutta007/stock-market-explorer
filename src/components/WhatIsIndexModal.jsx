@@ -11,7 +11,13 @@ export default function WhatIsIndexModal({ onClose }) {
   }, [onClose]);
 
   return (
-    <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label="Plain-English market guide">
+    <div
+      className="modal-backdrop"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Plain-English market guide"
+    >
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <div className="modal-title-group">
@@ -19,11 +25,16 @@ export default function WhatIsIndexModal({ onClose }) {
               <BookOpen size={18} className="shrink-0" />
             </span>
             <div>
-              <h2>UK stock markets in 30 seconds</h2>
-              <p className="muted-copy">No jargon — just the basics you need to follow along.</p>
+              <h2>Stock markets in 30 seconds</h2>
+              <p className="muted-copy">No jargon — just the basics across the UK, US, and India.</p>
             </div>
           </div>
-          <button type="button" className="round-icon-btn" onClick={onClose} aria-label="Close guide">
+          <button
+            type="button"
+            className="round-icon-btn"
+            onClick={onClose}
+            aria-label="Close guide"
+          >
             <X size={18} className="shrink-0" />
           </button>
         </div>
@@ -35,35 +46,36 @@ export default function WhatIsIndexModal({ onClose }) {
               <h3>What is an index?</h3>
             </div>
             <p>
-              Think of an index like a shopping basket of companies. The <strong>FTSE 100</strong>{' '}
-              tracks the 100 biggest businesses on the London Stock Exchange; the{' '}
-              <strong>FTSE 250</strong> tracks the next 250. When the index rises, those companies
-              are worth more overall.
+              Think of an index like a basket of leading companies. The <strong>FTSE 100</strong>{' '}
+              tracks the 100 biggest businesses in London, the <strong>S&amp;P 500</strong> tracks
+              500 leaders in the US, and the <strong>NIFTY 50</strong> &amp;{' '}
+              <strong>SENSEX</strong> track top companies in India.
             </p>
           </div>
 
           <div className="guide-item">
             <div className="guide-item-head">
               <Coins size={16} className="shrink-0" />
-              <h3>Why are UK share prices shown in pence (p)?</h3>
+              <h3>How are prices quoted across countries?</h3>
             </div>
             <p>
-              The London Stock Exchange quotes most shares in pence rather than pounds. A share
-              listed at <strong className="mono">570.2p</strong> simply costs{' '}
-              <strong className="mono">£5.70</strong>. Tap any company to see its price in pounds
-              too.
+              London quotes most shares in pence (<strong className="mono">570.2p = £5.70</strong>),
+              US markets quote in dollars (<strong className="mono">$</strong>), and Indian markets
+              quote in rupees (<strong className="mono">₹</strong>, with large company sizes shown
+              in Crores / Lakh Crores).
             </p>
           </div>
 
           <div className="guide-item">
             <div className="guide-item-head">
               <Scale size={16} className="shrink-0" />
-              <h3>What does “Size” (market value) mean?</h3>
+              <h3>What does “Size” &amp; Sector performance mean?</h3>
             </div>
             <p>
-              Size — formally called <em>market capitalisation</em> — is the total value of all a
-              company’s shares added together. It tells you how big the business is overall, not
-              whether a single share is “cheap” or “expensive”.
+              <strong>Size</strong> (market capitalisation) is the total value of all a company’s
+              shares combined. Grouping shares by <strong>sector</strong> shows whether sectors
+              like Technology, Banking, or Healthcare are leading or lagging over your chosen
+              timeframe.
             </p>
           </div>
         </div>

@@ -27,6 +27,7 @@ import {
   formatFullDate,
   formatShortDate,
   formatMarketTime,
+  formatExampleInvestment,
   downloadStockCsv
 } from '../utils/format.js';
 
@@ -95,7 +96,13 @@ export default function CompanySidePanel({
   const quote = detail?.quote || company;
   const series = history?.series || company.spark || [];
   const stats = history?.stats || {};
+  const region = company.region || 'UK';
+  const timeZone =
+    company.timezone ||
+    (region === 'US' ? 'America/New_York' : region === 'IN' ? 'Asia/Kolkata' : 'Europe/London');
   const currency = history?.currency || company.currency || 'GBp';
+  const mcapCurrency =
+    company.marketCapCurrency || (region === 'US' ? 'USD' : region === 'IN' ? 'INR' : 'GBP');
 
   const currentPrice = quote?.price ?? company.price;
   const currentPriceGBP =
@@ -108,16 +115,28 @@ export default function CompanySidePanel({
   const isGain3m = (change3m ?? 0) >= 0;
   const chartColor = isGain3m ? 'var(--gain)' : 'var(--loss)';
 
-  const mcapGBP = quote?.marketCapGBP ?? company.marketCapGBP;
+  const mcapVal =
+    region === 'UK'
+      ? quote?.marketCapGBP ?? company.marketCap
+      : quote?.marketCap ?? company.marketCap;
   const volume = quote?.volume ?? company.volume ?? stats.avgVolume;
-  const quoteTimeStr = formatMarketTime(quote?.regularMarketTime ?? company.regularMarketTime);
+  const quoteTimeStr = formatMarketTime(
+    quote?.regularMarketTime ?? company.regularMarketTime,
+    timeZone
+  );
   const delayMins = quote?.exchangeDataDelayedBy ?? company.exchangeDataDelayedBy ?? 15;
   const isQuoteOpen = (quote?.marketState ?? company.marketState) === 'REGULAR';
 
-  const exampleEnd =
-    change3m != null && Number.isFinite(change3m)
-      ? Math.round(1000 * (1 + change3m / 100))
-      : null;
+  const example = formatExampleInvestment(change3m, region);
+  const w52Low = quote?.fiftyTwoWeekLow ?? company.fiftyTwoWeekLow;
+  const w52High = quote?.fiftyTwoWeekHigh ?? company.fiftyTwoWeekHigh;
+
+  function formatYAxisTick(v) {
+    if (currency === 'GBp') return `${Math.round(v)}p`;
+    if (currency === 'USD') return `$${Math.round(v)}`;
+    if (currency === 'INR') return `₹${Math.round(v).toLocaleString('en-IN')}`;
+    return v.toFixed(1);
+  }
 
   return (
     <div
@@ -164,7 +183,9 @@ export default function CompanySidePanel({
                 <Clock size={13} className="shrink-0" aria-hidden="true" />
                 <span>
                   {isQuoteOpen
-                    ? `Price as of ${quoteTimeStr} · ${delayMins} min delayed`
+                    ? delayMins > 0
+                      ? `Price as of ${quoteTimeStr} · ${delayMins} min delayed`
+                      : `Live price as of ${quoteTimeStr}`
                     : `Last close · ${quoteTimeStr}`}
                 </span>
               </div>
@@ -218,9 +239,7 @@ export default function CompanySidePanel({
                     />
                     <YAxis
                       domain={['auto', 'auto']}
-                      tickFormatter={(v) =>
-                        currency === 'GBp' ? `${Math.round(v)}p` : v.toFixed(1)
-                      }
+                      tickFormatter={formatYAxisTick}
                       tick={{
                         fill: 'var(--muted-foreground)',
                         fontSize: 11,
@@ -228,7 +247,7 @@ export default function CompanySidePanel({
                       }}
                       axisLine={false}
                       tickLine={false}
-                      width={54}
+                      width={62}
                     />
                     <Tooltip content={<StockTooltip currency={currency} />} />
                     <Area
@@ -244,13 +263,13 @@ export default function CompanySidePanel({
               </div>
             )}
 
-            {change3m != null && exampleEnd != null && (
+            {change3m != null && example.endFormatted != null && (
               <div className="plain-english-box compact">
                 <Sparkles size={15} className="shrink-0 plain-box-icon" aria-hidden="true" />
                 <p>
-                  <span className="mono strong">£1,000</span> put into{' '}
+                  <span className="mono strong">{example.startFormatted}</span> put into{' '}
                   <strong>{company.name}</strong> 3 months ago would now be worth about{' '}
-                  <strong className="mono">£{exampleEnd.toLocaleString('en-GB')}</strong>.
+                  <strong className="mono">{example.endFormatted}</strong>.
                 </p>
               </div>
             )}
@@ -271,7 +290,7 @@ export default function CompanySidePanel({
               </div>
               <div className="fact-sub mono">
                 {stats.low != null && stats.high != null
-                  ? `Range ${formatSharePrice(stats.low, currency)} – ${formatSharePrice(
+                  ? `${formatSharePrice(stats.low, currency)} – ${formatSharePrice(
                       stats.high,
                       currency
                     )}`
@@ -287,7 +306,7 @@ export default function CompanySidePanel({
                   align="right"
                 />
               </div>
-              <div className="fact-value mono">{formatMarketCap(mcapGBP)}</div>
+              <div className="fact-value mono">{formatMarketCap(mcapVal, mcapCurrency)}</div>
               <div className="fact-sub">
                 {company.weightPct != null
                   ? `${company.weightPct.toFixed(2)}% of ${indexName}`
@@ -295,24 +314,42 @@ export default function CompanySidePanel({
               </div>
             </div>
 
-            <div className="fact-tile">
-              <div className="fact-label">
-                <InfoTooltip
-                  label="Price in £"
-                  explanation="UK shares are usually quoted in pence (p). Divide by 100 to get pounds (£)."
-                  align="left"
-                />
+            {currency === 'GBp' ? (
+              <div className="fact-tile">
+                <div className="fact-label">
+                  <InfoTooltip
+                    label="Price in £"
+                    explanation="UK shares are usually quoted in pence (p). Divide by 100 to get pounds (£)."
+                    align="left"
+                  />
+                </div>
+                <div className="fact-value mono">
+                  {currentPriceGBP != null
+                    ? `£${currentPriceGBP.toLocaleString('en-GB', {
+                        minimumFractionDigits: currentPriceGBP < 1 ? 3 : 2,
+                        maximumFractionDigits: currentPriceGBP < 1 ? 3 : 2
+                      })}`
+                    : '—'}
+                </div>
+                <div className="fact-sub">Per single share</div>
               </div>
-              <div className="fact-value mono">
-                {currentPriceGBP != null
-                  ? `£${currentPriceGBP.toLocaleString('en-GB', {
-                      minimumFractionDigits: currentPriceGBP < 1 ? 3 : 2,
-                      maximumFractionDigits: currentPriceGBP < 1 ? 3 : 2
-                    })}`
-                  : '—'}
+            ) : (
+              <div className="fact-tile">
+                <div className="fact-label">
+                  <InfoTooltip
+                    label="1-year range"
+                    explanation="The lowest and highest price this share has traded at over the past 52 weeks."
+                    align="left"
+                  />
+                </div>
+                <div className="fact-value mono" style={{ fontSize: '0.96rem' }}>
+                  {w52Low != null && w52High != null
+                    ? `${formatSharePrice(w52Low, currency)} – ${formatSharePrice(w52High, currency)}`
+                    : '—'}
+                </div>
+                <div className="fact-sub">52-week low to high</div>
               </div>
-              <div className="fact-sub">Per single share</div>
-            </div>
+            )}
 
             <div className="fact-tile">
               <div className="fact-label">
@@ -340,9 +377,7 @@ export default function CompanySidePanel({
                   className="accordion-toggle"
                   onClick={() => setShowDailyTable((v) => !v)}
                 >
-                  <span>
-                    Daily prices ({history.series.length} trading days)
-                  </span>
+                  <span>Daily prices ({history.series.length} trading days)</span>
                   {showDailyTable ? (
                     <ChevronUp size={16} className="shrink-0" />
                   ) : (

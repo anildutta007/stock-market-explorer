@@ -17,7 +17,8 @@ import {
   formatFullDate,
   formatShortDate,
   formatSharePrice,
-  formatMarketCap
+  formatMarketCap,
+  formatExampleInvestment
 } from '../utils/format.js';
 
 function IndexTooltip({ active, payload, label }) {
@@ -60,7 +61,6 @@ export default function IndexSummarySection({
 
   const periodObj = PERIODS.find((p) => p.id === periodId) || PERIODS[2];
 
-  // Mood, biggest riser & biggest faller today
   const { risingCount, totalWithMove, biggestRiser, biggestFaller } = useMemo(() => {
     const withMove = stocks.filter(
       (s) => typeof s.changePercent === 'number' && Number.isFinite(s.changePercent)
@@ -94,6 +94,8 @@ export default function IndexSummarySection({
   }
 
   const indexId = indexInfo?.id || 'FTSE100';
+  const region = indexInfo?.region || 'UK';
+  const mcapCurrency = indexInfo?.currency || 'GBP';
   const indexName = indexInfo?.name || 'FTSE 100';
   const blurb = INDEX_BLURBS[indexId] || indexInfo?.description || '';
   const level = indexInfo?.price ?? periodData.endPrice;
@@ -101,11 +103,8 @@ export default function IndexSummarySection({
   const isGain = (periodChange ?? 0) >= 0;
   const chartStroke = isGain ? 'var(--gain)' : 'var(--loss)';
 
-  const exampleEnd =
-    periodChange != null && Number.isFinite(periodChange)
-      ? Math.round(1000 * (1 + periodChange / 100))
-      : null;
-
+  const example = formatExampleInvestment(periodChange, region);
+  const totalCap = constituentData?.summary?.totalMarketCap ?? constituentData?.summary?.totalMarketCapGBP;
   const moodPct = totalWithMove > 0 ? Math.round((risingCount / totalWithMove) * 100) : 50;
 
   return (
@@ -116,11 +115,11 @@ export default function IndexSummarySection({
           <div className="min-w-0">
             <div className="index-eyebrow">
               <span>{indexName}</span>
-              {constituentData?.summary?.totalMarketCapGBP > 0 && (
+              {totalCap > 0 && (
                 <>
                   <span className="dot-sep" aria-hidden="true">·</span>
                   <InfoTooltip
-                    label={`Combined size ${formatMarketCap(constituentData.summary.totalMarketCapGBP)}`}
+                    label={`Combined size ${formatMarketCap(totalCap, mcapCurrency)}`}
                     explanation="Total market value (market capitalisation) of all tracked companies in this index combined."
                     align="left"
                   />
@@ -139,20 +138,20 @@ export default function IndexSummarySection({
           </div>
         </div>
 
-        {/* Plain-English £1,000 Box */}
+        {/* Plain-English Investment Illustration Box */}
         <div className="plain-english-box">
           <Sparkles size={16} className="shrink-0 plain-box-icon" aria-hidden="true" />
           <p>
-            {periodChange != null && exampleEnd != null ? (
+            {periodChange != null && example.endFormatted != null ? (
               <>
                 <strong>{indexName}</strong> is{' '}
                 <strong className={isGain ? 'gain-text' : 'loss-text'}>
                   {isGain ? 'up' : 'down'} {Math.abs(periodChange).toFixed(2)}%
                 </strong>{' '}
                 over {periodObj.plainLabel}.{' '}
-                <span className="mono strong">£1,000</span> invested at the start would now be
-                worth about{' '}
-                <strong className="mono">£{exampleEnd.toLocaleString('en-GB')}</strong>.
+                <span className="mono strong">{example.startFormatted}</span> invested at the
+                start would now be worth about{' '}
+                <strong className="mono">{example.endFormatted}</strong>.
               </>
             ) : (
               <>Loading {periodObj.plainLabel} figures for {indexName}…</>
@@ -196,15 +195,15 @@ export default function IndexSummarySection({
                     <stop offset="100%" stopColor={chartStroke} stopOpacity={0.01} />
                   </linearGradient>
                 </defs>
-                <CartesianGrid
-                  strokeDasharray="3 4"
-                  stroke="var(--border)"
-                  vertical={false}
-                />
+                <CartesianGrid strokeDasharray="3 4" stroke="var(--border)" vertical={false} />
                 <XAxis
                   dataKey="date"
                   tickFormatter={formatShortDate}
-                  tick={{ fill: 'var(--muted-foreground)', fontSize: 11, fontFamily: 'var(--font-mono)' }}
+                  tick={{
+                    fill: 'var(--muted-foreground)',
+                    fontSize: 11,
+                    fontFamily: 'var(--font-mono)'
+                  }}
                   axisLine={false}
                   tickLine={false}
                   minTickGap={34}
@@ -212,10 +211,14 @@ export default function IndexSummarySection({
                 <YAxis
                   domain={['auto', 'auto']}
                   tickFormatter={(v) => v.toLocaleString('en-GB', { maximumFractionDigits: 0 })}
-                  tick={{ fill: 'var(--muted-foreground)', fontSize: 11, fontFamily: 'var(--font-mono)' }}
+                  tick={{
+                    fill: 'var(--muted-foreground)',
+                    fontSize: 11,
+                    fontFamily: 'var(--font-mono)'
+                  }}
                   axisLine={false}
                   tickLine={false}
-                  width={56}
+                  width={58}
                 />
                 <Tooltip content={<IndexTooltip />} />
                 <Area
@@ -236,7 +239,6 @@ export default function IndexSummarySection({
 
       {/* Right 1/3 — Today's Mood + Biggest Riser + Biggest Faller */}
       <div className="side-highlights">
-        {/* Today's Mood */}
         <div className="surface-card mood-card">
           <div className="side-card-kicker">Today’s mood</div>
           <div className="mood-headline">
@@ -263,7 +265,6 @@ export default function IndexSummarySection({
           </div>
         </div>
 
-        {/* Biggest Riser */}
         <button
           type="button"
           className="surface-card mover-card"
@@ -295,7 +296,6 @@ export default function IndexSummarySection({
           )}
         </button>
 
-        {/* Biggest Faller */}
         <button
           type="button"
           className="surface-card mover-card"

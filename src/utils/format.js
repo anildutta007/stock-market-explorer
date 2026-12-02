@@ -1,14 +1,61 @@
-export function formatMarketCap(valueGBP) {
-  if (valueGBP == null || !Number.isFinite(valueGBP) || valueGBP <= 0) return '—';
-  if (valueGBP >= 1e12) return `£${(valueGBP / 1e12).toFixed(2)}T`;
-  if (valueGBP >= 1e9) return `£${(valueGBP / 1e9).toFixed(2)}B`;
-  if (valueGBP >= 1e6) return `£${(valueGBP / 1e6).toFixed(1)}M`;
-  return `£${Math.round(valueGBP).toLocaleString('en-GB')}`;
+function currencySymbol(currency = 'GBP') {
+  switch (currency) {
+    case 'USD':
+      return '$';
+    case 'INR':
+      return '₹';
+    case 'EUR':
+      return '€';
+    case 'GBP':
+    case 'GBp':
+    default:
+      return '£';
+  }
 }
 
-export function formatExactMarketCap(valueGBP) {
-  if (valueGBP == null || !Number.isFinite(valueGBP) || valueGBP <= 0) return 'N/A';
-  return `£${Math.round(valueGBP).toLocaleString('en-GB')}`;
+export function formatMarketCap(value, currency = 'GBP') {
+  if (value == null || !Number.isFinite(value) || value <= 0) return '—';
+  const sym = currencySymbol(currency);
+
+  if (currency === 'INR') {
+    // Indian market values: Lakh Crore (1e12 INR) & Crore (1e7 INR)
+    if (value >= 1e12) return `₹${(value / 1e12).toFixed(2)}L Cr`;
+    if (value >= 1e7) {
+      const cr = value / 1e7;
+      return cr >= 1000
+        ? `₹${Math.round(cr).toLocaleString('en-IN')} Cr`
+        : `₹${cr.toFixed(1)} Cr`;
+    }
+    return `₹${Math.round(value).toLocaleString('en-IN')}`;
+  }
+
+  if (value >= 1e12) return `${sym}${(value / 1e12).toFixed(2)}T`;
+  if (value >= 1e9) return `${sym}${(value / 1e9).toFixed(2)}B`;
+  if (value >= 1e6) return `${sym}${(value / 1e6).toFixed(1)}M`;
+  return `${sym}${Math.round(value).toLocaleString('en-GB')}`;
+}
+
+export function formatExactMarketCap(value, currency = 'GBP') {
+  if (value == null || !Number.isFinite(value) || value <= 0) return 'N/A';
+  const sym = currencySymbol(currency);
+  const locale = currency === 'INR' ? 'en-IN' : currency === 'USD' ? 'en-US' : 'en-GB';
+  return `${sym}${Math.round(value).toLocaleString(locale)}`;
+}
+
+export function formatExampleInvestment(changePct, region = 'UK') {
+  const base = region === 'IN' ? 100000 : 1000;
+  const sym = region === 'US' ? '$' : region === 'IN' ? '₹' : '£';
+  const locale = region === 'IN' ? 'en-IN' : region === 'US' ? 'en-US' : 'en-GB';
+  const startFormatted = `${sym}${base.toLocaleString(locale)}`;
+
+  if (changePct == null || !Number.isFinite(changePct)) {
+    return { startFormatted, endFormatted: null };
+  }
+  const endAmount = Math.round(base * (1 + changePct / 100));
+  return {
+    startFormatted,
+    endFormatted: `${sym}${endAmount.toLocaleString(locale)}`
+  };
 }
 
 export function formatIndexLevel(val) {
@@ -19,7 +66,7 @@ export function formatIndexLevel(val) {
 export function formatSharePrice(price, currency = 'GBp', unitMode = 'native', priceGBP = null) {
   if (price == null || !Number.isFinite(price)) return '—';
 
-  if (unitMode === 'GBP') {
+  if (unitMode === 'GBP' && (currency === 'GBp' || currency === 'GBP')) {
     const gbpVal =
       priceGBP != null && Number.isFinite(priceGBP)
         ? priceGBP
@@ -50,6 +97,12 @@ export function formatSharePrice(price, currency = 'GBp', unitMode = 'native', p
       maximumFractionDigits: 2
     })}`;
   }
+  if (currency === 'INR') {
+    return `₹${price.toLocaleString('en-IN', {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    })}`;
+  }
   if (currency === 'EUR') {
     return `€${price.toLocaleString('en-IE', {
       minimumFractionDigits: 2,
@@ -57,12 +110,6 @@ export function formatSharePrice(price, currency = 'GBp', unitMode = 'native', p
     })}`;
   }
   return `${price.toLocaleString('en-GB', { maximumFractionDigits: 2 })} ${currency}`;
-}
-
-export function convertPriceForUnit(val, currency = 'GBp', unitMode = 'native') {
-  if (val == null || !Number.isFinite(val)) return null;
-  if (unitMode === 'GBP' && currency === 'GBp') return val / 100;
-  return val;
 }
 
 export function formatPercent(val, showPlus = true) {
@@ -110,48 +157,54 @@ export function formatFullDate(isoDate) {
   });
 }
 
-export function formatMarketTime(unixSeconds) {
+export function formatMarketTime(unixSeconds, timeZone = 'Europe/London') {
   if (!unixSeconds || !Number.isFinite(unixSeconds)) return null;
   const date = new Date(unixSeconds * 1000);
   if (Number.isNaN(date.getTime())) return null;
 
   const now = new Date();
-  const londonDayFmt = new Intl.DateTimeFormat('en-GB', {
+  const dayFmt = new Intl.DateTimeFormat('en-GB', {
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-    timeZone: 'Europe/London'
+    timeZone
   });
-  const isSameLondonDay = londonDayFmt.format(date) === londonDayFmt.format(now);
+  const isSameDay = dayFmt.format(date) === dayFmt.format(now);
 
   const timeStr = new Intl.DateTimeFormat('en-GB', {
     hour: '2-digit',
     minute: '2-digit',
-    timeZone: 'Europe/London',
+    timeZone,
     timeZoneName: 'short'
   }).format(date);
 
-  if (isSameLondonDay) {
+  if (isSameDay) {
     return timeStr;
   }
 
-  const dayStr = new Intl.DateTimeFormat('en-GB', {
+  const datePart = new Intl.DateTimeFormat('en-GB', {
     day: '2-digit',
     month: 'short',
-    timeZone: 'Europe/London'
+    timeZone
   }).format(date);
 
-  return `${dayStr}, ${timeStr}`;
+  return `${datePart}, ${timeStr}`;
 }
 
 export function downloadStockCsv(stock, history) {
   if (!history?.series?.length) return;
   const currency = history.currency || stock?.currency || 'GBp';
-  const headers = ['Date', `Open (${currency})`, `High (${currency})`, `Low (${currency})`, `Close (${currency})`, 'Close (GBP)', 'Volume'];
-  const rows = history.series.map((p) => {
-    const closeGBP = currency === 'GBp' ? (p.close / 100).toFixed(4) : p.close.toFixed(4);
-    return [p.date, p.open, p.high, p.low, p.close, closeGBP, p.volume].join(',');
-  });
+  const headers = [
+    'Date',
+    `Open (${currency})`,
+    `High (${currency})`,
+    `Low (${currency})`,
+    `Close (${currency})`,
+    'Volume'
+  ];
+  const rows = history.series.map((p) =>
+    [p.date, p.open, p.high, p.low, p.close, p.volume].join(',')
+  );
   const csv = [headers.join(','), ...rows].join('\n');
   const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
   const url = URL.createObjectURL(blob);

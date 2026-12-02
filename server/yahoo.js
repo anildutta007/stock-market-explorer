@@ -255,7 +255,7 @@ export async function fetchSparks(symbols, { range = '3mo', interval = '1d', byp
     chunks.push(missing.slice(i, i + chunkSize));
   }
 
-  await runPool(chunks, 6, async (chunk) => {
+  await runPool(chunks, 10, async (chunk) => {
     try {
       const url = `https://query1.finance.yahoo.com/v8/finance/spark?symbols=${encodeURIComponent(
         chunk.join(',')

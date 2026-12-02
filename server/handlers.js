@@ -1,5 +1,6 @@
 import {
-  UK_INDICES,
+  ALL_INDICES,
+  MARKET_REGIONS,
   getConstituentsForIndex,
   getIndexMeta,
   loadConstituentsData
@@ -34,14 +35,19 @@ export async function handleHealth(_req, res) {
 export async function handleIndices(req, res) {
   try {
     const bypassCache = req.query?.refresh === '1';
-    const symbols = UK_INDICES.map((idx) => idx.symbol);
+    const regionFilter = req.query?.region ? String(req.query.region).toUpperCase() : null;
+    const targetIndices = regionFilter
+      ? ALL_INDICES.filter((i) => i.region === regionFilter)
+      : ALL_INDICES;
+
+    const symbols = targetIndices.map((idx) => idx.symbol);
 
     const [quotesMap, sparksMap] = await Promise.all([
       fetchQuotes(symbols, { bypassCache }),
       fetchSparks(symbols, { range: '3mo', interval: '1d', bypassCache })
     ]);
 
-    const indices = UK_INDICES.map((idx) => {
+    const indices = targetIndices.map((idx) => {
       const q = quotesMap.get(idx.symbol) || {};
       const spark = sparksMap.get(idx.symbol) || null;
       const constituents = getConstituentsForIndex(idx.id) || [];
@@ -59,7 +65,7 @@ export async function handleIndices(req, res) {
         fiftyTwoWeekLow: q.fiftyTwoWeekLow ?? null,
         marketState: q.marketState || 'CLOSED',
         regularMarketTime: q.regularMarketTime || null,
-        exchangeDataDelayedBy: q.exchangeDataDelayedBy ?? 15,
+        exchangeDataDelayedBy: q.exchangeDataDelayedBy ?? (idx.region === 'US' ? 0 : 15),
         threeMonthChangePct: spark?.changePct ?? null,
         threeMonthHigh: spark?.high ?? null,
         threeMonthLow: spark?.low ?? null,
@@ -71,27 +77,30 @@ export async function handleIndices(req, res) {
     setCacheHeaders(res, bypassCache, 120);
     res.status(200).json({
       updatedAt: new Date().toISOString(),
+      regions: MARKET_REGIONS,
       indices
     });
   } catch (err) {
     console.error('handleIndices error:', err);
-    res.status(500).json({ error: 'Failed to load UK market indices', details: err.message });
+    res.status(500).json({ error: 'Failed to load market indices', details: err.message });
   }
 }
 
 export async function handleConstituents(req, res, explicitIndexId = null) {
   try {
-    const rawId = explicitIndexId || req.params?.id || req.query?.index || req.query?.id || 'FTSE100';
+    const rawId =
+      explicitIndexId || req.params?.id || req.query?.index || req.query?.id || 'FTSE100';
     const indexId = String(rawId).toUpperCase();
     const meta = getIndexMeta(indexId);
     const list = getConstituentsForIndex(indexId);
 
     if (!meta || !list) {
-      return res.status(404).json({ error: `Unknown UK index: ${indexId}` });
+      return res.status(404).json({ error: `Unknown market index: ${indexId}` });
     }
 
     const bypassCache = req.query?.refresh === '1';
     const symbols = list.map((s) => s.symbol);
+    const indexCurrency = meta.currency || 'GBP';
 
     const [quotesMap, sparksMap, indexQuoteMap, indexHistory] = await Promise.all([
       fetchQuotes(symbols, { bypassCache }),
@@ -100,21 +109,24 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
       fetchHistory(meta.symbol, { range: '3mo', interval: '1d', bypassCache }).catch(() => null)
     ]);
 
-    let totalMarketCapGBP = 0;
+    let totalMarketCap = 0;
     const marketCaps = [];
 
     const enrichedRaw = list.map((item) => {
       const q = quotesMap.get(item.symbol) || {};
       const spark = sparksMap.get(item.symbol) || null;
-      const mcap =
-        typeof q.marketCapGBP === 'number' && Number.isFinite(q.marketCapGBP)
-          ? q.marketCapGBP
-          : null;
+
+      // For UK indices, use FX-normalized GBP market cap; for US/IN, use native marketCap
+      const rawCap = meta.region === 'UK' ? q.marketCapGBP ?? q.marketCap : q.marketCap;
+      const mcap = typeof rawCap === 'number' && Number.isFinite(rawCap) ? rawCap : null;
 
       if (mcap && mcap > 0) {
-        totalMarketCapGBP += mcap;
+        totalMarketCap += mcap;
         marketCaps.push(mcap);
       }
+
+      const defaultCurrency =
+        meta.region === 'US' ? 'USD' : meta.region === 'IN' ? 'INR' : 'GBp';
 
       return {
         symbol: item.symbol,
@@ -123,14 +135,17 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
         yahooName: q.shortName || item.yahooName || item.name,
         sector: item.sector || 'Unclassified',
         subIndex: item.subIndex,
-        currency: q.currency || 'GBp',
+        region: meta.region,
+        timezone: meta.timezone,
+        currency: q.currency || defaultCurrency,
+        marketCapCurrency: indexCurrency,
         price: q.price ?? spark?.endPrice ?? null,
         priceGBP: q.priceGBP ?? null,
         previousClose: q.previousClose ?? null,
         change: q.change ?? null,
         changePercent: q.changePercent ?? null,
-        marketCap: q.marketCap ?? null,
-        marketCapGBP: mcap,
+        marketCap: mcap,
+        marketCapGBP: mcap, // preserved alias used across UI components
         volume: q.volume ?? null,
         avgVolume3m: q.avgVolume3m ?? null,
         fiftyTwoWeekHigh: q.fiftyTwoWeekHigh ?? null,
@@ -157,9 +172,7 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
     const stocks = enrichedRaw
       .map((s) => {
         const weightPct =
-          s.marketCapGBP && totalMarketCapGBP > 0
-            ? (s.marketCapGBP / totalMarketCapGBP) * 100
-            : null;
+          s.marketCap && totalMarketCap > 0 ? (s.marketCap / totalMarketCap) * 100 : null;
 
         if (typeof s.threeMonthChangePct === 'number') {
           if (s.threeMonthChangePct >= 0) gainers3m++;
@@ -173,35 +186,37 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
         const sec = sectorMap.get(s.sector) || {
           sector: s.sector,
           count: 0,
-          marketCapGBP: 0,
+          marketCap: 0,
           weightedReturnSum: 0,
           weightSum: 0
         };
         sec.count += 1;
-        if (s.marketCapGBP) sec.marketCapGBP += s.marketCapGBP;
-        if (s.threeMonthChangePct != null && s.marketCapGBP) {
-          sec.weightedReturnSum += s.threeMonthChangePct * s.marketCapGBP;
-          sec.weightSum += s.marketCapGBP;
+        if (s.marketCap) sec.marketCap += s.marketCap;
+        if (s.threeMonthChangePct != null && s.marketCap) {
+          sec.weightedReturnSum += s.threeMonthChangePct * s.marketCap;
+          sec.weightSum += s.marketCap;
         }
         sectorMap.set(s.sector, sec);
 
         return { ...s, weightPct };
       })
-      .sort((a, b) => (b.marketCapGBP ?? -1) - (a.marketCapGBP ?? -1));
+      .sort((a, b) => (b.marketCap ?? -1) - (a.marketCap ?? -1));
 
     marketCaps.sort((a, b) => a - b);
-    const medianMarketCapGBP =
+    const medianMarketCap =
       marketCaps.length > 0 ? marketCaps[Math.floor(marketCaps.length / 2)] : null;
 
     const sectorBreakdown = [...sectorMap.values()]
       .map((s) => ({
         sector: s.sector,
         count: s.count,
-        marketCapGBP: s.marketCapGBP,
-        weightPct: totalMarketCapGBP > 0 ? (s.marketCapGBP / totalMarketCapGBP) * 100 : 0,
+        marketCap: s.marketCap,
+        marketCapGBP: s.marketCap,
+        marketCapCurrency: indexCurrency,
+        weightPct: totalMarketCap > 0 ? (s.marketCap / totalMarketCap) * 100 : 0,
         avgThreeMonthChangePct: s.weightSum > 0 ? s.weightedReturnSum / s.weightSum : null
       }))
-      .sort((a, b) => b.marketCapGBP - a.marketCapGBP);
+      .sort((a, b) => b.marketCap - a.marketCap);
 
     const idxQ = indexQuoteMap.get(meta.symbol) || {};
 
@@ -215,18 +230,22 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
         changePercent: idxQ.changePercent ?? null,
         marketState: idxQ.marketState || 'CLOSED',
         regularMarketTime: idxQ.regularMarketTime || null,
-        exchangeDataDelayedBy: idxQ.exchangeDataDelayedBy ?? 15,
+        exchangeDataDelayedBy: idxQ.exchangeDataDelayedBy ?? (meta.region === 'US' ? 0 : 15),
         history: indexHistory
       },
       summary: {
         constituentCount: stocks.length,
-        totalMarketCapGBP,
-        medianMarketCapGBP,
+        marketCapCurrency: indexCurrency,
+        totalMarketCap,
+        totalMarketCapGBP: totalMarketCap,
+        medianMarketCap,
+        medianMarketCapGBP: medianMarketCap,
         largestStock: stocks[0]
           ? {
               name: stocks[0].name,
               symbol: stocks[0].symbol,
-              marketCapGBP: stocks[0].marketCapGBP
+              marketCap: stocks[0].marketCap,
+              marketCapGBP: stocks[0].marketCap
             }
           : null,
         gainers3m,

@@ -1,16 +1,17 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Search,
   Star,
   X,
-  PieChart,
+  FolderKanban,
+  List,
   ChevronDown,
-  ChevronUp,
   ChevronRight
 } from 'lucide-react';
 import ChangeBadge from './ChangeBadge.jsx';
 import InfoTooltip from './InfoTooltip.jsx';
 import Sparkline from './Sparkline.jsx';
+import { PERIODS } from '../lib/market-data.js';
 import { formatSharePrice, formatMarketCap } from '../utils/format.js';
 
 const FILTERS = [
@@ -20,10 +21,142 @@ const FILTERS = [
   { id: 'following', label: 'Following' }
 ];
 
+function CompanyRowsTable({
+  stocks,
+  periodObj,
+  marketCapCurrency,
+  followingSet,
+  selectedSymbol,
+  onToggleFollow,
+  onSelectCompany
+}) {
+  return (
+    <div className="company-table-wrap">
+      <table className="company-table">
+        <thead>
+          <tr>
+            <th className="col-star" aria-label="Follow" />
+            <th className="col-company">Company</th>
+            <th className="col-price num hide-below-md">
+              <InfoTooltip
+                label="Price"
+                explanation="Latest share price in the exchange’s local currency (pence for UK, dollars for US, rupees for India)."
+                align="right"
+              />
+            </th>
+            <th className="col-today num">Today</th>
+            <th className="col-3m num hide-below-lg">
+              <InfoTooltip
+                label={periodObj.label}
+                explanation={`How the share price moved over ${periodObj.plainLabel}.`}
+                align="right"
+              />
+            </th>
+            <th className="col-size num hide-below-md">
+              <InfoTooltip
+                label="Size"
+                explanation="Market value (market capitalisation) — what it would cost to buy every share in the company today."
+                align="right"
+              />
+            </th>
+            <th className="col-chev" aria-label="Open details" />
+          </tr>
+        </thead>
+        <tbody>
+          {stocks.map((stock) => {
+            const isFollowed = followingSet.has(stock.symbol);
+            const isSelected = selectedSymbol === stock.symbol;
+            const periodMove = stock.periodChangePct ?? stock.threeMonthChangePct;
+            const periodUp = (periodMove ?? 0) >= 0;
+            const sparkPts =
+              stock.periodPoints && stock.periodPoints.length > 1
+                ? stock.periodPoints
+                : stock.spark;
+
+            return (
+              <tr
+                key={stock.symbol}
+                className={`company-row ${isSelected ? 'selected' : ''}`}
+                onClick={() => onSelectCompany(stock)}
+              >
+                <td className="col-star">
+                  <button
+                    type="button"
+                    className={`star-btn ${isFollowed ? 'followed' : ''}`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onToggleFollow(stock.symbol);
+                    }}
+                    aria-label={isFollowed ? `Unfollow ${stock.name}` : `Follow ${stock.name}`}
+                    aria-pressed={isFollowed}
+                  >
+                    <Star
+                      size={17}
+                      className="shrink-0"
+                      fill={isFollowed ? 'currentColor' : 'none'}
+                    />
+                  </button>
+                </td>
+
+                <td className="col-company">
+                  <div className="company-info min-w-0">
+                    <div className="company-title truncate">{stock.name}</div>
+                    <div className="company-sub truncate">
+                      <span className="mono">{stock.epic}</span>
+                      <span className="dot-sep" aria-hidden="true">·</span>
+                      <span>{stock.sector}</span>
+                    </div>
+                  </div>
+                </td>
+
+                <td className="col-price num mono hide-below-md">
+                  {formatSharePrice(stock.price, stock.currency, 'native')}
+                </td>
+
+                <td className="col-today num">
+                  <ChangeBadge value={stock.changePercent} size="sm" pill />
+                </td>
+
+                <td className="col-3m num hide-below-lg">
+                  <div className="cell-3m-inner">
+                    <Sparkline
+                      points={sparkPts}
+                      width={74}
+                      height={24}
+                      positive={periodUp}
+                      strokeWidth={1.65}
+                    />
+                    <ChangeBadge value={periodMove} size="sm" />
+                  </div>
+                </td>
+
+                <td className="col-size num mono hide-below-md">
+                  {formatMarketCap(
+                    stock.marketCap ?? stock.marketCapGBP,
+                    stock.marketCapCurrency || marketCapCurrency
+                  )}
+                </td>
+
+                <td className="col-chev">
+                  <ChevronRight size={16} className="shrink-0 row-chevron" aria-hidden="true" />
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export default function CompaniesSection({
   indexName,
+  periodId = '3m',
+  marketCapCurrency = 'GBP',
   stocks = [],
-  sectorBreakdown = [],
+  sectorGroups = [],
+  groupBySector,
+  onChangeGroupBySector,
   activeFilter,
   onChangeFilter,
   selectedSector,
@@ -32,10 +165,13 @@ export default function CompaniesSection({
   onToggleFollow,
   onSelectCompany,
   selectedSymbol,
-  loading
+  loading,
+  sectionRef
 }) {
   const [search, setSearch] = useState('');
-  const [showSectors, setShowSectors] = useState(false);
+  const [openSectors, setOpenSectors] = useState(() => new Set());
+
+  const periodObj = PERIODS.find((p) => p.id === periodId) || PERIODS[2];
 
   const followingCountInIndex = useMemo(
     () => stocks.filter((s) => followingSet.has(s.symbol)).length,
@@ -66,91 +202,104 @@ export default function CompaniesSection({
     } else if (activeFilter === 'falling') {
       list = [...list].sort((a, b) => (a.changePercent ?? 999) - (b.changePercent ?? 999));
     } else {
-      // Biggest & Following default to largest market value first
-      list = [...list].sort((a, b) => (b.marketCapGBP ?? -1) - (a.marketCapGBP ?? -1));
+      list = [...list].sort((a, b) => (b.marketCap ?? b.marketCapGBP ?? -1) - (a.marketCap ?? a.marketCapGBP ?? -1));
     }
 
     return list;
   }, [stocks, search, selectedSector, activeFilter, followingSet]);
 
-  const topSectors = (sectorBreakdown || []).slice(0, 10);
+  // Build filtered sector groups when in Grouped mode
+  const filteredGroups = useMemo(() => {
+    if (!groupBySector) return [];
+    const visibleMap = new Map();
+    for (const s of visibleStocks) {
+      const sec = s.sector || 'Unclassified';
+      if (!visibleMap.has(sec)) visibleMap.set(sec, []);
+      visibleMap.get(sec).push(s);
+    }
+
+    const metaMap = new Map(sectorGroups.map((g) => [g.sector, g]));
+    const groups = [];
+    for (const [secName, list] of visibleMap.entries()) {
+      const meta = metaMap.get(secName) || {
+        sector: secName,
+        marketCap: list.reduce((a, x) => a + (x.marketCap ?? 0), 0),
+        periodChangePct: null,
+        todayChangePct: null,
+        weightPct: 0
+      };
+      groups.push({
+        ...meta,
+        visibleStocks: list
+      });
+    }
+
+    return groups.sort((a, b) => (b.periodChangePct ?? -999) - (a.periodChangePct ?? -999));
+  }, [groupBySector, visibleStocks, sectorGroups]);
+
+  // Auto-open top 3 sectors when switching into grouped mode or changing index
+  useEffect(() => {
+    if (groupBySector && filteredGroups.length > 0) {
+      setOpenSectors(new Set(filteredGroups.slice(0, 3).map((g) => g.sector)));
+    }
+  }, [groupBySector, indexName, selectedSector]);
+
+  function toggleSectorOpen(secName) {
+    setOpenSectors((prev) => {
+      const next = new Set(prev);
+      if (next.has(secName)) next.delete(secName);
+      else next.add(secName);
+      return next;
+    });
+  }
+
+  function handleExpandCollapseAll() {
+    if (openSectors.size >= filteredGroups.length) {
+      setOpenSectors(new Set());
+    } else {
+      setOpenSectors(new Set(filteredGroups.map((g) => g.sector)));
+    }
+  }
 
   return (
-    <section className="surface-card companies-card" aria-label={`Companies in ${indexName}`}>
+    <section
+      ref={sectionRef}
+      className="surface-card companies-card"
+      aria-label={`Companies in ${indexName}`}
+    >
       <div className="companies-header">
         <div className="min-w-0">
-          <h2>Companies in {indexName}</h2>
+          <h2>
+            Companies in {indexName}{' '}
+            {stocks.length > 0 && (
+              <span className="count-pill mono">{visibleStocks.length}</span>
+            )}
+          </h2>
           <p className="muted-copy">
             Tap any company to see its 3-month price chart and plain-English facts.
           </p>
         </div>
 
-        {topSectors.length > 0 && (
+        {/* All shares vs Grouped by sector toggle */}
+        <div className="period-toggle" role="group" aria-label="List grouping">
           <button
             type="button"
-            className={`secondary-pill-btn ${showSectors || selectedSector !== 'ALL' ? 'is-active' : ''}`}
-            onClick={() => setShowSectors((v) => !v)}
+            className={`period-btn inline-btn ${!groupBySector ? 'active' : ''}`}
+            onClick={() => onChangeGroupBySector(false)}
           >
-            <PieChart size={15} className="shrink-0" aria-hidden="true" />
-            <span>
-              {selectedSector !== 'ALL' ? `Sector: ${selectedSector}` : 'Browse by sector'}
-            </span>
-            {showSectors ? (
-              <ChevronUp size={15} className="shrink-0" aria-hidden="true" />
-            ) : (
-              <ChevronDown size={15} className="shrink-0" aria-hidden="true" />
-            )}
+            <List size={14} className="shrink-0" aria-hidden="true" />
+            <span>All shares</span>
           </button>
-        )}
-      </div>
-
-      {/* Collapsible Sector Breakdown (Section 9 improvement) */}
-      {showSectors && topSectors.length > 0 && (
-        <div className="sector-drawer">
-          <div className="sector-drawer-head">
-            <span className="muted-copy">
-              Tap a sector to filter the list — bars show each sector’s share of {indexName}.
-            </span>
-            {selectedSector !== 'ALL' && (
-              <button
-                type="button"
-                className="text-link-btn"
-                onClick={() => onSelectSector('ALL')}
-              >
-                Show all sectors
-              </button>
-            )}
-          </div>
-          <div className="sector-chips-grid">
-            {topSectors.map((sec) => {
-              const isSelected = selectedSector === sec.sector;
-              return (
-                <button
-                  key={sec.sector}
-                  type="button"
-                  className={`sector-tile ${isSelected ? 'active' : ''}`}
-                  onClick={() => onSelectSector(isSelected ? 'ALL' : sec.sector)}
-                >
-                  <div className="sector-tile-top">
-                    <span className="truncate sector-tile-name">{sec.sector}</span>
-                    <span className="mono sector-tile-val">{formatMarketCap(sec.marketCapGBP)}</span>
-                  </div>
-                  <div className="sector-tile-bar">
-                    <div
-                      className="sector-tile-fill"
-                      style={{ width: `${Math.min(100, Math.max(4, sec.weightPct * 2.5))}%` }}
-                    />
-                  </div>
-                  <div className="sector-tile-meta">
-                    <span>{sec.count} {sec.count === 1 ? 'company' : 'companies'}</span>
-                    <span className="mono">{sec.weightPct.toFixed(1)}%</span>
-                  </div>
-                </button>
-              );
-            })}
-          </div>
+          <button
+            type="button"
+            className={`period-btn inline-btn ${groupBySector ? 'active' : ''}`}
+            onClick={() => onChangeGroupBySector(true)}
+          >
+            <FolderKanban size={14} className="shrink-0" aria-hidden="true" />
+            <span>Group by sector</span>
+          </button>
         </div>
-      )}
+      </div>
 
       {/* Search + Filter Pills */}
       <div className="companies-toolbar">
@@ -203,27 +352,27 @@ export default function CompaniesSection({
         </div>
       </div>
 
-      {/* Active Sector Pill Banner */}
+      {/* Active Sector Banner */}
       {selectedSector !== 'ALL' && (
         <div className="active-filter-strip">
           <span>
-            Showing companies in <strong>{selectedSector}</strong>
+            Filtered to sector: <strong>{selectedSector}</strong>
           </span>
           <button
             type="button"
             className="text-link-btn"
             onClick={() => onSelectSector('ALL')}
           >
-            Clear filter
+            Show all sectors
           </button>
         </div>
       )}
 
-      {/* List / Table */}
+      {/* Content */}
       {loading ? (
         <div className="list-loading">
           <div className="loading-spinner" />
-          <p>Fetching live London Stock Exchange prices for {indexName}…</p>
+          <p>Loading prices and sector performance for {indexName}…</p>
         </div>
       ) : visibleStocks.length === 0 ? (
         <div className="empty-list-state">
@@ -267,118 +416,95 @@ export default function CompaniesSection({
             </>
           )}
         </div>
-      ) : (
-        <div className="company-table-wrap">
-          <table className="company-table">
-            <thead>
-              <tr>
-                <th className="col-star" aria-label="Follow" />
-                <th className="col-company">Company</th>
-                <th className="col-price num hide-below-md">
-                  <InfoTooltip
-                    label="Price"
-                    explanation="Latest share price on the London Stock Exchange, usually quoted in pence (p)."
-                    align="right"
-                  />
-                </th>
-                <th className="col-today num">Today</th>
-                <th className="col-3m num hide-below-lg">
-                  <InfoTooltip
-                    label="Last 3 months"
-                    explanation="How the share price moved over the last 3 months (roughly 65 trading days)."
-                    align="right"
-                  />
-                </th>
-                <th className="col-size num hide-below-md">
-                  <InfoTooltip
-                    label="Size"
-                    explanation="Market value (market capitalisation) — what it would cost to buy every share in the company today."
-                    align="right"
-                  />
-                </th>
-                <th className="col-chev" aria-label="Open details" />
-              </tr>
-            </thead>
-            <tbody>
-              {visibleStocks.map((stock) => {
-                const isFollowed = followingSet.has(stock.symbol);
-                const isSelected = selectedSymbol === stock.symbol;
-                const m3Up = (stock.threeMonthChangePct ?? 0) >= 0;
+      ) : groupBySector ? (
+        <div className="sector-groups-stack">
+          <div className="sector-groups-bar">
+            <span className="muted-copy">
+              Grouped into <strong>{filteredGroups.length}</strong>{' '}
+              {filteredGroups.length === 1 ? 'sector' : 'sectors'}, ordered by{' '}
+              {periodObj.label} performance
+            </span>
+            {filteredGroups.length > 1 && (
+              <button
+                type="button"
+                className="text-link-btn"
+                onClick={handleExpandCollapseAll}
+              >
+                {openSectors.size >= filteredGroups.length ? 'Collapse all' : 'Expand all'}
+              </button>
+            )}
+          </div>
 
-                return (
-                  <tr
-                    key={stock.symbol}
-                    className={`company-row ${isSelected ? 'selected' : ''}`}
-                    onClick={() => onSelectCompany(stock)}
-                  >
-                    <td className="col-star">
-                      <button
-                        type="button"
-                        className={`star-btn ${isFollowed ? 'followed' : ''}`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          onToggleFollow(stock.symbol);
-                        }}
-                        aria-label={
-                          isFollowed
-                            ? `Unfollow ${stock.name}`
-                            : `Follow ${stock.name}`
-                        }
-                        aria-pressed={isFollowed}
-                      >
-                        <Star
-                          size={17}
-                          className="shrink-0"
-                          fill={isFollowed ? 'currentColor' : 'none'}
-                        />
-                      </button>
-                    </td>
-
-                    <td className="col-company">
-                      <div className="company-info min-w-0">
-                        <div className="company-title truncate">{stock.name}</div>
-                        <div className="company-sub truncate">
-                          <span className="mono">{stock.epic}</span>
-                          <span className="dot-sep" aria-hidden="true">·</span>
-                          <span>{stock.sector}</span>
-                        </div>
+          {filteredGroups.map((group) => {
+            const isOpen = openSectors.has(group.sector) || Boolean(search.trim());
+            return (
+              <div key={group.sector} className="sector-group-box">
+                <button
+                  type="button"
+                  className={`sector-group-header ${isOpen ? 'open' : ''}`}
+                  onClick={() => toggleSectorOpen(group.sector)}
+                  aria-expanded={isOpen}
+                >
+                  <div className="sector-group-left min-w-0">
+                    {isOpen ? (
+                      <ChevronDown size={18} className="shrink-0" />
+                    ) : (
+                      <ChevronRight size={18} className="shrink-0" />
+                    )}
+                    <div className="min-w-0">
+                      <div className="sector-group-title truncate">{group.sector}</div>
+                      <div className="sector-group-meta">
+                        <span>
+                          {group.visibleStocks.length}{' '}
+                          {group.visibleStocks.length === 1 ? 'company' : 'companies'}
+                        </span>
+                        <span className="dot-sep">·</span>
+                        <span className="mono">
+                          {formatMarketCap(group.marketCap, marketCapCurrency)}
+                        </span>
                       </div>
-                    </td>
+                    </div>
+                  </div>
 
-                    <td className="col-price num mono hide-below-md">
-                      {formatSharePrice(stock.price, stock.currency, 'native')}
-                    </td>
+                  <div className="sector-group-stats">
+                    <div className="sector-stat-col hide-xs">
+                      <span className="sector-stat-label">Today</span>
+                      <ChangeBadge value={group.todayChangePct} size="sm" />
+                    </div>
+                    <div className="sector-stat-col">
+                      <span className="sector-stat-label">{periodObj.shortTag}</span>
+                      <ChangeBadge value={group.periodChangePct} size="sm" pill />
+                    </div>
+                  </div>
+                </button>
 
-                    <td className="col-today num">
-                      <ChangeBadge value={stock.changePercent} size="sm" pill />
-                    </td>
-
-                    <td className="col-3m num hide-below-lg">
-                      <div className="cell-3m-inner">
-                        <Sparkline
-                          points={stock.spark}
-                          width={74}
-                          height={24}
-                          positive={m3Up}
-                          strokeWidth={1.65}
-                        />
-                        <ChangeBadge value={stock.threeMonthChangePct} size="sm" />
-                      </div>
-                    </td>
-
-                    <td className="col-size num mono hide-below-md">
-                      {formatMarketCap(stock.marketCapGBP)}
-                    </td>
-
-                    <td className="col-chev">
-                      <ChevronRight size={16} className="shrink-0 row-chevron" aria-hidden="true" />
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+                {isOpen && (
+                  <div className="sector-group-body">
+                    <CompanyRowsTable
+                      stocks={group.visibleStocks}
+                      periodObj={periodObj}
+                      marketCapCurrency={marketCapCurrency}
+                      followingSet={followingSet}
+                      selectedSymbol={selectedSymbol}
+                      onToggleFollow={onToggleFollow}
+                      onSelectCompany={onSelectCompany}
+                    />
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
+      ) : (
+        <CompanyRowsTable
+          stocks={visibleStocks}
+          periodObj={periodObj}
+          marketCapCurrency={marketCapCurrency}
+          followingSet={followingSet}
+          selectedSymbol={selectedSymbol}
+          onToggleFollow={onToggleFollow}
+          onSelectCompany={onSelectCompany}
+        />
       )}
     </section>
   );

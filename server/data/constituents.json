@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:21:58.928Z",
+  "updatedAt": "2026-12-02T10:21:51.959Z",
   "indices": {
     "FTSE100": [
       {
@@ -3409,6 +3409,5452 @@
         "symbol": "SER.L",
         "sector": "Oil, Gas and Coal",
         "yahooName": "Serica Energy"
+      }
+    ],
+    "SP500": [
+      {
+        "name": "3M",
+        "epic": "MMM",
+        "symbol": "MMM",
+        "sector": "Industrials",
+        "yahooName": "3M Company"
+      },
+      {
+        "name": "A. O. Smith",
+        "epic": "AOS",
+        "symbol": "AOS",
+        "sector": "Industrials",
+        "yahooName": "A.O. Smith Corporation"
+      },
+      {
+        "name": "Abbott Laboratories",
+        "epic": "ABT",
+        "symbol": "ABT",
+        "sector": "Health Care",
+        "yahooName": "Abbott Laboratories"
+      },
+      {
+        "name": "AbbVie",
+        "epic": "ABBV",
+        "symbol": "ABBV",
+        "sector": "Health Care",
+        "yahooName": "AbbVie Inc."
+      },
+      {
+        "name": "Accenture",
+        "epic": "ACN",
+        "symbol": "ACN",
+        "sector": "Information Technology",
+        "yahooName": "Accenture plc"
+      },
+      {
+        "name": "Adobe Inc.",
+        "epic": "ADBE",
+        "symbol": "ADBE",
+        "sector": "Information Technology",
+        "yahooName": "Adobe Inc."
+      },
+      {
+        "name": "Advanced Micro Devices",
+        "epic": "AMD",
+        "symbol": "AMD",
+        "sector": "Information Technology",
+        "yahooName": "Advanced Micro Devices, Inc."
+      },
+      {
+        "name": "AES Corporation",
+        "epic": "AES",
+        "symbol": "AES",
+        "sector": "Utilities",
+        "yahooName": "The AES Corporation"
+      },
+      {
+        "name": "Aflac",
+        "epic": "AFL",
+        "symbol": "AFL",
+        "sector": "Financials",
+        "yahooName": "AFLAC Incorporated"
+      },
+      {
+        "name": "Agilent Technologies",
+        "epic": "A",
+        "symbol": "A",
+        "sector": "Health Care",
+        "yahooName": "Agilent Technologies, Inc."
+      },
+      {
+        "name": "Air Products",
+        "epic": "APD",
+        "symbol": "APD",
+        "sector": "Materials",
+        "yahooName": "Air Products and Chemicals, Inc"
+      },
+      {
+        "name": "Airbnb",
+        "epic": "ABNB",
+        "symbol": "ABNB",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Airbnb, Inc."
+      },
+      {
+        "name": "Akamai Technologies",
+        "epic": "AKAM",
+        "symbol": "AKAM",
+        "sector": "Information Technology",
+        "yahooName": "Akamai Technologies, Inc."
+      },
+      {
+        "name": "Albemarle Corporation",
+        "epic": "ALB",
+        "symbol": "ALB",
+        "sector": "Materials",
+        "yahooName": "Albemarle Corporation"
+      },
+      {
+        "name": "Alexandria Real Estate Equities",
+        "epic": "ARE",
+        "symbol": "ARE",
+        "sector": "Real Estate",
+        "yahooName": "Alexandria Real Estate Equities"
+      },
+      {
+        "name": "Align Technology",
+        "epic": "ALGN",
+        "symbol": "ALGN",
+        "sector": "Health Care",
+        "yahooName": "Align Technology, Inc."
+      },
+      {
+        "name": "Allegion",
+        "epic": "ALLE",
+        "symbol": "ALLE",
+        "sector": "Industrials",
+        "yahooName": "Allegion plc"
+      },
+      {
+        "name": "Alliant Energy",
+        "epic": "LNT",
+        "symbol": "LNT",
+        "sector": "Utilities",
+        "yahooName": "Alliant Energy Corporation"
+      },
+      {
+        "name": "Allstate",
+        "epic": "ALL",
+        "symbol": "ALL",
+        "sector": "Financials",
+        "yahooName": "Allstate Corporation (The)"
+      },
+      {
+        "name": "Alphabet Inc. (Class A)",
+        "epic": "GOOGL",
+        "symbol": "GOOGL",
+        "sector": "Communication Services",
+        "yahooName": "Alphabet Inc."
+      },
+      {
+        "name": "Alphabet Inc. (Class C)",
+        "epic": "GOOG",
+        "symbol": "GOOG",
+        "sector": "Communication Services",
+        "yahooName": "Alphabet Inc."
+      },
+      {
+        "name": "Altria",
+        "epic": "MO",
+        "symbol": "MO",
+        "sector": "Consumer Staples",
+        "yahooName": "Altria Group, Inc."
+      },
+      {
+        "name": "Amazon",
+        "epic": "AMZN",
+        "symbol": "AMZN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Amazon.com, Inc."
+      },
+      {
+        "name": "Amcor",
+        "epic": "AMCR",
+        "symbol": "AMCR",
+        "sector": "Materials",
+        "yahooName": "Amcor plc"
+      },
+      {
+        "name": "Ameren",
+        "epic": "AEE",
+        "symbol": "AEE",
+        "sector": "Utilities",
+        "yahooName": "Ameren Corporation"
+      },
+      {
+        "name": "American Electric Power",
+        "epic": "AEP",
+        "symbol": "AEP",
+        "sector": "Utilities",
+        "yahooName": "American Electric Power Company"
+      },
+      {
+        "name": "American Express",
+        "epic": "AXP",
+        "symbol": "AXP",
+        "sector": "Financials",
+        "yahooName": "American Express Company"
+      },
+      {
+        "name": "American International Group",
+        "epic": "AIG",
+        "symbol": "AIG",
+        "sector": "Financials",
+        "yahooName": "American International Group, I"
+      },
+      {
+        "name": "American Tower",
+        "epic": "AMT",
+        "symbol": "AMT",
+        "sector": "Real Estate",
+        "yahooName": "American Tower Corporation (REI"
+      },
+      {
+        "name": "American Water Works",
+        "epic": "AWK",
+        "symbol": "AWK",
+        "sector": "Utilities",
+        "yahooName": "American Water Works Company, I"
+      },
+      {
+        "name": "Ameriprise Financial",
+        "epic": "AMP",
+        "symbol": "AMP",
+        "sector": "Financials",
+        "yahooName": "Ameriprise Financial, Inc."
+      },
+      {
+        "name": "Ametek",
+        "epic": "AME",
+        "symbol": "AME",
+        "sector": "Industrials",
+        "yahooName": "AMETEK, Inc."
+      },
+      {
+        "name": "Amgen",
+        "epic": "AMGN",
+        "symbol": "AMGN",
+        "sector": "Health Care",
+        "yahooName": "Amgen Inc."
+      },
+      {
+        "name": "Amphenol",
+        "epic": "APH",
+        "symbol": "APH",
+        "sector": "Information Technology",
+        "yahooName": "Amphenol Corporation"
+      },
+      {
+        "name": "Analog Devices",
+        "epic": "ADI",
+        "symbol": "ADI",
+        "sector": "Information Technology",
+        "yahooName": "Analog Devices, Inc."
+      },
+      {
+        "name": "Aon plc",
+        "epic": "AON",
+        "symbol": "AON",
+        "sector": "Financials",
+        "yahooName": "Aon plc"
+      },
+      {
+        "name": "APA Corporation",
+        "epic": "APA",
+        "symbol": "APA",
+        "sector": "Energy",
+        "yahooName": "APA Corporation"
+      },
+      {
+        "name": "Apollo Global Management",
+        "epic": "APO",
+        "symbol": "APO",
+        "sector": "Financials",
+        "yahooName": "Apollo Global Management, Inc. "
+      },
+      {
+        "name": "Apple Inc.",
+        "epic": "AAPL",
+        "symbol": "AAPL",
+        "sector": "Information Technology",
+        "yahooName": "Apple Inc."
+      },
+      {
+        "name": "Applied Materials",
+        "epic": "AMAT",
+        "symbol": "AMAT",
+        "sector": "Information Technology",
+        "yahooName": "Applied Materials, Inc."
+      },
+      {
+        "name": "AppLovin",
+        "epic": "APP",
+        "symbol": "APP",
+        "sector": "Communication Services",
+        "yahooName": "Applovin Corporation"
+      },
+      {
+        "name": "Aptiv",
+        "epic": "APTV",
+        "symbol": "APTV",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Aptiv PLC"
+      },
+      {
+        "name": "Arch Capital Group",
+        "epic": "ACGL",
+        "symbol": "ACGL",
+        "sector": "Financials",
+        "yahooName": "Arch Capital Group Ltd."
+      },
+      {
+        "name": "Archer Daniels Midland",
+        "epic": "ADM",
+        "symbol": "ADM",
+        "sector": "Consumer Staples",
+        "yahooName": "Archer-Daniels-Midland Company"
+      },
+      {
+        "name": "Ares Management",
+        "epic": "ARES",
+        "symbol": "ARES",
+        "sector": "Financials",
+        "yahooName": "Ares Management Corporation"
+      },
+      {
+        "name": "Arista Networks",
+        "epic": "ANET",
+        "symbol": "ANET",
+        "sector": "Information Technology",
+        "yahooName": "Arista Networks, Inc."
+      },
+      {
+        "name": "Arthur J. Gallagher & Co.",
+        "epic": "AJG",
+        "symbol": "AJG",
+        "sector": "Financials",
+        "yahooName": "Arthur J. Gallagher & Co."
+      },
+      {
+        "name": "Assurant",
+        "epic": "AIZ",
+        "symbol": "AIZ",
+        "sector": "Financials",
+        "yahooName": "Assurant, Inc."
+      },
+      {
+        "name": "AT&T",
+        "epic": "T",
+        "symbol": "T",
+        "sector": "Communication Services",
+        "yahooName": "AT&T Inc."
+      },
+      {
+        "name": "Atmos Energy",
+        "epic": "ATO",
+        "symbol": "ATO",
+        "sector": "Utilities",
+        "yahooName": "Atmos Energy Corporation"
+      },
+      {
+        "name": "Autodesk",
+        "epic": "ADSK",
+        "symbol": "ADSK",
+        "sector": "Information Technology",
+        "yahooName": "Autodesk, Inc."
+      },
+      {
+        "name": "Automatic Data Processing",
+        "epic": "ADP",
+        "symbol": "ADP",
+        "sector": "Industrials",
+        "yahooName": "Automatic Data Processing, Inc."
+      },
+      {
+        "name": "AutoZone",
+        "epic": "AZO",
+        "symbol": "AZO",
+        "sector": "Consumer Discretionary",
+        "yahooName": "AutoZone, Inc."
+      },
+      {
+        "name": "Avery Dennison",
+        "epic": "AVY",
+        "symbol": "AVY",
+        "sector": "Materials",
+        "yahooName": "Avery Dennison Corporation"
+      },
+      {
+        "name": "Axon Enterprise",
+        "epic": "AXON",
+        "symbol": "AXON",
+        "sector": "Industrials",
+        "yahooName": "Axon Enterprise, Inc."
+      },
+      {
+        "name": "Baker Hughes",
+        "epic": "BKR",
+        "symbol": "BKR",
+        "sector": "Energy",
+        "yahooName": "Baker Hughes Company"
+      },
+      {
+        "name": "Ball Corporation",
+        "epic": "BALL",
+        "symbol": "BALL",
+        "sector": "Materials",
+        "yahooName": "Ball Corporation"
+      },
+      {
+        "name": "Bank of America",
+        "epic": "BAC",
+        "symbol": "BAC",
+        "sector": "Financials",
+        "yahooName": "Bank of America Corporation"
+      },
+      {
+        "name": "Baxter International",
+        "epic": "BAX",
+        "symbol": "BAX",
+        "sector": "Health Care",
+        "yahooName": "Baxter International Inc."
+      },
+      {
+        "name": "Becton Dickinson",
+        "epic": "BDX",
+        "symbol": "BDX",
+        "sector": "Health Care",
+        "yahooName": "Becton, Dickinson and Company"
+      },
+      {
+        "name": "Berkshire Hathaway",
+        "epic": "BRK-B",
+        "symbol": "BRK-B",
+        "sector": "Financials",
+        "yahooName": "Berkshire Hathaway Inc. New"
+      },
+      {
+        "name": "Best Buy",
+        "epic": "BBY",
+        "symbol": "BBY",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Best Buy Co., Inc."
+      },
+      {
+        "name": "Bio-Techne",
+        "epic": "TECH",
+        "symbol": "TECH",
+        "sector": "Health Care",
+        "yahooName": "Bio-Techne Corp"
+      },
+      {
+        "name": "Biogen",
+        "epic": "BIIB",
+        "symbol": "BIIB",
+        "sector": "Health Care",
+        "yahooName": "Biogen Inc."
+      },
+      {
+        "name": "BlackRock",
+        "epic": "BLK",
+        "symbol": "BLK",
+        "sector": "Financials",
+        "yahooName": "BlackRock, Inc."
+      },
+      {
+        "name": "Blackstone Inc.",
+        "epic": "BX",
+        "symbol": "BX",
+        "sector": "Financials",
+        "yahooName": "Blackstone Inc."
+      },
+      {
+        "name": "Block, Inc.",
+        "epic": "XYZ",
+        "symbol": "XYZ",
+        "sector": "Financials",
+        "yahooName": "Block, Inc."
+      },
+      {
+        "name": "Bloom Energy",
+        "epic": "BE",
+        "symbol": "BE",
+        "sector": "Industrials",
+        "yahooName": "Bloom Energy Corporation"
+      },
+      {
+        "name": "BNY Mellon",
+        "epic": "BNY",
+        "symbol": "BNY",
+        "sector": "Financials",
+        "yahooName": "The Bank of New York Mellon Cor"
+      },
+      {
+        "name": "Boeing",
+        "epic": "BA",
+        "symbol": "BA",
+        "sector": "Industrials",
+        "yahooName": "Boeing Company (The)"
+      },
+      {
+        "name": "Booking Holdings",
+        "epic": "BKNG",
+        "symbol": "BKNG",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Booking Holdings Inc. Common St"
+      },
+      {
+        "name": "Boston Scientific",
+        "epic": "BSX",
+        "symbol": "BSX",
+        "sector": "Health Care",
+        "yahooName": "Boston Scientific Corporation"
+      },
+      {
+        "name": "Bristol Myers Squibb",
+        "epic": "BMY",
+        "symbol": "BMY",
+        "sector": "Health Care",
+        "yahooName": "Bristol-Myers Squibb Company"
+      },
+      {
+        "name": "Broadcom",
+        "epic": "AVGO",
+        "symbol": "AVGO",
+        "sector": "Information Technology",
+        "yahooName": "Broadcom Inc."
+      },
+      {
+        "name": "Broadridge Financial Solutions",
+        "epic": "BR",
+        "symbol": "BR",
+        "sector": "Industrials",
+        "yahooName": "Broadridge Financial Solutions,"
+      },
+      {
+        "name": "Brown & Brown",
+        "epic": "BRO",
+        "symbol": "BRO",
+        "sector": "Financials",
+        "yahooName": "Brown & Brown, Inc."
+      },
+      {
+        "name": "Brown–Forman",
+        "epic": "BF-B",
+        "symbol": "BF-B",
+        "sector": "Consumer Staples",
+        "yahooName": "Brown Forman Inc"
+      },
+      {
+        "name": "Bunge Global",
+        "epic": "BG",
+        "symbol": "BG",
+        "sector": "Consumer Staples",
+        "yahooName": "Bunge Limited"
+      },
+      {
+        "name": "BXP, Inc.",
+        "epic": "BXP",
+        "symbol": "BXP",
+        "sector": "Real Estate",
+        "yahooName": "BXP, Inc."
+      },
+      {
+        "name": "C.H. Robinson",
+        "epic": "CHRW",
+        "symbol": "CHRW",
+        "sector": "Industrials",
+        "yahooName": "C.H. Robinson Worldwide, Inc."
+      },
+      {
+        "name": "Cadence Design Systems",
+        "epic": "CDNS",
+        "symbol": "CDNS",
+        "sector": "Information Technology",
+        "yahooName": "Cadence Design Systems, Inc."
+      },
+      {
+        "name": "Camden Property Trust",
+        "epic": "CPT",
+        "symbol": "CPT",
+        "sector": "Real Estate",
+        "yahooName": "Camden Property Trust"
+      },
+      {
+        "name": "Capital One",
+        "epic": "COF",
+        "symbol": "COF",
+        "sector": "Financials",
+        "yahooName": "Capital One Financial Corporati"
+      },
+      {
+        "name": "Cardinal Health",
+        "epic": "CAH",
+        "symbol": "CAH",
+        "sector": "Health Care",
+        "yahooName": "Cardinal Health, Inc."
+      },
+      {
+        "name": "Carnival Corporation",
+        "epic": "CCL",
+        "symbol": "CCL",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Carnival Corporation Ltd."
+      },
+      {
+        "name": "Carrier Global",
+        "epic": "CARR",
+        "symbol": "CARR",
+        "sector": "Industrials",
+        "yahooName": "Carrier Global Corporation"
+      },
+      {
+        "name": "Carvana",
+        "epic": "CVNA",
+        "symbol": "CVNA",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Carvana Co."
+      },
+      {
+        "name": "Casey's",
+        "epic": "CASY",
+        "symbol": "CASY",
+        "sector": "Consumer Staples",
+        "yahooName": "Caseys General Stores, Inc."
+      },
+      {
+        "name": "Caterpillar Inc.",
+        "epic": "CAT",
+        "symbol": "CAT",
+        "sector": "Industrials",
+        "yahooName": "Caterpillar, Inc."
+      },
+      {
+        "name": "Cboe Global Markets",
+        "epic": "CBOE",
+        "symbol": "CBOE",
+        "sector": "Financials",
+        "yahooName": "Cboe Global Markets, Inc."
+      },
+      {
+        "name": "CBRE Group",
+        "epic": "CBRE",
+        "symbol": "CBRE",
+        "sector": "Real Estate",
+        "yahooName": "CBRE Group Inc"
+      },
+      {
+        "name": "CDW Corporation",
+        "epic": "CDW",
+        "symbol": "CDW",
+        "sector": "Information Technology",
+        "yahooName": "CDW Corporation"
+      },
+      {
+        "name": "Cencora",
+        "epic": "COR",
+        "symbol": "COR",
+        "sector": "Health Care",
+        "yahooName": "Cencora, Inc."
+      },
+      {
+        "name": "Centene Corporation",
+        "epic": "CNC",
+        "symbol": "CNC",
+        "sector": "Health Care",
+        "yahooName": "Centene Corporation"
+      },
+      {
+        "name": "CenterPoint Energy",
+        "epic": "CNP",
+        "symbol": "CNP",
+        "sector": "Utilities",
+        "yahooName": "CenterPoint Energy, Inc (Holdin"
+      },
+      {
+        "name": "CF Industries",
+        "epic": "CF",
+        "symbol": "CF",
+        "sector": "Materials",
+        "yahooName": "CF Industries Holdings, Inc."
+      },
+      {
+        "name": "Charles River Laboratories",
+        "epic": "CRL",
+        "symbol": "CRL",
+        "sector": "Health Care",
+        "yahooName": "Charles River Laboratories Inte"
+      },
+      {
+        "name": "Charles Schwab Corporation",
+        "epic": "SCHW",
+        "symbol": "SCHW",
+        "sector": "Financials",
+        "yahooName": "Charles Schwab Corporation (The"
+      },
+      {
+        "name": "Charter Communications",
+        "epic": "CHTR",
+        "symbol": "CHTR",
+        "sector": "Communication Services",
+        "yahooName": "Charter Communications, Inc."
+      },
+      {
+        "name": "Chevron Corporation",
+        "epic": "CVX",
+        "symbol": "CVX",
+        "sector": "Energy",
+        "yahooName": "Chevron Corporation"
+      },
+      {
+        "name": "Chipotle Mexican Grill",
+        "epic": "CMG",
+        "symbol": "CMG",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Chipotle Mexican Grill, Inc."
+      },
+      {
+        "name": "Chubb Limited",
+        "epic": "CB",
+        "symbol": "CB",
+        "sector": "Financials",
+        "yahooName": "Chubb Limited"
+      },
+      {
+        "name": "Church & Dwight",
+        "epic": "CHD",
+        "symbol": "CHD",
+        "sector": "Consumer Staples",
+        "yahooName": "Church & Dwight Company, Inc."
+      },
+      {
+        "name": "Ciena",
+        "epic": "CIEN",
+        "symbol": "CIEN",
+        "sector": "Information Technology",
+        "yahooName": "Ciena Corporation"
+      },
+      {
+        "name": "Cigna",
+        "epic": "CI",
+        "symbol": "CI",
+        "sector": "Health Care",
+        "yahooName": "The Cigna Group"
+      },
+      {
+        "name": "Cincinnati Financial",
+        "epic": "CINF",
+        "symbol": "CINF",
+        "sector": "Financials",
+        "yahooName": "Cincinnati Financial Corporatio"
+      },
+      {
+        "name": "Cintas",
+        "epic": "CTAS",
+        "symbol": "CTAS",
+        "sector": "Industrials",
+        "yahooName": "Cintas Corporation"
+      },
+      {
+        "name": "Cisco",
+        "epic": "CSCO",
+        "symbol": "CSCO",
+        "sector": "Information Technology",
+        "yahooName": "Cisco Systems, Inc."
+      },
+      {
+        "name": "Citigroup",
+        "epic": "C",
+        "symbol": "C",
+        "sector": "Financials",
+        "yahooName": "Citigroup, Inc."
+      },
+      {
+        "name": "Citizens Financial Group",
+        "epic": "CFG",
+        "symbol": "CFG",
+        "sector": "Financials",
+        "yahooName": "Citizens Financial Group, Inc."
+      },
+      {
+        "name": "Clorox",
+        "epic": "CLX",
+        "symbol": "CLX",
+        "sector": "Consumer Staples",
+        "yahooName": "Clorox Company (The)"
+      },
+      {
+        "name": "CME Group",
+        "epic": "CME",
+        "symbol": "CME",
+        "sector": "Financials",
+        "yahooName": "CME Group Inc."
+      },
+      {
+        "name": "CMS Energy",
+        "epic": "CMS",
+        "symbol": "CMS",
+        "sector": "Utilities",
+        "yahooName": "CMS Energy Corporation"
+      },
+      {
+        "name": "Coca-Cola Company (The)",
+        "epic": "KO",
+        "symbol": "KO",
+        "sector": "Consumer Staples",
+        "yahooName": "Coca-Cola Company (The)"
+      },
+      {
+        "name": "Cognizant",
+        "epic": "CTSH",
+        "symbol": "CTSH",
+        "sector": "Information Technology",
+        "yahooName": "Cognizant Technology Solutions "
+      },
+      {
+        "name": "Coherent Corp.",
+        "epic": "COHR",
+        "symbol": "COHR",
+        "sector": "Information Technology",
+        "yahooName": "Coherent Corp."
+      },
+      {
+        "name": "Coinbase",
+        "epic": "COIN",
+        "symbol": "COIN",
+        "sector": "Financials",
+        "yahooName": "Coinbase Global, Inc."
+      },
+      {
+        "name": "Colgate-Palmolive",
+        "epic": "CL",
+        "symbol": "CL",
+        "sector": "Consumer Staples",
+        "yahooName": "Colgate-Palmolive Company"
+      },
+      {
+        "name": "Comcast",
+        "epic": "CMCSA",
+        "symbol": "CMCSA",
+        "sector": "Communication Services",
+        "yahooName": "Comcast Corporation"
+      },
+      {
+        "name": "Comfort Systems USA",
+        "epic": "FIX",
+        "symbol": "FIX",
+        "sector": "Industrials",
+        "yahooName": "Comfort Systems USA, Inc."
+      },
+      {
+        "name": "ConocoPhillips",
+        "epic": "COP",
+        "symbol": "COP",
+        "sector": "Energy",
+        "yahooName": "ConocoPhillips"
+      },
+      {
+        "name": "Consolidated Edison",
+        "epic": "ED",
+        "symbol": "ED",
+        "sector": "Utilities",
+        "yahooName": "Consolidated Edison, Inc."
+      },
+      {
+        "name": "Constellation Brands",
+        "epic": "STZ",
+        "symbol": "STZ",
+        "sector": "Consumer Staples",
+        "yahooName": "Constellation Brands, Inc."
+      },
+      {
+        "name": "Constellation Energy",
+        "epic": "CEG",
+        "symbol": "CEG",
+        "sector": "Utilities",
+        "yahooName": "Constellation Energy Corporatio"
+      },
+      {
+        "name": "Cooper Companies (The)",
+        "epic": "COO",
+        "symbol": "COO",
+        "sector": "Health Care",
+        "yahooName": "The Cooper Companies, Inc."
+      },
+      {
+        "name": "Copart",
+        "epic": "CPRT",
+        "symbol": "CPRT",
+        "sector": "Industrials",
+        "yahooName": "Copart, Inc."
+      },
+      {
+        "name": "Corning Inc.",
+        "epic": "GLW",
+        "symbol": "GLW",
+        "sector": "Information Technology",
+        "yahooName": "Corning Incorporated"
+      },
+      {
+        "name": "Corpay",
+        "epic": "CPAY",
+        "symbol": "CPAY",
+        "sector": "Financials",
+        "yahooName": "Corpay, Inc."
+      },
+      {
+        "name": "CoStar Group",
+        "epic": "CSGP",
+        "symbol": "CSGP",
+        "sector": "Real Estate",
+        "yahooName": "CoStar Group, Inc."
+      },
+      {
+        "name": "Costco",
+        "epic": "COST",
+        "symbol": "COST",
+        "sector": "Consumer Staples",
+        "yahooName": "Costco Wholesale Corporation"
+      },
+      {
+        "name": "CRH plc",
+        "epic": "CRH",
+        "symbol": "CRH",
+        "sector": "Materials",
+        "yahooName": "CRH PLC"
+      },
+      {
+        "name": "CrowdStrike",
+        "epic": "CRWD",
+        "symbol": "CRWD",
+        "sector": "Information Technology",
+        "yahooName": "CrowdStrike Holdings, Inc."
+      },
+      {
+        "name": "Crown Castle",
+        "epic": "CCI",
+        "symbol": "CCI",
+        "sector": "Real Estate",
+        "yahooName": "Crown Castle Inc."
+      },
+      {
+        "name": "CSX Corporation",
+        "epic": "CSX",
+        "symbol": "CSX",
+        "sector": "Industrials",
+        "yahooName": "CSX Corporation"
+      },
+      {
+        "name": "Cummins",
+        "epic": "CMI",
+        "symbol": "CMI",
+        "sector": "Industrials",
+        "yahooName": "Cummins Inc."
+      },
+      {
+        "name": "CVS Health",
+        "epic": "CVS",
+        "symbol": "CVS",
+        "sector": "Health Care",
+        "yahooName": "CVS Health Corporation"
+      },
+      {
+        "name": "Danaher Corporation",
+        "epic": "DHR",
+        "symbol": "DHR",
+        "sector": "Health Care",
+        "yahooName": "Danaher Corporation"
+      },
+      {
+        "name": "Darden Restaurants",
+        "epic": "DRI",
+        "symbol": "DRI",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Darden Restaurants, Inc."
+      },
+      {
+        "name": "Datadog",
+        "epic": "DDOG",
+        "symbol": "DDOG",
+        "sector": "Information Technology",
+        "yahooName": "Datadog, Inc."
+      },
+      {
+        "name": "DaVita",
+        "epic": "DVA",
+        "symbol": "DVA",
+        "sector": "Health Care",
+        "yahooName": "DaVita Inc."
+      },
+      {
+        "name": "Deckers Brands",
+        "epic": "DECK",
+        "symbol": "DECK",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Deckers Outdoor Corporation"
+      },
+      {
+        "name": "Deere & Company",
+        "epic": "DE",
+        "symbol": "DE",
+        "sector": "Industrials",
+        "yahooName": "Deere & Company"
+      },
+      {
+        "name": "Dell Technologies",
+        "epic": "DELL",
+        "symbol": "DELL",
+        "sector": "Information Technology",
+        "yahooName": "Dell Technologies Inc."
+      },
+      {
+        "name": "Delta Air Lines",
+        "epic": "DAL",
+        "symbol": "DAL",
+        "sector": "Industrials",
+        "yahooName": "Delta Air Lines, Inc."
+      },
+      {
+        "name": "Devon Energy",
+        "epic": "DVN",
+        "symbol": "DVN",
+        "sector": "Energy",
+        "yahooName": "Devon Energy Corporation"
+      },
+      {
+        "name": "Dexcom",
+        "epic": "DXCM",
+        "symbol": "DXCM",
+        "sector": "Health Care",
+        "yahooName": "DexCom, Inc."
+      },
+      {
+        "name": "Diamondback Energy",
+        "epic": "FANG",
+        "symbol": "FANG",
+        "sector": "Energy",
+        "yahooName": "Diamondback Energy, Inc."
+      },
+      {
+        "name": "Digital Realty",
+        "epic": "DLR",
+        "symbol": "DLR",
+        "sector": "Real Estate",
+        "yahooName": "Digital Realty Trust, Inc."
+      },
+      {
+        "name": "Dollar General",
+        "epic": "DG",
+        "symbol": "DG",
+        "sector": "Consumer Staples",
+        "yahooName": "Dollar General Corporation"
+      },
+      {
+        "name": "Dollar Tree",
+        "epic": "DLTR",
+        "symbol": "DLTR",
+        "sector": "Consumer Staples",
+        "yahooName": "Dollar Tree, Inc."
+      },
+      {
+        "name": "Dominion Energy",
+        "epic": "D",
+        "symbol": "D",
+        "sector": "Utilities",
+        "yahooName": "Dominion Energy, Inc."
+      },
+      {
+        "name": "Domino's",
+        "epic": "DPZ",
+        "symbol": "DPZ",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Domino's Pizza Inc"
+      },
+      {
+        "name": "DoorDash",
+        "epic": "DASH",
+        "symbol": "DASH",
+        "sector": "Consumer Discretionary",
+        "yahooName": "DoorDash, Inc."
+      },
+      {
+        "name": "Dover Corporation",
+        "epic": "DOV",
+        "symbol": "DOV",
+        "sector": "Industrials",
+        "yahooName": "Dover Corporation"
+      },
+      {
+        "name": "Dow Inc.",
+        "epic": "DOW",
+        "symbol": "DOW",
+        "sector": "Materials",
+        "yahooName": "Dow Inc."
+      },
+      {
+        "name": "D. R. Horton",
+        "epic": "DHI",
+        "symbol": "DHI",
+        "sector": "Consumer Discretionary",
+        "yahooName": "D.R. Horton, Inc."
+      },
+      {
+        "name": "DTE Energy",
+        "epic": "DTE",
+        "symbol": "DTE",
+        "sector": "Utilities",
+        "yahooName": "DTE Energy Company"
+      },
+      {
+        "name": "Duke Energy",
+        "epic": "DUK",
+        "symbol": "DUK",
+        "sector": "Utilities",
+        "yahooName": "Duke Energy Corporation (Holdin"
+      },
+      {
+        "name": "DuPont",
+        "epic": "DD",
+        "symbol": "DD",
+        "sector": "Industrials",
+        "yahooName": "DuPont de Nemours, Inc."
+      },
+      {
+        "name": "Eaton Corporation",
+        "epic": "ETN",
+        "symbol": "ETN",
+        "sector": "Industrials",
+        "yahooName": "Eaton Corporation, PLC"
+      },
+      {
+        "name": "eBay Inc.",
+        "epic": "EBAY",
+        "symbol": "EBAY",
+        "sector": "Consumer Discretionary",
+        "yahooName": "eBay Inc."
+      },
+      {
+        "name": "EchoStar",
+        "epic": "ECHO",
+        "symbol": "ECHO",
+        "sector": "Communication Services",
+        "yahooName": "EchoStar Corporation"
+      },
+      {
+        "name": "Ecolab",
+        "epic": "ECL",
+        "symbol": "ECL",
+        "sector": "Materials",
+        "yahooName": "Ecolab Inc."
+      },
+      {
+        "name": "Edison International",
+        "epic": "EIX",
+        "symbol": "EIX",
+        "sector": "Utilities",
+        "yahooName": "Edison International"
+      },
+      {
+        "name": "Edwards Lifesciences",
+        "epic": "EW",
+        "symbol": "EW",
+        "sector": "Health Care",
+        "yahooName": "Edwards Lifesciences Corporatio"
+      },
+      {
+        "name": "Elevance Health",
+        "epic": "ELV",
+        "symbol": "ELV",
+        "sector": "Health Care",
+        "yahooName": "Elevance Health, Inc."
+      },
+      {
+        "name": "Emcor",
+        "epic": "EME",
+        "symbol": "EME",
+        "sector": "Industrials",
+        "yahooName": "EMCOR Group, Inc."
+      },
+      {
+        "name": "Emerson Electric",
+        "epic": "EMR",
+        "symbol": "EMR",
+        "sector": "Industrials",
+        "yahooName": "Emerson Electric Company"
+      },
+      {
+        "name": "Entergy",
+        "epic": "ETR",
+        "symbol": "ETR",
+        "sector": "Utilities",
+        "yahooName": "Entergy Corporation"
+      },
+      {
+        "name": "EOG Resources",
+        "epic": "EOG",
+        "symbol": "EOG",
+        "sector": "Energy",
+        "yahooName": "EOG Resources, Inc."
+      },
+      {
+        "name": "EQT Corporation",
+        "epic": "EQT",
+        "symbol": "EQT",
+        "sector": "Energy",
+        "yahooName": "EQT Corporation"
+      },
+      {
+        "name": "Equifax",
+        "epic": "EFX",
+        "symbol": "EFX",
+        "sector": "Industrials",
+        "yahooName": "Equifax, Inc."
+      },
+      {
+        "name": "Equinix",
+        "epic": "EQIX",
+        "symbol": "EQIX",
+        "sector": "Real Estate",
+        "yahooName": "Equinix, Inc."
+      },
+      {
+        "name": "Erie Indemnity",
+        "epic": "ERIE",
+        "symbol": "ERIE",
+        "sector": "Financials",
+        "yahooName": "Erie Indemnity Company"
+      },
+      {
+        "name": "Essex Property Trust",
+        "epic": "ESS",
+        "symbol": "ESS",
+        "sector": "Real Estate",
+        "yahooName": "Essex Property Trust, Inc."
+      },
+      {
+        "name": "Estée Lauder Companies (The)",
+        "epic": "EL",
+        "symbol": "EL",
+        "sector": "Consumer Staples",
+        "yahooName": "Estee Lauder Companies, Inc. (T"
+      },
+      {
+        "name": "Everest Group",
+        "epic": "EG",
+        "symbol": "EG",
+        "sector": "Financials",
+        "yahooName": "Everest Group, Ltd."
+      },
+      {
+        "name": "Evergy",
+        "epic": "EVRG",
+        "symbol": "EVRG",
+        "sector": "Utilities",
+        "yahooName": "Evergy, Inc."
+      },
+      {
+        "name": "Everpure",
+        "epic": "P",
+        "symbol": "P",
+        "sector": "Information Technology",
+        "yahooName": "Everpure, Inc."
+      },
+      {
+        "name": "Eversource Energy",
+        "epic": "ES",
+        "symbol": "ES",
+        "sector": "Utilities",
+        "yahooName": "Eversource Energy (D/B/A)"
+      },
+      {
+        "name": "Exelon",
+        "epic": "EXC",
+        "symbol": "EXC",
+        "sector": "Utilities",
+        "yahooName": "Exelon Corporation"
+      },
+      {
+        "name": "Expand Energy",
+        "epic": "EXE",
+        "symbol": "EXE",
+        "sector": "Energy",
+        "yahooName": "Expand Energy Corporation"
+      },
+      {
+        "name": "Expedia Group",
+        "epic": "EXPE",
+        "symbol": "EXPE",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Expedia Group, Inc."
+      },
+      {
+        "name": "Expeditors International",
+        "epic": "EXPD",
+        "symbol": "EXPD",
+        "sector": "Industrials",
+        "yahooName": "Expeditors International of Was"
+      },
+      {
+        "name": "Extra Space Storage",
+        "epic": "EXR",
+        "symbol": "EXR",
+        "sector": "Real Estate",
+        "yahooName": "Extra Space Storage Inc"
+      },
+      {
+        "name": "ExxonMobil",
+        "epic": "XOM",
+        "symbol": "XOM",
+        "sector": "Energy",
+        "yahooName": "ExxonMobil Holdings Corporation"
+      },
+      {
+        "name": "F5, Inc.",
+        "epic": "FFIV",
+        "symbol": "FFIV",
+        "sector": "Information Technology",
+        "yahooName": "F5, Inc."
+      },
+      {
+        "name": "FactSet",
+        "epic": "FDS",
+        "symbol": "FDS",
+        "sector": "Financials",
+        "yahooName": "FactSet Research Systems Inc."
+      },
+      {
+        "name": "Fair Isaac",
+        "epic": "FICO",
+        "symbol": "FICO",
+        "sector": "Information Technology",
+        "yahooName": "Fair Isaac Corporation"
+      },
+      {
+        "name": "Fastenal",
+        "epic": "FAST",
+        "symbol": "FAST",
+        "sector": "Industrials",
+        "yahooName": "Fastenal Company"
+      },
+      {
+        "name": "Federal Realty Investment Trust",
+        "epic": "FRT",
+        "symbol": "FRT",
+        "sector": "Real Estate",
+        "yahooName": "Federal Realty Investment Trust"
+      },
+      {
+        "name": "FedEx",
+        "epic": "FDX",
+        "symbol": "FDX",
+        "sector": "Industrials",
+        "yahooName": "FedEx Corporation"
+      },
+      {
+        "name": "FedEx Freight",
+        "epic": "FDXF",
+        "symbol": "FDXF",
+        "sector": "Industrials",
+        "yahooName": "FedEx Freight Holding Company, "
+      },
+      {
+        "name": "Ferguson Enterprises",
+        "epic": "FERG",
+        "symbol": "FERG",
+        "sector": "Industrials",
+        "yahooName": "Ferguson Enterprises Inc."
+      },
+      {
+        "name": "Fidelity National Information Services",
+        "epic": "FIS",
+        "symbol": "FIS",
+        "sector": "Financials",
+        "yahooName": "Fidelity National Information S"
+      },
+      {
+        "name": "Fifth Third Bancorp",
+        "epic": "FITB",
+        "symbol": "FITB",
+        "sector": "Financials",
+        "yahooName": "Fifth Third Bancorp"
+      },
+      {
+        "name": "First Solar",
+        "epic": "FSLR",
+        "symbol": "FSLR",
+        "sector": "Information Technology",
+        "yahooName": "First Solar, Inc."
+      },
+      {
+        "name": "FirstEnergy",
+        "epic": "FE",
+        "symbol": "FE",
+        "sector": "Utilities",
+        "yahooName": "FirstEnergy Corp."
+      },
+      {
+        "name": "Fiserv",
+        "epic": "FISV",
+        "symbol": "FISV",
+        "sector": "Financials",
+        "yahooName": "Fiserv, Inc."
+      },
+      {
+        "name": "Flex Ltd.",
+        "epic": "FLEX",
+        "symbol": "FLEX",
+        "sector": "Information Technology",
+        "yahooName": "Flex Ltd."
+      },
+      {
+        "name": "Ford Motor Company",
+        "epic": "F",
+        "symbol": "F",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Ford Motor Company"
+      },
+      {
+        "name": "Fortinet",
+        "epic": "FTNT",
+        "symbol": "FTNT",
+        "sector": "Information Technology",
+        "yahooName": "Fortinet, Inc."
+      },
+      {
+        "name": "Fortive",
+        "epic": "FTV",
+        "symbol": "FTV",
+        "sector": "Industrials",
+        "yahooName": "Fortive Corporation"
+      },
+      {
+        "name": "Fox Corporation (Class A)",
+        "epic": "FOXA",
+        "symbol": "FOXA",
+        "sector": "Communication Services",
+        "yahooName": "Fox Corporation"
+      },
+      {
+        "name": "Fox Corporation (Class B)",
+        "epic": "FOX",
+        "symbol": "FOX",
+        "sector": "Communication Services",
+        "yahooName": "Fox Corporation"
+      },
+      {
+        "name": "Franklin Resources",
+        "epic": "BEN",
+        "symbol": "BEN",
+        "sector": "Financials",
+        "yahooName": "Franklin Templeton, Inc."
+      },
+      {
+        "name": "Freeport-McMoRan",
+        "epic": "FCX",
+        "symbol": "FCX",
+        "sector": "Materials",
+        "yahooName": "Freeport-McMoRan, Inc."
+      },
+      {
+        "name": "Garmin",
+        "epic": "GRMN",
+        "symbol": "GRMN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Garmin Ltd."
+      },
+      {
+        "name": "Gartner",
+        "epic": "IT",
+        "symbol": "IT",
+        "sector": "Information Technology",
+        "yahooName": "Gartner, Inc."
+      },
+      {
+        "name": "GE Aerospace",
+        "epic": "GE",
+        "symbol": "GE",
+        "sector": "Industrials",
+        "yahooName": "GE Aerospace"
+      },
+      {
+        "name": "GE HealthCare",
+        "epic": "GEHC",
+        "symbol": "GEHC",
+        "sector": "Health Care",
+        "yahooName": "GE HealthCare Technologies Inc."
+      },
+      {
+        "name": "GE Vernova",
+        "epic": "GEV",
+        "symbol": "GEV",
+        "sector": "Industrials",
+        "yahooName": "GE Vernova Inc."
+      },
+      {
+        "name": "Gen Digital",
+        "epic": "GEN",
+        "symbol": "GEN",
+        "sector": "Information Technology",
+        "yahooName": "Gen Digital Inc."
+      },
+      {
+        "name": "Generac",
+        "epic": "GNRC",
+        "symbol": "GNRC",
+        "sector": "Industrials",
+        "yahooName": "Generac Holdlings Inc."
+      },
+      {
+        "name": "General Dynamics",
+        "epic": "GD",
+        "symbol": "GD",
+        "sector": "Industrials",
+        "yahooName": "General Dynamics Corporation"
+      },
+      {
+        "name": "General Mills",
+        "epic": "GIS",
+        "symbol": "GIS",
+        "sector": "Consumer Staples",
+        "yahooName": "General Mills, Inc."
+      },
+      {
+        "name": "General Motors",
+        "epic": "GM",
+        "symbol": "GM",
+        "sector": "Consumer Discretionary",
+        "yahooName": "General Motors Company"
+      },
+      {
+        "name": "Genuine Parts Company",
+        "epic": "GPC",
+        "symbol": "GPC",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Genuine Parts Company"
+      },
+      {
+        "name": "Gilead Sciences",
+        "epic": "GILD",
+        "symbol": "GILD",
+        "sector": "Health Care",
+        "yahooName": "Gilead Sciences, Inc."
+      },
+      {
+        "name": "Global Payments",
+        "epic": "GPN",
+        "symbol": "GPN",
+        "sector": "Financials",
+        "yahooName": "Global Payments Inc."
+      },
+      {
+        "name": "Globe Life",
+        "epic": "GL",
+        "symbol": "GL",
+        "sector": "Financials",
+        "yahooName": "Globe Life Inc."
+      },
+      {
+        "name": "GoDaddy",
+        "epic": "GDDY",
+        "symbol": "GDDY",
+        "sector": "Information Technology",
+        "yahooName": "GoDaddy Inc."
+      },
+      {
+        "name": "Goldman Sachs",
+        "epic": "GS",
+        "symbol": "GS",
+        "sector": "Financials",
+        "yahooName": "Goldman Sachs Group, Inc. (The)"
+      },
+      {
+        "name": "Halliburton",
+        "epic": "HAL",
+        "symbol": "HAL",
+        "sector": "Energy",
+        "yahooName": "Halliburton Company"
+      },
+      {
+        "name": "Hartford (The)",
+        "epic": "HIG",
+        "symbol": "HIG",
+        "sector": "Financials",
+        "yahooName": "The Hartford Insurance Group, I"
+      },
+      {
+        "name": "Hasbro",
+        "epic": "HAS",
+        "symbol": "HAS",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Hasbro, Inc."
+      },
+      {
+        "name": "HCA Healthcare",
+        "epic": "HCA",
+        "symbol": "HCA",
+        "sector": "Health Care",
+        "yahooName": "HCA Healthcare, Inc."
+      },
+      {
+        "name": "Healthpeak Properties",
+        "epic": "DOC",
+        "symbol": "DOC",
+        "sector": "Real Estate",
+        "yahooName": "Healthpeak Properties, Inc."
+      },
+      {
+        "name": "Henry Schein",
+        "epic": "HSIC",
+        "symbol": "HSIC",
+        "sector": "Health Care",
+        "yahooName": "Henry Schein, Inc."
+      },
+      {
+        "name": "Hershey Company (The)",
+        "epic": "HSY",
+        "symbol": "HSY",
+        "sector": "Consumer Staples",
+        "yahooName": "The Hershey Company"
+      },
+      {
+        "name": "Hewlett Packard Enterprise",
+        "epic": "HPE",
+        "symbol": "HPE",
+        "sector": "Information Technology",
+        "yahooName": "Hewlett Packard Enterprise Comp"
+      },
+      {
+        "name": "Hilton Worldwide",
+        "epic": "HLT",
+        "symbol": "HLT",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Hilton Worldwide Holdings Inc."
+      },
+      {
+        "name": "Home Depot (The)",
+        "epic": "HD",
+        "symbol": "HD",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Home Depot, Inc. (The)"
+      },
+      {
+        "name": "Honeywell Aerospace",
+        "epic": "HONA",
+        "symbol": "HONA",
+        "sector": "Industrials",
+        "yahooName": "Honeywell Aerospace Inc."
+      },
+      {
+        "name": "Honeywell Technologies",
+        "epic": "HON",
+        "symbol": "HON",
+        "sector": "Industrials",
+        "yahooName": "Honeywell International Inc."
+      },
+      {
+        "name": "Hormel Foods",
+        "epic": "HRL",
+        "symbol": "HRL",
+        "sector": "Consumer Staples",
+        "yahooName": "Hormel Foods Corporation"
+      },
+      {
+        "name": "Host Hotels & Resorts",
+        "epic": "HST",
+        "symbol": "HST",
+        "sector": "Real Estate",
+        "yahooName": "Host Hotels & Resorts, Inc."
+      },
+      {
+        "name": "Howmet Aerospace",
+        "epic": "HWM",
+        "symbol": "HWM",
+        "sector": "Industrials",
+        "yahooName": "Howmet Aerospace Inc."
+      },
+      {
+        "name": "HP Inc.",
+        "epic": "HPQ",
+        "symbol": "HPQ",
+        "sector": "Information Technology",
+        "yahooName": "HP Inc."
+      },
+      {
+        "name": "Hubbell Incorporated",
+        "epic": "HUBB",
+        "symbol": "HUBB",
+        "sector": "Industrials",
+        "yahooName": "Hubbell Inc"
+      },
+      {
+        "name": "Humana",
+        "epic": "HUM",
+        "symbol": "HUM",
+        "sector": "Health Care",
+        "yahooName": "Humana Inc."
+      },
+      {
+        "name": "Huntington Bancshares",
+        "epic": "HBAN",
+        "symbol": "HBAN",
+        "sector": "Financials",
+        "yahooName": "Huntington Bancshares Incorpora"
+      },
+      {
+        "name": "Huntington Ingalls Industries",
+        "epic": "HII",
+        "symbol": "HII",
+        "sector": "Industrials",
+        "yahooName": "Huntington Ingalls Industries, "
+      },
+      {
+        "name": "IBM",
+        "epic": "IBM",
+        "symbol": "IBM",
+        "sector": "Information Technology",
+        "yahooName": "International Business Machines"
+      },
+      {
+        "name": "IDEX Corporation",
+        "epic": "IEX",
+        "symbol": "IEX",
+        "sector": "Industrials",
+        "yahooName": "IDEX Corporation"
+      },
+      {
+        "name": "Idexx Laboratories",
+        "epic": "IDXX",
+        "symbol": "IDXX",
+        "sector": "Health Care",
+        "yahooName": "IDEXX Laboratories, Inc."
+      },
+      {
+        "name": "Illinois Tool Works",
+        "epic": "ITW",
+        "symbol": "ITW",
+        "sector": "Industrials",
+        "yahooName": "Illinois Tool Works Inc."
+      },
+      {
+        "name": "Illumina, Inc.",
+        "epic": "ILMN",
+        "symbol": "ILMN",
+        "sector": "Health Care",
+        "yahooName": "Illumina, Inc."
+      },
+      {
+        "name": "Incyte",
+        "epic": "INCY",
+        "symbol": "INCY",
+        "sector": "Health Care",
+        "yahooName": "Incyte Corporation"
+      },
+      {
+        "name": "Ingersoll Rand",
+        "epic": "IR",
+        "symbol": "IR",
+        "sector": "Industrials",
+        "yahooName": "Ingersoll Rand Inc."
+      },
+      {
+        "name": "Insulet Corporation",
+        "epic": "PODD",
+        "symbol": "PODD",
+        "sector": "Health Care",
+        "yahooName": "Insulet Corporation"
+      },
+      {
+        "name": "Intel",
+        "epic": "INTC",
+        "symbol": "INTC",
+        "sector": "Information Technology",
+        "yahooName": "Intel Corporation"
+      },
+      {
+        "name": "Interactive Brokers",
+        "epic": "IBKR",
+        "symbol": "IBKR",
+        "sector": "Financials",
+        "yahooName": "Interactive Brokers Group, Inc."
+      },
+      {
+        "name": "Intercontinental Exchange",
+        "epic": "ICE",
+        "symbol": "ICE",
+        "sector": "Financials",
+        "yahooName": "Intercontinental Exchange Inc."
+      },
+      {
+        "name": "International Flavors & Fragrances",
+        "epic": "IFF",
+        "symbol": "IFF",
+        "sector": "Materials",
+        "yahooName": "International Flavors & Fragran"
+      },
+      {
+        "name": "International Paper",
+        "epic": "IP",
+        "symbol": "IP",
+        "sector": "Materials",
+        "yahooName": "International Paper Company"
+      },
+      {
+        "name": "Intuit",
+        "epic": "INTU",
+        "symbol": "INTU",
+        "sector": "Information Technology",
+        "yahooName": "Intuit Inc."
+      },
+      {
+        "name": "Intuitive Surgical",
+        "epic": "ISRG",
+        "symbol": "ISRG",
+        "sector": "Health Care",
+        "yahooName": "Intuitive Surgical, Inc."
+      },
+      {
+        "name": "Invesco",
+        "epic": "IVZ",
+        "symbol": "IVZ",
+        "sector": "Financials",
+        "yahooName": "Invesco Ltd"
+      },
+      {
+        "name": "Invitation Homes",
+        "epic": "INVH",
+        "symbol": "INVH",
+        "sector": "Real Estate",
+        "yahooName": "Invitation Homes Inc."
+      },
+      {
+        "name": "IQVIA",
+        "epic": "IQV",
+        "symbol": "IQV",
+        "sector": "Health Care",
+        "yahooName": "IQVIA Holdings, Inc."
+      },
+      {
+        "name": "Iron Mountain",
+        "epic": "IRM",
+        "symbol": "IRM",
+        "sector": "Real Estate",
+        "yahooName": "Iron Mountain Incorporated (Del"
+      },
+      {
+        "name": "J.B. Hunt",
+        "epic": "JBHT",
+        "symbol": "JBHT",
+        "sector": "Industrials",
+        "yahooName": "J.B. Hunt Transport Services, I"
+      },
+      {
+        "name": "Jabil",
+        "epic": "JBL",
+        "symbol": "JBL",
+        "sector": "Information Technology",
+        "yahooName": "Jabil Inc."
+      },
+      {
+        "name": "Jack Henry & Associates",
+        "epic": "JKHY",
+        "symbol": "JKHY",
+        "sector": "Financials",
+        "yahooName": "Jack Henry & Associates, Inc."
+      },
+      {
+        "name": "Jacobs Solutions",
+        "epic": "J",
+        "symbol": "J",
+        "sector": "Industrials",
+        "yahooName": "Jacobs Solutions Inc."
+      },
+      {
+        "name": "Johnson & Johnson",
+        "epic": "JNJ",
+        "symbol": "JNJ",
+        "sector": "Health Care",
+        "yahooName": "Johnson & Johnson"
+      },
+      {
+        "name": "Johnson Controls",
+        "epic": "JCI",
+        "symbol": "JCI",
+        "sector": "Industrials",
+        "yahooName": "Johnson Controls International "
+      },
+      {
+        "name": "JPMorgan Chase",
+        "epic": "JPM",
+        "symbol": "JPM",
+        "sector": "Financials",
+        "yahooName": "JP Morgan Chase & Co."
+      },
+      {
+        "name": "Keurig Dr Pepper",
+        "epic": "KDP",
+        "symbol": "KDP",
+        "sector": "Consumer Staples",
+        "yahooName": "Keurig Dr Pepper Inc."
+      },
+      {
+        "name": "KeyCorp",
+        "epic": "KEY",
+        "symbol": "KEY",
+        "sector": "Financials",
+        "yahooName": "KeyCorp"
+      },
+      {
+        "name": "Keysight Technologies",
+        "epic": "KEYS",
+        "symbol": "KEYS",
+        "sector": "Information Technology",
+        "yahooName": "Keysight Technologies Inc."
+      },
+      {
+        "name": "Kimberly-Clark",
+        "epic": "KMB",
+        "symbol": "KMB",
+        "sector": "Consumer Staples",
+        "yahooName": "Kimberly-Clark Corporation"
+      },
+      {
+        "name": "Kimco Realty",
+        "epic": "KIM",
+        "symbol": "KIM",
+        "sector": "Real Estate",
+        "yahooName": "Kimco Realty Corporation (HC)"
+      },
+      {
+        "name": "Kinder Morgan",
+        "epic": "KMI",
+        "symbol": "KMI",
+        "sector": "Energy",
+        "yahooName": "Kinder Morgan, Inc."
+      },
+      {
+        "name": "KKR & Co.",
+        "epic": "KKR",
+        "symbol": "KKR",
+        "sector": "Financials",
+        "yahooName": "KKR & Co. Inc."
+      },
+      {
+        "name": "KLA Corporation",
+        "epic": "KLAC",
+        "symbol": "KLAC",
+        "sector": "Information Technology",
+        "yahooName": "KLA Corporation"
+      },
+      {
+        "name": "Kraft Heinz",
+        "epic": "KHC",
+        "symbol": "KHC",
+        "sector": "Consumer Staples",
+        "yahooName": "The Kraft Heinz Company"
+      },
+      {
+        "name": "Kroger",
+        "epic": "KR",
+        "symbol": "KR",
+        "sector": "Consumer Staples",
+        "yahooName": "Kroger Company (The)"
+      },
+      {
+        "name": "L3Harris",
+        "epic": "LHX",
+        "symbol": "LHX",
+        "sector": "Industrials",
+        "yahooName": "L3Harris Technologies, Inc."
+      },
+      {
+        "name": "Labcorp",
+        "epic": "LH",
+        "symbol": "LH",
+        "sector": "Health Care",
+        "yahooName": "Labcorp Holdings Inc."
+      },
+      {
+        "name": "Lam Research",
+        "epic": "LRCX",
+        "symbol": "LRCX",
+        "sector": "Information Technology",
+        "yahooName": "Lam Research Corporation"
+      },
+      {
+        "name": "Las Vegas Sands",
+        "epic": "LVS",
+        "symbol": "LVS",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Las Vegas Sands Corp."
+      },
+      {
+        "name": "Leidos",
+        "epic": "LDOS",
+        "symbol": "LDOS",
+        "sector": "Industrials",
+        "yahooName": "Leidos Holdings, Inc."
+      },
+      {
+        "name": "Lennar",
+        "epic": "LEN",
+        "symbol": "LEN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Lennar Corporation"
+      },
+      {
+        "name": "Lennox International",
+        "epic": "LII",
+        "symbol": "LII",
+        "sector": "Industrials",
+        "yahooName": "Lennox International, Inc."
+      },
+      {
+        "name": "Lilly (Eli)",
+        "epic": "LLY",
+        "symbol": "LLY",
+        "sector": "Health Care",
+        "yahooName": "Eli Lilly and Company"
+      },
+      {
+        "name": "Linde plc",
+        "epic": "LIN",
+        "symbol": "LIN",
+        "sector": "Materials",
+        "yahooName": "Linde plc"
+      },
+      {
+        "name": "Live Nation Entertainment",
+        "epic": "LYV",
+        "symbol": "LYV",
+        "sector": "Communication Services",
+        "yahooName": "Live Nation Entertainment, Inc."
+      },
+      {
+        "name": "Lockheed Martin",
+        "epic": "LMT",
+        "symbol": "LMT",
+        "sector": "Industrials",
+        "yahooName": "Lockheed Martin Corporation"
+      },
+      {
+        "name": "Loews Corporation",
+        "epic": "L",
+        "symbol": "L",
+        "sector": "Financials",
+        "yahooName": "Loews Corporation"
+      },
+      {
+        "name": "Lowe's",
+        "epic": "LOW",
+        "symbol": "LOW",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Lowe's Companies, Inc."
+      },
+      {
+        "name": "Lululemon Athletica",
+        "epic": "LULU",
+        "symbol": "LULU",
+        "sector": "Consumer Discretionary",
+        "yahooName": "lululemon athletica inc."
+      },
+      {
+        "name": "Lumentum",
+        "epic": "LITE",
+        "symbol": "LITE",
+        "sector": "Information Technology",
+        "yahooName": "Lumentum Holdings Inc."
+      },
+      {
+        "name": "LyondellBasell",
+        "epic": "LYB",
+        "symbol": "LYB",
+        "sector": "Materials",
+        "yahooName": "LyondellBasell Industries NV"
+      },
+      {
+        "name": "M&T Bank",
+        "epic": "MTB",
+        "symbol": "MTB",
+        "sector": "Financials",
+        "yahooName": "M&T Bank Corporation"
+      },
+      {
+        "name": "Marathon Petroleum",
+        "epic": "MPC",
+        "symbol": "MPC",
+        "sector": "Energy",
+        "yahooName": "Marathon Petroleum Corporation"
+      },
+      {
+        "name": "Marriott International",
+        "epic": "MAR",
+        "symbol": "MAR",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Marriott International"
+      },
+      {
+        "name": "Marsh McLennan",
+        "epic": "MRSH",
+        "symbol": "MRSH",
+        "sector": "Financials",
+        "yahooName": "Marsh"
+      },
+      {
+        "name": "Martin Marietta Materials",
+        "epic": "MLM",
+        "symbol": "MLM",
+        "sector": "Materials",
+        "yahooName": "Martin Marietta Materials, Inc."
+      },
+      {
+        "name": "Marvell Technology",
+        "epic": "MRVL",
+        "symbol": "MRVL",
+        "sector": "Information Technology",
+        "yahooName": "Marvell Technology, Inc."
+      },
+      {
+        "name": "Masco",
+        "epic": "MAS",
+        "symbol": "MAS",
+        "sector": "Industrials",
+        "yahooName": "Masco Corporation"
+      },
+      {
+        "name": "Mastercard",
+        "epic": "MA",
+        "symbol": "MA",
+        "sector": "Financials",
+        "yahooName": "Mastercard Incorporated"
+      },
+      {
+        "name": "McCormick & Company",
+        "epic": "MKC",
+        "symbol": "MKC",
+        "sector": "Consumer Staples",
+        "yahooName": "McCormick & Company, Incorporat"
+      },
+      {
+        "name": "McDonald's",
+        "epic": "MCD",
+        "symbol": "MCD",
+        "sector": "Consumer Discretionary",
+        "yahooName": "McDonald's Corporation"
+      },
+      {
+        "name": "McKesson",
+        "epic": "MCK",
+        "symbol": "MCK",
+        "sector": "Health Care",
+        "yahooName": "McKesson Corporation"
+      },
+      {
+        "name": "Medtronic",
+        "epic": "MDT",
+        "symbol": "MDT",
+        "sector": "Health Care",
+        "yahooName": "Medtronic plc."
+      },
+      {
+        "name": "Merck & Co.",
+        "epic": "MRK",
+        "symbol": "MRK",
+        "sector": "Health Care",
+        "yahooName": "Merck & Company, Inc."
+      },
+      {
+        "name": "Meta Platforms",
+        "epic": "META",
+        "symbol": "META",
+        "sector": "Communication Services",
+        "yahooName": "Meta Platforms, Inc."
+      },
+      {
+        "name": "MetLife",
+        "epic": "MET",
+        "symbol": "MET",
+        "sector": "Financials",
+        "yahooName": "MetLife, Inc."
+      },
+      {
+        "name": "Mettler Toledo",
+        "epic": "MTD",
+        "symbol": "MTD",
+        "sector": "Health Care",
+        "yahooName": "Mettler-Toledo International, I"
+      },
+      {
+        "name": "MGM Resorts",
+        "epic": "MGM",
+        "symbol": "MGM",
+        "sector": "Consumer Discretionary",
+        "yahooName": "MGM Resorts International"
+      },
+      {
+        "name": "Microchip Technology",
+        "epic": "MCHP",
+        "symbol": "MCHP",
+        "sector": "Information Technology",
+        "yahooName": "Microchip Technology Incorporat"
+      },
+      {
+        "name": "Micron Technology",
+        "epic": "MU",
+        "symbol": "MU",
+        "sector": "Information Technology",
+        "yahooName": "Micron Technology, Inc."
+      },
+      {
+        "name": "Microsoft",
+        "epic": "MSFT",
+        "symbol": "MSFT",
+        "sector": "Information Technology",
+        "yahooName": "Microsoft Corporation"
+      },
+      {
+        "name": "Mid-America Apartment Communities",
+        "epic": "MAA",
+        "symbol": "MAA",
+        "sector": "Real Estate",
+        "yahooName": "Mid-America Apartment Communiti"
+      },
+      {
+        "name": "Moderna",
+        "epic": "MRNA",
+        "symbol": "MRNA",
+        "sector": "Health Care",
+        "yahooName": "Moderna, Inc."
+      },
+      {
+        "name": "Mondelez International",
+        "epic": "MDLZ",
+        "symbol": "MDLZ",
+        "sector": "Consumer Staples",
+        "yahooName": "Mondelez International, Inc."
+      },
+      {
+        "name": "Monolithic Power Systems",
+        "epic": "MPWR",
+        "symbol": "MPWR",
+        "sector": "Information Technology",
+        "yahooName": "Monolithic Power Systems, Inc."
+      },
+      {
+        "name": "Monster Beverage",
+        "epic": "MNST",
+        "symbol": "MNST",
+        "sector": "Consumer Staples",
+        "yahooName": "Monster Beverage Corporation"
+      },
+      {
+        "name": "Moody's Corporation",
+        "epic": "MCO",
+        "symbol": "MCO",
+        "sector": "Financials",
+        "yahooName": "Moody's Corporation"
+      },
+      {
+        "name": "Morgan Stanley",
+        "epic": "MS",
+        "symbol": "MS",
+        "sector": "Financials",
+        "yahooName": "Morgan Stanley"
+      },
+      {
+        "name": "Mosaic Company (The)",
+        "epic": "MOS",
+        "symbol": "MOS",
+        "sector": "Materials",
+        "yahooName": "Mosaic Company (The)"
+      },
+      {
+        "name": "Motorola Solutions",
+        "epic": "MSI",
+        "symbol": "MSI",
+        "sector": "Information Technology",
+        "yahooName": "Motorola Solutions, Inc."
+      },
+      {
+        "name": "MSCI",
+        "epic": "MSCI",
+        "symbol": "MSCI",
+        "sector": "Financials",
+        "yahooName": "MSCI Inc."
+      },
+      {
+        "name": "Nasdaq, Inc.",
+        "epic": "NDAQ",
+        "symbol": "NDAQ",
+        "sector": "Financials",
+        "yahooName": "Nasdaq, Inc."
+      },
+      {
+        "name": "NetApp",
+        "epic": "NTAP",
+        "symbol": "NTAP",
+        "sector": "Information Technology",
+        "yahooName": "NetApp, Inc."
+      },
+      {
+        "name": "Netflix",
+        "epic": "NFLX",
+        "symbol": "NFLX",
+        "sector": "Communication Services",
+        "yahooName": "Netflix, Inc."
+      },
+      {
+        "name": "Newmont",
+        "epic": "NEM",
+        "symbol": "NEM",
+        "sector": "Materials",
+        "yahooName": "Newmont Corporation"
+      },
+      {
+        "name": "News Corp (Class A)",
+        "epic": "NWSA",
+        "symbol": "NWSA",
+        "sector": "Communication Services",
+        "yahooName": "News Corporation"
+      },
+      {
+        "name": "News Corp (Class B)",
+        "epic": "NWS",
+        "symbol": "NWS",
+        "sector": "Communication Services",
+        "yahooName": "News Corporation"
+      },
+      {
+        "name": "NextEra Energy",
+        "epic": "NEE",
+        "symbol": "NEE",
+        "sector": "Utilities",
+        "yahooName": "NextEra Energy, Inc."
+      },
+      {
+        "name": "Nike, Inc.",
+        "epic": "NKE",
+        "symbol": "NKE",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Nike, Inc."
+      },
+      {
+        "name": "NiSource",
+        "epic": "NI",
+        "symbol": "NI",
+        "sector": "Utilities",
+        "yahooName": "NiSource Inc"
+      },
+      {
+        "name": "Nordson Corporation",
+        "epic": "NDSN",
+        "symbol": "NDSN",
+        "sector": "Industrials",
+        "yahooName": "Nordson Corporation"
+      },
+      {
+        "name": "Norfolk Southern",
+        "epic": "NSC",
+        "symbol": "NSC",
+        "sector": "Industrials",
+        "yahooName": "Norfolk Southern Corporation"
+      },
+      {
+        "name": "Northern Trust",
+        "epic": "NTRS",
+        "symbol": "NTRS",
+        "sector": "Financials",
+        "yahooName": "Northern Trust Corporation"
+      },
+      {
+        "name": "Northrop Grumman",
+        "epic": "NOC",
+        "symbol": "NOC",
+        "sector": "Industrials",
+        "yahooName": "Northrop Grumman Corporation"
+      },
+      {
+        "name": "Norwegian Cruise Line Holdings",
+        "epic": "NCLH",
+        "symbol": "NCLH",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Norwegian Cruise Line Holdings "
+      },
+      {
+        "name": "NRG Energy",
+        "epic": "NRG",
+        "symbol": "NRG",
+        "sector": "Utilities",
+        "yahooName": "NRG Energy, Inc."
+      },
+      {
+        "name": "Nucor",
+        "epic": "NUE",
+        "symbol": "NUE",
+        "sector": "Materials",
+        "yahooName": "Nucor Corporation"
+      },
+      {
+        "name": "Nvidia",
+        "epic": "NVDA",
+        "symbol": "NVDA",
+        "sector": "Information Technology",
+        "yahooName": "NVIDIA Corporation"
+      },
+      {
+        "name": "NVR, Inc.",
+        "epic": "NVR",
+        "symbol": "NVR",
+        "sector": "Consumer Discretionary",
+        "yahooName": "NVR, Inc."
+      },
+      {
+        "name": "NXP Semiconductors",
+        "epic": "NXPI",
+        "symbol": "NXPI",
+        "sector": "Information Technology",
+        "yahooName": "NXP Semiconductors N.V."
+      },
+      {
+        "name": "O'Reilly Automotive",
+        "epic": "ORLY",
+        "symbol": "ORLY",
+        "sector": "Consumer Discretionary",
+        "yahooName": "O'Reilly Automotive, Inc."
+      },
+      {
+        "name": "Occidental Petroleum",
+        "epic": "OXY",
+        "symbol": "OXY",
+        "sector": "Energy",
+        "yahooName": "Occidental Petroleum Corporatio"
+      },
+      {
+        "name": "Okta, Inc.",
+        "epic": "OKTA",
+        "symbol": "OKTA",
+        "sector": "Information Technology",
+        "yahooName": "Okta, Inc."
+      },
+      {
+        "name": "Old Dominion",
+        "epic": "ODFL",
+        "symbol": "ODFL",
+        "sector": "Industrials",
+        "yahooName": "Old Dominion Freight Line, Inc."
+      },
+      {
+        "name": "Omnicom Group",
+        "epic": "OMC",
+        "symbol": "OMC",
+        "sector": "Communication Services",
+        "yahooName": "Omnicom Group Inc."
+      },
+      {
+        "name": "ON Semiconductor",
+        "epic": "ON",
+        "symbol": "ON",
+        "sector": "Information Technology",
+        "yahooName": "ON Semiconductor Corporation"
+      },
+      {
+        "name": "Oneok",
+        "epic": "OKE",
+        "symbol": "OKE",
+        "sector": "Energy",
+        "yahooName": "ONEOK, Inc."
+      },
+      {
+        "name": "Oracle Corporation",
+        "epic": "ORCL",
+        "symbol": "ORCL",
+        "sector": "Information Technology",
+        "yahooName": "Oracle Corporation"
+      },
+      {
+        "name": "Otis Worldwide",
+        "epic": "OTIS",
+        "symbol": "OTIS",
+        "sector": "Industrials",
+        "yahooName": "Otis Worldwide Corporation"
+      },
+      {
+        "name": "Paccar",
+        "epic": "PCAR",
+        "symbol": "PCAR",
+        "sector": "Industrials",
+        "yahooName": "PACCAR Inc."
+      },
+      {
+        "name": "Packaging Corporation of America",
+        "epic": "PKG",
+        "symbol": "PKG",
+        "sector": "Materials",
+        "yahooName": "Packaging Corporation of Americ"
+      },
+      {
+        "name": "Palantir Technologies",
+        "epic": "PLTR",
+        "symbol": "PLTR",
+        "sector": "Information Technology",
+        "yahooName": "Palantir Technologies Inc."
+      },
+      {
+        "name": "Palo Alto Networks",
+        "epic": "PANW",
+        "symbol": "PANW",
+        "sector": "Information Technology",
+        "yahooName": "Palo Alto Networks, Inc."
+      },
+      {
+        "name": "Parker Hannifin",
+        "epic": "PH",
+        "symbol": "PH",
+        "sector": "Industrials",
+        "yahooName": "Parker-Hannifin Corporation"
+      },
+      {
+        "name": "Paychex",
+        "epic": "PAYX",
+        "symbol": "PAYX",
+        "sector": "Industrials",
+        "yahooName": "Paychex, Inc."
+      },
+      {
+        "name": "PayPal",
+        "epic": "PYPL",
+        "symbol": "PYPL",
+        "sector": "Financials",
+        "yahooName": "PayPal Holdings, Inc."
+      },
+      {
+        "name": "Pentair",
+        "epic": "PNR",
+        "symbol": "PNR",
+        "sector": "Industrials",
+        "yahooName": "Pentair plc."
+      },
+      {
+        "name": "PepsiCo",
+        "epic": "PEP",
+        "symbol": "PEP",
+        "sector": "Consumer Staples",
+        "yahooName": "Pepsico, Inc."
+      },
+      {
+        "name": "Pfizer",
+        "epic": "PFE",
+        "symbol": "PFE",
+        "sector": "Health Care",
+        "yahooName": "Pfizer, Inc."
+      },
+      {
+        "name": "PG&E Corporation",
+        "epic": "PCG",
+        "symbol": "PCG",
+        "sector": "Utilities",
+        "yahooName": "Pacific Gas & Electric Co."
+      },
+      {
+        "name": "Philip Morris International",
+        "epic": "PM",
+        "symbol": "PM",
+        "sector": "Consumer Staples",
+        "yahooName": "Philip Morris International Inc"
+      },
+      {
+        "name": "Phillips 66",
+        "epic": "PSX",
+        "symbol": "PSX",
+        "sector": "Energy",
+        "yahooName": "Phillips 66"
+      },
+      {
+        "name": "Pinnacle West Capital",
+        "epic": "PNW",
+        "symbol": "PNW",
+        "sector": "Utilities",
+        "yahooName": "Pinnacle West Capital Corporati"
+      },
+      {
+        "name": "PNC Financial Services",
+        "epic": "PNC",
+        "symbol": "PNC",
+        "sector": "Financials",
+        "yahooName": "PNC Financial Services Group, I"
+      },
+      {
+        "name": "PPG Industries",
+        "epic": "PPG",
+        "symbol": "PPG",
+        "sector": "Materials",
+        "yahooName": "PPG Industries, Inc."
+      },
+      {
+        "name": "PPL Corporation",
+        "epic": "PPL",
+        "symbol": "PPL",
+        "sector": "Utilities",
+        "yahooName": "PPL Corporation"
+      },
+      {
+        "name": "Principal Financial Group",
+        "epic": "PFG",
+        "symbol": "PFG",
+        "sector": "Financials",
+        "yahooName": "Principal Financial Group Inc"
+      },
+      {
+        "name": "Procter & Gamble",
+        "epic": "PG",
+        "symbol": "PG",
+        "sector": "Consumer Staples",
+        "yahooName": "Procter & Gamble Company (The)"
+      },
+      {
+        "name": "Progressive Corporation",
+        "epic": "PGR",
+        "symbol": "PGR",
+        "sector": "Financials",
+        "yahooName": "Progressive Corporation (The)"
+      },
+      {
+        "name": "Prologis",
+        "epic": "PLD",
+        "symbol": "PLD",
+        "sector": "Real Estate",
+        "yahooName": "Prologis, Inc."
+      },
+      {
+        "name": "Prudential Financial",
+        "epic": "PRU",
+        "symbol": "PRU",
+        "sector": "Financials",
+        "yahooName": "Prudential Financial, Inc."
+      },
+      {
+        "name": "PTC Inc.",
+        "epic": "PTC",
+        "symbol": "PTC",
+        "sector": "Information Technology",
+        "yahooName": "PTC Inc."
+      },
+      {
+        "name": "Public Service Enterprise Group",
+        "epic": "PEG",
+        "symbol": "PEG",
+        "sector": "Utilities",
+        "yahooName": "Public Service Enterprise Group"
+      },
+      {
+        "name": "Public Storage",
+        "epic": "PSA",
+        "symbol": "PSA",
+        "sector": "Real Estate",
+        "yahooName": "Public Storage"
+      },
+      {
+        "name": "PulteGroup",
+        "epic": "PHM",
+        "symbol": "PHM",
+        "sector": "Consumer Discretionary",
+        "yahooName": "PulteGroup, Inc."
+      },
+      {
+        "name": "Qnity Electronics",
+        "epic": "Q",
+        "symbol": "Q",
+        "sector": "Information Technology",
+        "yahooName": "Qnity Electronics, Inc."
+      },
+      {
+        "name": "Qualcomm",
+        "epic": "QCOM",
+        "symbol": "QCOM",
+        "sector": "Information Technology",
+        "yahooName": "QUALCOMM Incorporated"
+      },
+      {
+        "name": "Quanta Services",
+        "epic": "PWR",
+        "symbol": "PWR",
+        "sector": "Industrials",
+        "yahooName": "Quanta Services, Inc."
+      },
+      {
+        "name": "Quest Diagnostics",
+        "epic": "DGX",
+        "symbol": "DGX",
+        "sector": "Health Care",
+        "yahooName": "Quest Diagnostics Incorporated"
+      },
+      {
+        "name": "Ralph Lauren Corporation",
+        "epic": "RL",
+        "symbol": "RL",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Ralph Lauren Corporation"
+      },
+      {
+        "name": "Raymond James Financial",
+        "epic": "RJF",
+        "symbol": "RJF",
+        "sector": "Financials",
+        "yahooName": "Raymond James Financial, Inc."
+      },
+      {
+        "name": "Reddit",
+        "epic": "RDDT",
+        "symbol": "RDDT",
+        "sector": "Communication Services",
+        "yahooName": "Reddit, Inc."
+      },
+      {
+        "name": "Realty Income",
+        "epic": "O",
+        "symbol": "O",
+        "sector": "Real Estate",
+        "yahooName": "Realty Income Corporation"
+      },
+      {
+        "name": "Regency Centers",
+        "epic": "REG",
+        "symbol": "REG",
+        "sector": "Real Estate",
+        "yahooName": "Regency Centers Corporation"
+      },
+      {
+        "name": "Regeneron Pharmaceuticals",
+        "epic": "REGN",
+        "symbol": "REGN",
+        "sector": "Health Care",
+        "yahooName": "Regeneron Pharmaceuticals, Inc."
+      },
+      {
+        "name": "Regions Financial Corporation",
+        "epic": "RF",
+        "symbol": "RF",
+        "sector": "Financials",
+        "yahooName": "Regions Financial Corporation"
+      },
+      {
+        "name": "Republic Services",
+        "epic": "RSG",
+        "symbol": "RSG",
+        "sector": "Industrials",
+        "yahooName": "Republic Services, Inc."
+      },
+      {
+        "name": "ResMed",
+        "epic": "RMD",
+        "symbol": "RMD",
+        "sector": "Health Care",
+        "yahooName": "ResMed Inc."
+      },
+      {
+        "name": "Revvity",
+        "epic": "RVTY",
+        "symbol": "RVTY",
+        "sector": "Health Care",
+        "yahooName": "Revvity, Inc."
+      },
+      {
+        "name": "Robinhood Markets",
+        "epic": "HOOD",
+        "symbol": "HOOD",
+        "sector": "Financials",
+        "yahooName": "Robinhood Markets, Inc."
+      },
+      {
+        "name": "Rockwell Automation",
+        "epic": "ROK",
+        "symbol": "ROK",
+        "sector": "Industrials",
+        "yahooName": "Rockwell Automation, Inc."
+      },
+      {
+        "name": "Rollins, Inc.",
+        "epic": "ROL",
+        "symbol": "ROL",
+        "sector": "Industrials",
+        "yahooName": "Rollins, Inc."
+      },
+      {
+        "name": "Roper Technologies",
+        "epic": "ROP",
+        "symbol": "ROP",
+        "sector": "Information Technology",
+        "yahooName": "Roper Technologies, Inc."
+      },
+      {
+        "name": "Ross Stores",
+        "epic": "ROST",
+        "symbol": "ROST",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Ross Stores, Inc."
+      },
+      {
+        "name": "Royal Caribbean Group",
+        "epic": "RCL",
+        "symbol": "RCL",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Royal Caribbean Cruises Ltd."
+      },
+      {
+        "name": "RTX Corporation",
+        "epic": "RTX",
+        "symbol": "RTX",
+        "sector": "Industrials",
+        "yahooName": "RTX Corporation"
+      },
+      {
+        "name": "S&P Global",
+        "epic": "SPGI",
+        "symbol": "SPGI",
+        "sector": "Financials",
+        "yahooName": "S&P Global Inc."
+      },
+      {
+        "name": "Salesforce",
+        "epic": "CRM",
+        "symbol": "CRM",
+        "sector": "Information Technology",
+        "yahooName": "Salesforce, Inc."
+      },
+      {
+        "name": "Sandisk",
+        "epic": "SNDK",
+        "symbol": "SNDK",
+        "sector": "Information Technology",
+        "yahooName": "Sandisk Corporation"
+      },
+      {
+        "name": "SBA Communications",
+        "epic": "SBAC",
+        "symbol": "SBAC",
+        "sector": "Real Estate",
+        "yahooName": "SBA Communications Corporation"
+      },
+      {
+        "name": "Schlumberger",
+        "epic": "SLB",
+        "symbol": "SLB",
+        "sector": "Energy",
+        "yahooName": "SLB Limited"
+      },
+      {
+        "name": "Seagate Technology",
+        "epic": "STX",
+        "symbol": "STX",
+        "sector": "Information Technology",
+        "yahooName": "Seagate Technology Holdings PLC"
+      },
+      {
+        "name": "Sempra",
+        "epic": "SRE",
+        "symbol": "SRE",
+        "sector": "Utilities",
+        "yahooName": "DBA Sempra"
+      },
+      {
+        "name": "ServiceNow",
+        "epic": "NOW",
+        "symbol": "NOW",
+        "sector": "Information Technology",
+        "yahooName": "ServiceNow, Inc."
+      },
+      {
+        "name": "Sherwin-Williams",
+        "epic": "SHW",
+        "symbol": "SHW",
+        "sector": "Materials",
+        "yahooName": "Sherwin-Williams Company (The)"
+      },
+      {
+        "name": "Simon Property Group",
+        "epic": "SPG",
+        "symbol": "SPG",
+        "sector": "Real Estate",
+        "yahooName": "Simon Property Group, Inc."
+      },
+      {
+        "name": "Skydance",
+        "epic": "SKYD",
+        "symbol": "SKYD",
+        "sector": "Communication Services",
+        "yahooName": "Skydance Corporation"
+      },
+      {
+        "name": "Skyworks Solutions",
+        "epic": "SWKS",
+        "symbol": "SWKS",
+        "sector": "Information Technology",
+        "yahooName": "Skyworks Solutions, Inc."
+      },
+      {
+        "name": "J.M. Smucker Company (The)",
+        "epic": "SJM",
+        "symbol": "SJM",
+        "sector": "Consumer Staples",
+        "yahooName": "The J.M. Smucker Company"
+      },
+      {
+        "name": "Smurfit Westrock",
+        "epic": "SW",
+        "symbol": "SW",
+        "sector": "Materials",
+        "yahooName": "Smurfit WestRock plc"
+      },
+      {
+        "name": "Snap-on",
+        "epic": "SNA",
+        "symbol": "SNA",
+        "sector": "Industrials",
+        "yahooName": "Snap-On Incorporated"
+      },
+      {
+        "name": "Solventum",
+        "epic": "SOLV",
+        "symbol": "SOLV",
+        "sector": "Health Care",
+        "yahooName": "Solventum Corporation"
+      },
+      {
+        "name": "Southern Company",
+        "epic": "SO",
+        "symbol": "SO",
+        "sector": "Utilities",
+        "yahooName": "Southern Company (The)"
+      },
+      {
+        "name": "Southwest Airlines",
+        "epic": "LUV",
+        "symbol": "LUV",
+        "sector": "Industrials",
+        "yahooName": "Southwest Airlines Company"
+      },
+      {
+        "name": "Stanley Black & Decker",
+        "epic": "SWK",
+        "symbol": "SWK",
+        "sector": "Industrials",
+        "yahooName": "Stanley Black & Decker, Inc."
+      },
+      {
+        "name": "Starbucks",
+        "epic": "SBUX",
+        "symbol": "SBUX",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Starbucks Corporation"
+      },
+      {
+        "name": "State Street Corporation",
+        "epic": "STT",
+        "symbol": "STT",
+        "sector": "Financials",
+        "yahooName": "State Street Corporation"
+      },
+      {
+        "name": "Steel Dynamics",
+        "epic": "STLD",
+        "symbol": "STLD",
+        "sector": "Materials",
+        "yahooName": "Steel Dynamics, Inc."
+      },
+      {
+        "name": "Steris",
+        "epic": "STE",
+        "symbol": "STE",
+        "sector": "Health Care",
+        "yahooName": "STERIS plc (Ireland)"
+      },
+      {
+        "name": "Stryker Corporation",
+        "epic": "SYK",
+        "symbol": "SYK",
+        "sector": "Health Care",
+        "yahooName": "Stryker Corporation"
+      },
+      {
+        "name": "Supermicro",
+        "epic": "SMCI",
+        "symbol": "SMCI",
+        "sector": "Information Technology",
+        "yahooName": "Super Micro Computer, Inc."
+      },
+      {
+        "name": "Synchrony Financial",
+        "epic": "SYF",
+        "symbol": "SYF",
+        "sector": "Financials",
+        "yahooName": "Synchrony Financial"
+      },
+      {
+        "name": "Synopsys",
+        "epic": "SNPS",
+        "symbol": "SNPS",
+        "sector": "Information Technology",
+        "yahooName": "Synopsys, Inc."
+      },
+      {
+        "name": "Sysco",
+        "epic": "SYY",
+        "symbol": "SYY",
+        "sector": "Consumer Staples",
+        "yahooName": "Sysco Corporation"
+      },
+      {
+        "name": "T-Mobile US",
+        "epic": "TMUS",
+        "symbol": "TMUS",
+        "sector": "Communication Services",
+        "yahooName": "T-Mobile US, Inc."
+      },
+      {
+        "name": "T. Rowe Price",
+        "epic": "TROW",
+        "symbol": "TROW",
+        "sector": "Financials",
+        "yahooName": "T. Rowe Price Group, Inc."
+      },
+      {
+        "name": "Take-Two Interactive",
+        "epic": "TTWO",
+        "symbol": "TTWO",
+        "sector": "Communication Services",
+        "yahooName": "Take-Two Interactive Software, "
+      },
+      {
+        "name": "Tapestry, Inc.",
+        "epic": "TPR",
+        "symbol": "TPR",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Tapestry, Inc."
+      },
+      {
+        "name": "Targa Resources",
+        "epic": "TRGP",
+        "symbol": "TRGP",
+        "sector": "Energy",
+        "yahooName": "Targa Resources, Inc."
+      },
+      {
+        "name": "Target Corporation",
+        "epic": "TGT",
+        "symbol": "TGT",
+        "sector": "Consumer Staples",
+        "yahooName": "Target Corporation"
+      },
+      {
+        "name": "TE Connectivity",
+        "epic": "TEL",
+        "symbol": "TEL",
+        "sector": "Information Technology",
+        "yahooName": "TE Connectivity plc"
+      },
+      {
+        "name": "Teledyne Technologies",
+        "epic": "TDY",
+        "symbol": "TDY",
+        "sector": "Information Technology",
+        "yahooName": "Teledyne Technologies Incorpora"
+      },
+      {
+        "name": "Teradyne",
+        "epic": "TER",
+        "symbol": "TER",
+        "sector": "Information Technology",
+        "yahooName": "Teradyne, Inc."
+      },
+      {
+        "name": "Tesla, Inc.",
+        "epic": "TSLA",
+        "symbol": "TSLA",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Tesla, Inc."
+      },
+      {
+        "name": "Texas Instruments",
+        "epic": "TXN",
+        "symbol": "TXN",
+        "sector": "Information Technology",
+        "yahooName": "Texas Instruments Incorporated"
+      },
+      {
+        "name": "Texas Pacific Land Corporation",
+        "epic": "TPL",
+        "symbol": "TPL",
+        "sector": "Energy",
+        "yahooName": "Texas Pacific Land Corporation"
+      },
+      {
+        "name": "Textron",
+        "epic": "TXT",
+        "symbol": "TXT",
+        "sector": "Industrials",
+        "yahooName": "Textron Inc."
+      },
+      {
+        "name": "Thermo Fisher Scientific",
+        "epic": "TMO",
+        "symbol": "TMO",
+        "sector": "Health Care",
+        "yahooName": "Thermo Fisher Scientific Inc"
+      },
+      {
+        "name": "TJX Companies",
+        "epic": "TJX",
+        "symbol": "TJX",
+        "sector": "Consumer Discretionary",
+        "yahooName": "TJX Companies, Inc. (The)"
+      },
+      {
+        "name": "TKO Group Holdings",
+        "epic": "TKO",
+        "symbol": "TKO",
+        "sector": "Communication Services",
+        "yahooName": "TKO Group Holdings, Inc."
+      },
+      {
+        "name": "Tractor Supply",
+        "epic": "TSCO",
+        "symbol": "TSCO",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Tractor Supply Company"
+      },
+      {
+        "name": "Trane Technologies",
+        "epic": "TT",
+        "symbol": "TT",
+        "sector": "Industrials",
+        "yahooName": "Trane Technologies plc"
+      },
+      {
+        "name": "TransDigm Group",
+        "epic": "TDG",
+        "symbol": "TDG",
+        "sector": "Industrials",
+        "yahooName": "Transdigm Group Incorporated"
+      },
+      {
+        "name": "Travelers Companies (The)",
+        "epic": "TRV",
+        "symbol": "TRV",
+        "sector": "Financials",
+        "yahooName": "The Travelers Companies, Inc."
+      },
+      {
+        "name": "Trimble Inc.",
+        "epic": "TRMB",
+        "symbol": "TRMB",
+        "sector": "Information Technology",
+        "yahooName": "Trimble Inc."
+      },
+      {
+        "name": "Truist Financial",
+        "epic": "TFC",
+        "symbol": "TFC",
+        "sector": "Financials",
+        "yahooName": "Truist Financial Corporation"
+      },
+      {
+        "name": "Twilio",
+        "epic": "TWLO",
+        "symbol": "TWLO",
+        "sector": "Information Technology",
+        "yahooName": "Twilio Inc."
+      },
+      {
+        "name": "Tyler Technologies",
+        "epic": "TYL",
+        "symbol": "TYL",
+        "sector": "Information Technology",
+        "yahooName": "Tyler Technologies, Inc."
+      },
+      {
+        "name": "Tyson Foods",
+        "epic": "TSN",
+        "symbol": "TSN",
+        "sector": "Consumer Staples",
+        "yahooName": "Tyson Foods, Inc."
+      },
+      {
+        "name": "U.S. Bancorp",
+        "epic": "USB",
+        "symbol": "USB",
+        "sector": "Financials",
+        "yahooName": "U.S. Bancorp"
+      },
+      {
+        "name": "Uber",
+        "epic": "UBER",
+        "symbol": "UBER",
+        "sector": "Industrials",
+        "yahooName": "Uber Technologies, Inc."
+      },
+      {
+        "name": "UDR, Inc.",
+        "epic": "UDR",
+        "symbol": "UDR",
+        "sector": "Real Estate",
+        "yahooName": "UDR, Inc."
+      },
+      {
+        "name": "Ulta Beauty",
+        "epic": "ULTA",
+        "symbol": "ULTA",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Ulta Beauty, Inc."
+      },
+      {
+        "name": "Union Pacific Corporation",
+        "epic": "UNP",
+        "symbol": "UNP",
+        "sector": "Industrials",
+        "yahooName": "Union Pacific Corporation"
+      },
+      {
+        "name": "United Airlines Holdings",
+        "epic": "UAL",
+        "symbol": "UAL",
+        "sector": "Industrials",
+        "yahooName": "United Airlines Holdings, Inc."
+      },
+      {
+        "name": "United Parcel Service",
+        "epic": "UPS",
+        "symbol": "UPS",
+        "sector": "Industrials",
+        "yahooName": "United Parcel Service, Inc."
+      },
+      {
+        "name": "United Rentals",
+        "epic": "URI",
+        "symbol": "URI",
+        "sector": "Industrials",
+        "yahooName": "United Rentals, Inc."
+      },
+      {
+        "name": "UnitedHealth Group",
+        "epic": "UNH",
+        "symbol": "UNH",
+        "sector": "Health Care",
+        "yahooName": "UnitedHealth Group Incorporated"
+      },
+      {
+        "name": "Universal Health Services",
+        "epic": "UHS",
+        "symbol": "UHS",
+        "sector": "Health Care",
+        "yahooName": "Universal Health Services, Inc."
+      },
+      {
+        "name": "Valero Energy",
+        "epic": "VLO",
+        "symbol": "VLO",
+        "sector": "Energy",
+        "yahooName": "Valero Energy Corporation"
+      },
+      {
+        "name": "Veeva Systems",
+        "epic": "VEEV",
+        "symbol": "VEEV",
+        "sector": "Health Care",
+        "yahooName": "Veeva Systems Inc."
+      },
+      {
+        "name": "Ventas",
+        "epic": "VTR",
+        "symbol": "VTR",
+        "sector": "Real Estate",
+        "yahooName": "Ventas, Inc."
+      },
+      {
+        "name": "Veralto",
+        "epic": "VLTO",
+        "symbol": "VLTO",
+        "sector": "Industrials",
+        "yahooName": "Veralto Corp"
+      },
+      {
+        "name": "Verisign",
+        "epic": "VRSN",
+        "symbol": "VRSN",
+        "sector": "Information Technology",
+        "yahooName": "VeriSign, Inc."
+      },
+      {
+        "name": "Verisk Analytics",
+        "epic": "VRSK",
+        "symbol": "VRSK",
+        "sector": "Industrials",
+        "yahooName": "Verisk Analytics, Inc."
+      },
+      {
+        "name": "Verizon",
+        "epic": "VZ",
+        "symbol": "VZ",
+        "sector": "Communication Services",
+        "yahooName": "Verizon Communications Inc."
+      },
+      {
+        "name": "Vertex Pharmaceuticals",
+        "epic": "VRTX",
+        "symbol": "VRTX",
+        "sector": "Health Care",
+        "yahooName": "Vertex Pharmaceuticals Incorpor"
+      },
+      {
+        "name": "Vertiv",
+        "epic": "VRT",
+        "symbol": "VRT",
+        "sector": "Industrials",
+        "yahooName": "Vertiv Holdings, LLC"
+      },
+      {
+        "name": "Viatris",
+        "epic": "VTRS",
+        "symbol": "VTRS",
+        "sector": "Health Care",
+        "yahooName": "Viatris Inc."
+      },
+      {
+        "name": "Vici Properties",
+        "epic": "VICI",
+        "symbol": "VICI",
+        "sector": "Real Estate",
+        "yahooName": "VICI Properties Inc."
+      },
+      {
+        "name": "Visa Inc.",
+        "epic": "V",
+        "symbol": "V",
+        "sector": "Financials",
+        "yahooName": "Visa Inc."
+      },
+      {
+        "name": "Vistra Corp .",
+        "epic": "VST",
+        "symbol": "VST",
+        "sector": "Utilities",
+        "yahooName": "Vistra Corp."
+      },
+      {
+        "name": "Vivmark Residential",
+        "epic": "VMRK",
+        "symbol": "VMRK",
+        "sector": "Real Estate",
+        "yahooName": "Vivmark Residential"
+      },
+      {
+        "name": "Vulcan Materials Company",
+        "epic": "VMC",
+        "symbol": "VMC",
+        "sector": "Materials",
+        "yahooName": "Vulcan Materials Company (Holdi"
+      },
+      {
+        "name": "Vylor",
+        "epic": "VYLR",
+        "symbol": "VYLR",
+        "sector": "Consumer Staples",
+        "yahooName": "Vylor Inc."
+      },
+      {
+        "name": "W. R. Berkley Corporation",
+        "epic": "WRB",
+        "symbol": "WRB",
+        "sector": "Financials",
+        "yahooName": "W.R. Berkley Corporation"
+      },
+      {
+        "name": "W. W. Grainger",
+        "epic": "GWW",
+        "symbol": "GWW",
+        "sector": "Industrials",
+        "yahooName": "W.W. Grainger, Inc."
+      },
+      {
+        "name": "Wabtec",
+        "epic": "WAB",
+        "symbol": "WAB",
+        "sector": "Industrials",
+        "yahooName": "Westinghouse Air Brake Technolo"
+      },
+      {
+        "name": "Walmart",
+        "epic": "WMT",
+        "symbol": "WMT",
+        "sector": "Consumer Staples",
+        "yahooName": "Walmart Inc."
+      },
+      {
+        "name": "Walt Disney Company (The)",
+        "epic": "DIS",
+        "symbol": "DIS",
+        "sector": "Communication Services",
+        "yahooName": "Walt Disney Company (The)"
+      },
+      {
+        "name": "Waste Management",
+        "epic": "WM",
+        "symbol": "WM",
+        "sector": "Industrials",
+        "yahooName": "Waste Management, Inc."
+      },
+      {
+        "name": "Waters Corporation",
+        "epic": "WAT",
+        "symbol": "WAT",
+        "sector": "Health Care",
+        "yahooName": "Waters Corporation"
+      },
+      {
+        "name": "WEC Energy Group",
+        "epic": "WEC",
+        "symbol": "WEC",
+        "sector": "Utilities",
+        "yahooName": "WEC Energy Group, Inc."
+      },
+      {
+        "name": "Wells Fargo",
+        "epic": "WFC",
+        "symbol": "WFC",
+        "sector": "Financials",
+        "yahooName": "Wells Fargo & Company"
+      },
+      {
+        "name": "Welltower",
+        "epic": "WELL",
+        "symbol": "WELL",
+        "sector": "Real Estate",
+        "yahooName": "Welltower Inc."
+      },
+      {
+        "name": "West Pharmaceutical Services",
+        "epic": "WST",
+        "symbol": "WST",
+        "sector": "Health Care",
+        "yahooName": "West Pharmaceutical Services, I"
+      },
+      {
+        "name": "Western Digital",
+        "epic": "WDC",
+        "symbol": "WDC",
+        "sector": "Information Technology",
+        "yahooName": "Western Digital Corporation"
+      },
+      {
+        "name": "Weyerhaeuser",
+        "epic": "WY",
+        "symbol": "WY",
+        "sector": "Real Estate",
+        "yahooName": "Weyerhaeuser Company"
+      },
+      {
+        "name": "Williams-Sonoma, Inc.",
+        "epic": "WSM",
+        "symbol": "WSM",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Williams-Sonoma, Inc."
+      },
+      {
+        "name": "Williams Companies",
+        "epic": "WMB",
+        "symbol": "WMB",
+        "sector": "Energy",
+        "yahooName": "Williams Companies, Inc. (The)"
+      },
+      {
+        "name": "Willis Towers Watson",
+        "epic": "WTW",
+        "symbol": "WTW",
+        "sector": "Financials",
+        "yahooName": "Willis Towers Watson Public Lim"
+      },
+      {
+        "name": "Workday, Inc.",
+        "epic": "WDAY",
+        "symbol": "WDAY",
+        "sector": "Information Technology",
+        "yahooName": "Workday, Inc."
+      },
+      {
+        "name": "Wynn Resorts",
+        "epic": "WYNN",
+        "symbol": "WYNN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Wynn Resorts, Limited"
+      },
+      {
+        "name": "Xcel Energy",
+        "epic": "XEL",
+        "symbol": "XEL",
+        "sector": "Utilities",
+        "yahooName": "Xcel Energy Inc."
+      },
+      {
+        "name": "Xylem Inc.",
+        "epic": "XYL",
+        "symbol": "XYL",
+        "sector": "Industrials",
+        "yahooName": "Xylem Inc."
+      },
+      {
+        "name": "Yum! Brands",
+        "epic": "YUM",
+        "symbol": "YUM",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Yum! Brands, Inc."
+      },
+      {
+        "name": "Zebra Technologies",
+        "epic": "ZBRA",
+        "symbol": "ZBRA",
+        "sector": "Information Technology",
+        "yahooName": "Zebra Technologies Corporation"
+      },
+      {
+        "name": "Zimmer Biomet",
+        "epic": "ZBH",
+        "symbol": "ZBH",
+        "sector": "Health Care",
+        "yahooName": "Zimmer Biomet Holdings, Inc."
+      },
+      {
+        "name": "Zoetis",
+        "epic": "ZTS",
+        "symbol": "ZTS",
+        "sector": "Health Care",
+        "yahooName": "Zoetis Inc."
+      }
+    ],
+    "NASDAQ100": [
+      {
+        "name": "Adobe Inc.",
+        "epic": "ADBE",
+        "symbol": "ADBE",
+        "sector": "Technology",
+        "yahooName": "Adobe Inc."
+      },
+      {
+        "name": "Advanced Micro Devices",
+        "epic": "AMD",
+        "symbol": "AMD",
+        "sector": "Technology",
+        "yahooName": "Advanced Micro Devices, Inc."
+      },
+      {
+        "name": "Airbnb",
+        "epic": "ABNB",
+        "symbol": "ABNB",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Airbnb, Inc."
+      },
+      {
+        "name": "Alnylam Pharmaceuticals",
+        "epic": "ALNY",
+        "symbol": "ALNY",
+        "sector": "Health Care",
+        "yahooName": "Alnylam Pharmaceuticals, Inc."
+      },
+      {
+        "name": "Alphabet Inc. (Class A)",
+        "epic": "GOOGL",
+        "symbol": "GOOGL",
+        "sector": "Technology",
+        "yahooName": "Alphabet Inc."
+      },
+      {
+        "name": "Alphabet Inc. (Class C)",
+        "epic": "GOOG",
+        "symbol": "GOOG",
+        "sector": "Technology",
+        "yahooName": "Alphabet Inc."
+      },
+      {
+        "name": "Amazon",
+        "epic": "AMZN",
+        "symbol": "AMZN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Amazon.com, Inc."
+      },
+      {
+        "name": "American Electric Power",
+        "epic": "AEP",
+        "symbol": "AEP",
+        "sector": "Utilities",
+        "yahooName": "American Electric Power Company"
+      },
+      {
+        "name": "Amgen",
+        "epic": "AMGN",
+        "symbol": "AMGN",
+        "sector": "Health Care",
+        "yahooName": "Amgen Inc."
+      },
+      {
+        "name": "Analog Devices",
+        "epic": "ADI",
+        "symbol": "ADI",
+        "sector": "Technology",
+        "yahooName": "Analog Devices, Inc."
+      },
+      {
+        "name": "Apple Inc.",
+        "epic": "AAPL",
+        "symbol": "AAPL",
+        "sector": "Technology",
+        "yahooName": "Apple Inc."
+      },
+      {
+        "name": "Applied Materials",
+        "epic": "AMAT",
+        "symbol": "AMAT",
+        "sector": "Technology",
+        "yahooName": "Applied Materials, Inc."
+      },
+      {
+        "name": "AppLovin",
+        "epic": "APP",
+        "symbol": "APP",
+        "sector": "Technology",
+        "yahooName": "Applovin Corporation"
+      },
+      {
+        "name": "Arm Holdings",
+        "epic": "ARM",
+        "symbol": "ARM",
+        "sector": "Technology",
+        "yahooName": "Arm Holdings plc"
+      },
+      {
+        "name": "ASML Holding",
+        "epic": "ASML",
+        "symbol": "ASML",
+        "sector": "Technology",
+        "yahooName": "ASML Holding N.V. - New York Re"
+      },
+      {
+        "name": "Astera Labs",
+        "epic": "ALAB",
+        "symbol": "ALAB",
+        "sector": "Technology",
+        "yahooName": "Astera Labs, Inc."
+      },
+      {
+        "name": "Autodesk",
+        "epic": "ADSK",
+        "symbol": "ADSK",
+        "sector": "Technology",
+        "yahooName": "Autodesk, Inc."
+      },
+      {
+        "name": "Automatic Data Processing",
+        "epic": "ADP",
+        "symbol": "ADP",
+        "sector": "Industrials",
+        "yahooName": "Automatic Data Processing, Inc."
+      },
+      {
+        "name": "Axon Enterprise",
+        "epic": "AXON",
+        "symbol": "AXON",
+        "sector": "Industrials",
+        "yahooName": "Axon Enterprise, Inc."
+      },
+      {
+        "name": "Baker Hughes",
+        "epic": "BKR",
+        "symbol": "BKR",
+        "sector": "Energy",
+        "yahooName": "Baker Hughes Company"
+      },
+      {
+        "name": "Booking Holdings",
+        "epic": "BKNG",
+        "symbol": "BKNG",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Booking Holdings Inc. Common St"
+      },
+      {
+        "name": "Broadcom",
+        "epic": "AVGO",
+        "symbol": "AVGO",
+        "sector": "Technology",
+        "yahooName": "Broadcom Inc."
+      },
+      {
+        "name": "Cadence Design Systems",
+        "epic": "CDNS",
+        "symbol": "CDNS",
+        "sector": "Technology",
+        "yahooName": "Cadence Design Systems, Inc."
+      },
+      {
+        "name": "Cintas",
+        "epic": "CTAS",
+        "symbol": "CTAS",
+        "sector": "Industrials",
+        "yahooName": "Cintas Corporation"
+      },
+      {
+        "name": "Cisco",
+        "epic": "CSCO",
+        "symbol": "CSCO",
+        "sector": "Telecommunications",
+        "yahooName": "Cisco Systems, Inc."
+      },
+      {
+        "name": "Coca-Cola Europacific Partners",
+        "epic": "CCEP",
+        "symbol": "CCEP",
+        "sector": "Consumer Staples",
+        "yahooName": "Coca-Cola Europacific Partners "
+      },
+      {
+        "name": "Comcast",
+        "epic": "CMCSA",
+        "symbol": "CMCSA",
+        "sector": "Telecommunications",
+        "yahooName": "Comcast Corporation"
+      },
+      {
+        "name": "Constellation Energy",
+        "epic": "CEG",
+        "symbol": "CEG",
+        "sector": "Utilities",
+        "yahooName": "Constellation Energy Corporatio"
+      },
+      {
+        "name": "Copart",
+        "epic": "CPRT",
+        "symbol": "CPRT",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Copart, Inc."
+      },
+      {
+        "name": "CoreWeave",
+        "epic": "CRWV",
+        "symbol": "CRWV",
+        "sector": "Technology",
+        "yahooName": "CoreWeave, Inc."
+      },
+      {
+        "name": "Costco",
+        "epic": "COST",
+        "symbol": "COST",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Costco Wholesale Corporation"
+      },
+      {
+        "name": "CrowdStrike",
+        "epic": "CRWD",
+        "symbol": "CRWD",
+        "sector": "Technology",
+        "yahooName": "CrowdStrike Holdings, Inc."
+      },
+      {
+        "name": "CSX Corporation",
+        "epic": "CSX",
+        "symbol": "CSX",
+        "sector": "Industrials",
+        "yahooName": "CSX Corporation"
+      },
+      {
+        "name": "Datadog",
+        "epic": "DDOG",
+        "symbol": "DDOG",
+        "sector": "Technology",
+        "yahooName": "Datadog, Inc."
+      },
+      {
+        "name": "DexCom",
+        "epic": "DXCM",
+        "symbol": "DXCM",
+        "sector": "Health Care",
+        "yahooName": "DexCom, Inc."
+      },
+      {
+        "name": "Diamondback Energy",
+        "epic": "FANG",
+        "symbol": "FANG",
+        "sector": "Energy",
+        "yahooName": "Diamondback Energy, Inc."
+      },
+      {
+        "name": "DoorDash",
+        "epic": "DASH",
+        "symbol": "DASH",
+        "sector": "Technology",
+        "yahooName": "DoorDash, Inc."
+      },
+      {
+        "name": "Exelon",
+        "epic": "EXC",
+        "symbol": "EXC",
+        "sector": "Utilities",
+        "yahooName": "Exelon Corporation"
+      },
+      {
+        "name": "Fastenal",
+        "epic": "FAST",
+        "symbol": "FAST",
+        "sector": "Industrials",
+        "yahooName": "Fastenal Company"
+      },
+      {
+        "name": "Ferrovial",
+        "epic": "FER",
+        "symbol": "FER",
+        "sector": "Industrials",
+        "yahooName": "Ferrovial N.V."
+      },
+      {
+        "name": "Fortinet",
+        "epic": "FTNT",
+        "symbol": "FTNT",
+        "sector": "Technology",
+        "yahooName": "Fortinet, Inc."
+      },
+      {
+        "name": "GE HealthCare",
+        "epic": "GEHC",
+        "symbol": "GEHC",
+        "sector": "Health Care",
+        "yahooName": "GE HealthCare Technologies Inc."
+      },
+      {
+        "name": "Gilead Sciences",
+        "epic": "GILD",
+        "symbol": "GILD",
+        "sector": "Health Care",
+        "yahooName": "Gilead Sciences, Inc."
+      },
+      {
+        "name": "Honeywell Aerospace",
+        "epic": "HONA",
+        "symbol": "HONA",
+        "sector": "Industrials",
+        "yahooName": "Honeywell Aerospace Inc."
+      },
+      {
+        "name": "Honeywell Technologies",
+        "epic": "HON",
+        "symbol": "HON",
+        "sector": "Industrials",
+        "yahooName": "Honeywell International Inc."
+      },
+      {
+        "name": "Idexx Laboratories",
+        "epic": "IDXX",
+        "symbol": "IDXX",
+        "sector": "Health Care",
+        "yahooName": "IDEXX Laboratories, Inc."
+      },
+      {
+        "name": "Intel",
+        "epic": "INTC",
+        "symbol": "INTC",
+        "sector": "Technology",
+        "yahooName": "Intel Corporation"
+      },
+      {
+        "name": "Intuit",
+        "epic": "INTU",
+        "symbol": "INTU",
+        "sector": "Technology",
+        "yahooName": "Intuit Inc."
+      },
+      {
+        "name": "Intuitive Surgical",
+        "epic": "ISRG",
+        "symbol": "ISRG",
+        "sector": "Health Care",
+        "yahooName": "Intuitive Surgical, Inc."
+      },
+      {
+        "name": "Keurig Dr Pepper",
+        "epic": "KDP",
+        "symbol": "KDP",
+        "sector": "Consumer Staples",
+        "yahooName": "Keurig Dr Pepper Inc."
+      },
+      {
+        "name": "KLA Corporation",
+        "epic": "KLAC",
+        "symbol": "KLAC",
+        "sector": "Technology",
+        "yahooName": "KLA Corporation"
+      },
+      {
+        "name": "Lam Research",
+        "epic": "LRCX",
+        "symbol": "LRCX",
+        "sector": "Technology",
+        "yahooName": "Lam Research Corporation"
+      },
+      {
+        "name": "Linde plc",
+        "epic": "LIN",
+        "symbol": "LIN",
+        "sector": "Basic Materials",
+        "yahooName": "Linde plc"
+      },
+      {
+        "name": "Lumentum",
+        "epic": "LITE",
+        "symbol": "LITE",
+        "sector": "Technology",
+        "yahooName": "Lumentum Holdings Inc."
+      },
+      {
+        "name": "Marriott International",
+        "epic": "MAR",
+        "symbol": "MAR",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Marriott International"
+      },
+      {
+        "name": "Marvell Technology",
+        "epic": "MRVL",
+        "symbol": "MRVL",
+        "sector": "Technology",
+        "yahooName": "Marvell Technology, Inc."
+      },
+      {
+        "name": "Mercado Libre",
+        "epic": "MELI",
+        "symbol": "MELI",
+        "sector": "Consumer Discretionary",
+        "yahooName": "MercadoLibre, Inc."
+      },
+      {
+        "name": "Meta Platforms",
+        "epic": "META",
+        "symbol": "META",
+        "sector": "Technology",
+        "yahooName": "Meta Platforms, Inc."
+      },
+      {
+        "name": "Microchip Technology",
+        "epic": "MCHP",
+        "symbol": "MCHP",
+        "sector": "Technology",
+        "yahooName": "Microchip Technology Incorporat"
+      },
+      {
+        "name": "Micron Technology",
+        "epic": "MU",
+        "symbol": "MU",
+        "sector": "Technology",
+        "yahooName": "Micron Technology, Inc."
+      },
+      {
+        "name": "Microsoft",
+        "epic": "MSFT",
+        "symbol": "MSFT",
+        "sector": "Technology",
+        "yahooName": "Microsoft Corporation"
+      },
+      {
+        "name": "MicroStrategy",
+        "epic": "MSTR",
+        "symbol": "MSTR",
+        "sector": "Technology",
+        "yahooName": "Strategy Inc"
+      },
+      {
+        "name": "Moderna",
+        "epic": "MRNA",
+        "symbol": "MRNA",
+        "sector": "Health Care",
+        "yahooName": "Moderna, Inc."
+      },
+      {
+        "name": "Mondelez International",
+        "epic": "MDLZ",
+        "symbol": "MDLZ",
+        "sector": "Consumer Staples",
+        "yahooName": "Mondelez International, Inc."
+      },
+      {
+        "name": "Monolithic Power Systems",
+        "epic": "MPWR",
+        "symbol": "MPWR",
+        "sector": "Technology",
+        "yahooName": "Monolithic Power Systems, Inc."
+      },
+      {
+        "name": "Monster Beverage",
+        "epic": "MNST",
+        "symbol": "MNST",
+        "sector": "Consumer Staples",
+        "yahooName": "Monster Beverage Corporation"
+      },
+      {
+        "name": "Nebius Group",
+        "epic": "NBIS",
+        "symbol": "NBIS",
+        "sector": "Technology",
+        "yahooName": "Nebius Group N.V."
+      },
+      {
+        "name": "Netflix, Inc.",
+        "epic": "NFLX",
+        "symbol": "NFLX",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Netflix, Inc."
+      },
+      {
+        "name": "Nvidia",
+        "epic": "NVDA",
+        "symbol": "NVDA",
+        "sector": "Technology",
+        "yahooName": "NVIDIA Corporation"
+      },
+      {
+        "name": "NXP Semiconductors",
+        "epic": "NXPI",
+        "symbol": "NXPI",
+        "sector": "Technology",
+        "yahooName": "NXP Semiconductors N.V."
+      },
+      {
+        "name": "O'Reilly Automotive",
+        "epic": "ORLY",
+        "symbol": "ORLY",
+        "sector": "Consumer Discretionary",
+        "yahooName": "O'Reilly Automotive, Inc."
+      },
+      {
+        "name": "Old Dominion Freight Line",
+        "epic": "ODFL",
+        "symbol": "ODFL",
+        "sector": "Industrials",
+        "yahooName": "Old Dominion Freight Line, Inc."
+      },
+      {
+        "name": "Paccar",
+        "epic": "PCAR",
+        "symbol": "PCAR",
+        "sector": "Consumer Discretionary",
+        "yahooName": "PACCAR Inc."
+      },
+      {
+        "name": "Palantir Technologies",
+        "epic": "PLTR",
+        "symbol": "PLTR",
+        "sector": "Technology",
+        "yahooName": "Palantir Technologies Inc."
+      },
+      {
+        "name": "Palo Alto Networks",
+        "epic": "PANW",
+        "symbol": "PANW",
+        "sector": "Technology",
+        "yahooName": "Palo Alto Networks, Inc."
+      },
+      {
+        "name": "Paychex",
+        "epic": "PAYX",
+        "symbol": "PAYX",
+        "sector": "Industrials",
+        "yahooName": "Paychex, Inc."
+      },
+      {
+        "name": "PayPal",
+        "epic": "PYPL",
+        "symbol": "PYPL",
+        "sector": "Industrials",
+        "yahooName": "PayPal Holdings, Inc."
+      },
+      {
+        "name": "PDD Holdings",
+        "epic": "PDD",
+        "symbol": "PDD",
+        "sector": "Technology",
+        "yahooName": "PDD Holdings Inc."
+      },
+      {
+        "name": "PepsiCo",
+        "epic": "PEP",
+        "symbol": "PEP",
+        "sector": "Consumer Staples",
+        "yahooName": "Pepsico, Inc."
+      },
+      {
+        "name": "Qualcomm",
+        "epic": "QCOM",
+        "symbol": "QCOM",
+        "sector": "Technology",
+        "yahooName": "QUALCOMM Incorporated"
+      },
+      {
+        "name": "Regeneron Pharmaceuticals",
+        "epic": "REGN",
+        "symbol": "REGN",
+        "sector": "Health Care",
+        "yahooName": "Regeneron Pharmaceuticals, Inc."
+      },
+      {
+        "name": "Rocket Lab",
+        "epic": "RKLB",
+        "symbol": "RKLB",
+        "sector": "Industrials",
+        "yahooName": "Rocket Lab Corporation"
+      },
+      {
+        "name": "Roper Technologies",
+        "epic": "ROP",
+        "symbol": "ROP",
+        "sector": "Technology",
+        "yahooName": "Roper Technologies, Inc."
+      },
+      {
+        "name": "Ross Stores",
+        "epic": "ROST",
+        "symbol": "ROST",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Ross Stores, Inc."
+      },
+      {
+        "name": "Sandisk",
+        "epic": "SNDK",
+        "symbol": "SNDK",
+        "sector": "Technology",
+        "yahooName": "Sandisk Corporation"
+      },
+      {
+        "name": "Seagate Technology",
+        "epic": "STX",
+        "symbol": "STX",
+        "sector": "Technology",
+        "yahooName": "Seagate Technology Holdings PLC"
+      },
+      {
+        "name": "Shopify",
+        "epic": "SHOP",
+        "symbol": "SHOP",
+        "sector": "Technology",
+        "yahooName": "Shopify Inc."
+      },
+      {
+        "name": "SpaceX",
+        "epic": "SPCX",
+        "symbol": "SPCX",
+        "sector": "Telecommunications",
+        "yahooName": "Space Exploration Technologies "
+      },
+      {
+        "name": "Starbucks",
+        "epic": "SBUX",
+        "symbol": "SBUX",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Starbucks Corporation"
+      },
+      {
+        "name": "Synopsys",
+        "epic": "SNPS",
+        "symbol": "SNPS",
+        "sector": "Technology",
+        "yahooName": "Synopsys, Inc."
+      },
+      {
+        "name": "T-Mobile US",
+        "epic": "TMUS",
+        "symbol": "TMUS",
+        "sector": "Telecommunications",
+        "yahooName": "T-Mobile US, Inc."
+      },
+      {
+        "name": "Take-Two Interactive",
+        "epic": "TTWO",
+        "symbol": "TTWO",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Take-Two Interactive Software, "
+      },
+      {
+        "name": "Teradyne",
+        "epic": "TER",
+        "symbol": "TER",
+        "sector": "Technology",
+        "yahooName": "Teradyne, Inc."
+      },
+      {
+        "name": "Tesla, Inc.",
+        "epic": "TSLA",
+        "symbol": "TSLA",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Tesla, Inc."
+      },
+      {
+        "name": "Texas Instruments",
+        "epic": "TXN",
+        "symbol": "TXN",
+        "sector": "Technology",
+        "yahooName": "Texas Instruments Incorporated"
+      },
+      {
+        "name": "Thomson Reuters",
+        "epic": "TRI",
+        "symbol": "TRI",
+        "sector": "Technology",
+        "yahooName": "Thomson Reuters Corp"
+      },
+      {
+        "name": "Vertex Pharmaceuticals",
+        "epic": "VRTX",
+        "symbol": "VRTX",
+        "sector": "Health Care",
+        "yahooName": "Vertex Pharmaceuticals Incorpor"
+      },
+      {
+        "name": "Walmart",
+        "epic": "WMT",
+        "symbol": "WMT",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Walmart Inc."
+      },
+      {
+        "name": "Western Digital",
+        "epic": "WDC",
+        "symbol": "WDC",
+        "sector": "Technology",
+        "yahooName": "Western Digital Corporation"
+      },
+      {
+        "name": "Workday, Inc.",
+        "epic": "WDAY",
+        "symbol": "WDAY",
+        "sector": "Technology",
+        "yahooName": "Workday, Inc."
+      },
+      {
+        "name": "Xcel Energy",
+        "epic": "XEL",
+        "symbol": "XEL",
+        "sector": "Utilities",
+        "yahooName": "Xcel Energy Inc."
+      }
+    ],
+    "DOW30": [
+      {
+        "name": "3M",
+        "epic": "MMM",
+        "symbol": "MMM",
+        "sector": "Industrials",
+        "yahooName": "3M Company"
+      },
+      {
+        "name": "Alphabet (Class A)",
+        "epic": "GOOGL",
+        "symbol": "GOOGL",
+        "sector": "Communication Services",
+        "yahooName": "Alphabet Inc."
+      },
+      {
+        "name": "American Express",
+        "epic": "AXP",
+        "symbol": "AXP",
+        "sector": "Financials",
+        "yahooName": "American Express Company"
+      },
+      {
+        "name": "Amgen",
+        "epic": "AMGN",
+        "symbol": "AMGN",
+        "sector": "Health Care",
+        "yahooName": "Amgen Inc."
+      },
+      {
+        "name": "Amazon",
+        "epic": "AMZN",
+        "symbol": "AMZN",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Amazon.com, Inc."
+      },
+      {
+        "name": "Apple",
+        "epic": "AAPL",
+        "symbol": "AAPL",
+        "sector": "Information Technology",
+        "yahooName": "Apple Inc."
+      },
+      {
+        "name": "Boeing",
+        "epic": "BA",
+        "symbol": "BA",
+        "sector": "Industrials",
+        "yahooName": "Boeing Company (The)"
+      },
+      {
+        "name": "Caterpillar",
+        "epic": "CAT",
+        "symbol": "CAT",
+        "sector": "Industrials",
+        "yahooName": "Caterpillar, Inc."
+      },
+      {
+        "name": "Chevron",
+        "epic": "CVX",
+        "symbol": "CVX",
+        "sector": "Energy",
+        "yahooName": "Chevron Corporation"
+      },
+      {
+        "name": "Cisco",
+        "epic": "CSCO",
+        "symbol": "CSCO",
+        "sector": "Information Technology",
+        "yahooName": "Cisco Systems, Inc."
+      },
+      {
+        "name": "Coca-Cola",
+        "epic": "KO",
+        "symbol": "KO",
+        "sector": "Consumer Staples",
+        "yahooName": "Coca-Cola Company (The)"
+      },
+      {
+        "name": "Disney",
+        "epic": "DIS",
+        "symbol": "DIS",
+        "sector": "Communication Services",
+        "yahooName": "Walt Disney Company (The)"
+      },
+      {
+        "name": "Goldman Sachs",
+        "epic": "GS",
+        "symbol": "GS",
+        "sector": "Financials",
+        "yahooName": "Goldman Sachs Group, Inc. (The)"
+      },
+      {
+        "name": "Home Depot",
+        "epic": "HD",
+        "symbol": "HD",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Home Depot, Inc. (The)"
+      },
+      {
+        "name": "Honeywell Technologies",
+        "epic": "HON",
+        "symbol": "HON",
+        "sector": "Industrials",
+        "yahooName": "Honeywell International Inc."
+      },
+      {
+        "name": "IBM",
+        "epic": "IBM",
+        "symbol": "IBM",
+        "sector": "Information Technology",
+        "yahooName": "International Business Machines"
+      },
+      {
+        "name": "Johnson & Johnson",
+        "epic": "JNJ",
+        "symbol": "JNJ",
+        "sector": "Health Care",
+        "yahooName": "Johnson & Johnson"
+      },
+      {
+        "name": "JPMorgan Chase",
+        "epic": "JPM",
+        "symbol": "JPM",
+        "sector": "Financials",
+        "yahooName": "JP Morgan Chase & Co."
+      },
+      {
+        "name": "McDonald's",
+        "epic": "MCD",
+        "symbol": "MCD",
+        "sector": "Consumer Discretionary",
+        "yahooName": "McDonald's Corporation"
+      },
+      {
+        "name": "Merck",
+        "epic": "MRK",
+        "symbol": "MRK",
+        "sector": "Health Care",
+        "yahooName": "Merck & Company, Inc."
+      },
+      {
+        "name": "Microsoft",
+        "epic": "MSFT",
+        "symbol": "MSFT",
+        "sector": "Information Technology",
+        "yahooName": "Microsoft Corporation"
+      },
+      {
+        "name": "Nike",
+        "epic": "NKE",
+        "symbol": "NKE",
+        "sector": "Consumer Discretionary",
+        "yahooName": "Nike, Inc."
+      },
+      {
+        "name": "Nvidia",
+        "epic": "NVDA",
+        "symbol": "NVDA",
+        "sector": "Information Technology",
+        "yahooName": "NVIDIA Corporation"
+      },
+      {
+        "name": "Procter & Gamble",
+        "epic": "PG",
+        "symbol": "PG",
+        "sector": "Consumer Staples",
+        "yahooName": "Procter & Gamble Company (The)"
+      },
+      {
+        "name": "Salesforce",
+        "epic": "CRM",
+        "symbol": "CRM",
+        "sector": "Information Technology",
+        "yahooName": "Salesforce, Inc."
+      },
+      {
+        "name": "Sherwin-Williams",
+        "epic": "SHW",
+        "symbol": "SHW",
+        "sector": "Materials",
+        "yahooName": "Sherwin-Williams Company (The)"
+      },
+      {
+        "name": "Travelers",
+        "epic": "TRV",
+        "symbol": "TRV",
+        "sector": "Financials",
+        "yahooName": "The Travelers Companies, Inc."
+      },
+      {
+        "name": "UnitedHealth Group",
+        "epic": "UNH",
+        "symbol": "UNH",
+        "sector": "Health Care",
+        "yahooName": "UnitedHealth Group Incorporated"
+      },
+      {
+        "name": "Visa",
+        "epic": "V",
+        "symbol": "V",
+        "sector": "Financials",
+        "yahooName": "Visa Inc."
+      },
+      {
+        "name": "Walmart",
+        "epic": "WMT",
+        "symbol": "WMT",
+        "sector": "Consumer Staples",
+        "yahooName": "Walmart Inc."
+      }
+    ],
+    "NIFTY50": [
+      {
+        "name": "Adani Enterprises",
+        "epic": "ADANIENT",
+        "symbol": "ADANIENT.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "ADANI ENTERPRISES LIMITED"
+      },
+      {
+        "name": "Adani Ports & SEZ",
+        "epic": "ADANIPORTS",
+        "symbol": "ADANIPORTS.NS",
+        "sector": "Services",
+        "yahooName": "ADANI PORT & SEZ LTD"
+      },
+      {
+        "name": "Apollo Hospitals",
+        "epic": "APOLLOHOSP",
+        "symbol": "APOLLOHOSP.NS",
+        "sector": "Healthcare",
+        "yahooName": "APOLLO HOSPITALS ENTER. L"
+      },
+      {
+        "name": "Asian Paints",
+        "epic": "ASIANPAINT",
+        "symbol": "ASIANPAINT.NS",
+        "sector": "Consumer Durables",
+        "yahooName": "ASIAN PAINTS LIMITED"
+      },
+      {
+        "name": "Axis Bank",
+        "epic": "AXISBANK",
+        "symbol": "AXISBANK.NS",
+        "sector": "Financial Services",
+        "yahooName": "AXIS BANK LIMITED"
+      },
+      {
+        "name": "Bajaj Auto",
+        "epic": "BAJAJ-AUTO",
+        "symbol": "BAJAJ-AUTO.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "BAJAJ AUTO LIMITED"
+      },
+      {
+        "name": "Bajaj Finance",
+        "epic": "BAJFINANCE",
+        "symbol": "BAJFINANCE.NS",
+        "sector": "Financial Services",
+        "yahooName": "BAJAJ FINANCE LIMITED"
+      },
+      {
+        "name": "Bajaj Finserv",
+        "epic": "BAJAJFINSV",
+        "symbol": "BAJAJFINSV.NS",
+        "sector": "Financial Services",
+        "yahooName": "BAJAJ FINSERV LTD."
+      },
+      {
+        "name": "Bharat Electronics",
+        "epic": "BEL",
+        "symbol": "BEL.NS",
+        "sector": "Capital Goods",
+        "yahooName": "BHARAT ELECTRONICS LTD"
+      },
+      {
+        "name": "Bharti Airtel",
+        "epic": "BHARTIARTL",
+        "symbol": "BHARTIARTL.NS",
+        "sector": "Telecommunication",
+        "yahooName": "BHARTI AIRTEL LIMITED"
+      },
+      {
+        "name": "BSE",
+        "epic": "BSE",
+        "symbol": "BSE.NS",
+        "sector": "Financial Services",
+        "yahooName": "BSE LIMITED"
+      },
+      {
+        "name": "Cipla",
+        "epic": "CIPLA",
+        "symbol": "CIPLA.NS",
+        "sector": "Healthcare",
+        "yahooName": "CIPLA LTD"
+      },
+      {
+        "name": "Coal India",
+        "epic": "COALINDIA",
+        "symbol": "COALINDIA.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "COAL INDIA LTD"
+      },
+      {
+        "name": "Dr. Reddy's Laboratories",
+        "epic": "DRREDDY",
+        "symbol": "DRREDDY.NS",
+        "sector": "Healthcare",
+        "yahooName": "DR. REDDY S LABORATORIES"
+      },
+      {
+        "name": "Eicher Motors",
+        "epic": "EICHERMOT",
+        "symbol": "EICHERMOT.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "EICHER MOTORS LTD"
+      },
+      {
+        "name": "Eternal",
+        "epic": "ETERNAL",
+        "symbol": "ETERNAL.NS",
+        "sector": "Consumer Services",
+        "yahooName": "ETERNAL LIMITED"
+      },
+      {
+        "name": "Grasim Industries",
+        "epic": "GRASIM",
+        "symbol": "GRASIM.NS",
+        "sector": "Construction Materials",
+        "yahooName": "GRASIM INDUSTRIES LTD"
+      },
+      {
+        "name": "HCLTech",
+        "epic": "HCLTECH",
+        "symbol": "HCLTECH.NS",
+        "sector": "Information Technology",
+        "yahooName": "HCL TECHNOLOGIES LTD"
+      },
+      {
+        "name": "HDFC Bank",
+        "epic": "HDFCBANK",
+        "symbol": "HDFCBANK.NS",
+        "sector": "Financial Services",
+        "yahooName": "HDFC BANK LTD"
+      },
+      {
+        "name": "HDFC Life",
+        "epic": "HDFCLIFE",
+        "symbol": "HDFCLIFE.NS",
+        "sector": "Financial Services",
+        "yahooName": "HDFC LIFE INS CO LTD"
+      },
+      {
+        "name": "Hindalco Industries",
+        "epic": "HINDALCO",
+        "symbol": "HINDALCO.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "HINDALCO  INDUSTRIES  LTD"
+      },
+      {
+        "name": "Hindustan Unilever",
+        "epic": "HINDUNILVR",
+        "symbol": "HINDUNILVR.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "HINDUSTAN UNILEVER LTD."
+      },
+      {
+        "name": "ICICI Bank",
+        "epic": "ICICIBANK",
+        "symbol": "ICICIBANK.NS",
+        "sector": "Financial Services",
+        "yahooName": "ICICI BANK LTD."
+      },
+      {
+        "name": "IndiGo",
+        "epic": "INDIGO",
+        "symbol": "INDIGO.NS",
+        "sector": "Services",
+        "yahooName": "INTERGLOBE AVIATION LTD"
+      },
+      {
+        "name": "Infosys",
+        "epic": "INFY",
+        "symbol": "INFY.NS",
+        "sector": "Information Technology",
+        "yahooName": "INFOSYS LIMITED"
+      },
+      {
+        "name": "ITC",
+        "epic": "ITC",
+        "symbol": "ITC.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "ITC LTD"
+      },
+      {
+        "name": "Jio Financial Services",
+        "epic": "JIOFIN",
+        "symbol": "JIOFIN.NS",
+        "sector": "Financial Services",
+        "yahooName": "JIO FIN SERVICES LTD"
+      },
+      {
+        "name": "JSW Steel",
+        "epic": "JSWSTEEL",
+        "symbol": "JSWSTEEL.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "JSW STEEL LIMITED"
+      },
+      {
+        "name": "Kotak Mahindra Bank",
+        "epic": "KOTAKBANK",
+        "symbol": "KOTAKBANK.NS",
+        "sector": "Financial Services",
+        "yahooName": "KOTAK MAHINDRA BANK LTD"
+      },
+      {
+        "name": "Larsen & Toubro",
+        "epic": "LT",
+        "symbol": "LT.NS",
+        "sector": "Construction",
+        "yahooName": "LARSEN & TOUBRO LTD."
+      },
+      {
+        "name": "Mahindra & Mahindra",
+        "epic": "M&M",
+        "symbol": "M&M.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "MAHINDRA & MAHINDRA LTD"
+      },
+      {
+        "name": "Maruti Suzuki",
+        "epic": "MARUTI",
+        "symbol": "MARUTI.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "MARUTI SUZUKI INDIA LTD."
+      },
+      {
+        "name": "Max Healthcare",
+        "epic": "MAXHEALTH",
+        "symbol": "MAXHEALTH.NS",
+        "sector": "Healthcare",
+        "yahooName": "MAX HEALTHCARE INS LTD"
+      },
+      {
+        "name": "Nestlé India",
+        "epic": "NESTLEIND",
+        "symbol": "NESTLEIND.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "NESTLE INDIA LIMITED"
+      },
+      {
+        "name": "NTPC",
+        "epic": "NTPC",
+        "symbol": "NTPC.NS",
+        "sector": "Power",
+        "yahooName": "NTPC LTD"
+      },
+      {
+        "name": "Oil and Natural Gas Corporation",
+        "epic": "ONGC",
+        "symbol": "ONGC.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "OIL AND NATURAL GAS CORP."
+      },
+      {
+        "name": "Power Grid",
+        "epic": "POWERGRID",
+        "symbol": "POWERGRID.NS",
+        "sector": "Power",
+        "yahooName": "POWER GRID CORP. LTD."
+      },
+      {
+        "name": "Reliance Industries",
+        "epic": "RELIANCE",
+        "symbol": "RELIANCE.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "RELIANCE INDUSTRIES LTD"
+      },
+      {
+        "name": "SBI Life Insurance Company",
+        "epic": "SBILIFE",
+        "symbol": "SBILIFE.NS",
+        "sector": "Financial Services",
+        "yahooName": "SBI LIFE INSURANCE CO LTD"
+      },
+      {
+        "name": "Shriram Finance",
+        "epic": "SHRIRAMFIN",
+        "symbol": "SHRIRAMFIN.NS",
+        "sector": "Financial Services",
+        "yahooName": "SHRIRAM FINANCE LIMITED"
+      },
+      {
+        "name": "State Bank of India",
+        "epic": "SBIN",
+        "symbol": "SBIN.NS",
+        "sector": "Financial Services",
+        "yahooName": "STATE BANK OF INDIA"
+      },
+      {
+        "name": "Sun Pharma",
+        "epic": "SUNPHARMA",
+        "symbol": "SUNPHARMA.NS",
+        "sector": "Healthcare",
+        "yahooName": "SUN PHARMACEUTICAL IND L"
+      },
+      {
+        "name": "Tata Consultancy Services",
+        "epic": "TCS",
+        "symbol": "TCS.NS",
+        "sector": "Information Technology",
+        "yahooName": "TATA CONSULTANCY SERV LT"
+      },
+      {
+        "name": "Tata Consumer Products",
+        "epic": "TATACONSUM",
+        "symbol": "TATACONSUM.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "TATA CONSUMER PRODUCT LTD"
+      },
+      {
+        "name": "Tata Motors Passenger Vehicles",
+        "epic": "TMPV",
+        "symbol": "TMPV.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "TATA MOTORS PASS VEH LTD"
+      },
+      {
+        "name": "Tata Steel",
+        "epic": "TATASTEEL",
+        "symbol": "TATASTEEL.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "TATA STEEL LIMITED"
+      },
+      {
+        "name": "Tech Mahindra",
+        "epic": "TECHM",
+        "symbol": "TECHM.NS",
+        "sector": "Information Technology",
+        "yahooName": "TECH MAHINDRA LIMITED"
+      },
+      {
+        "name": "Titan Company",
+        "epic": "TITAN",
+        "symbol": "TITAN.NS",
+        "sector": "Consumer Durables",
+        "yahooName": "TITAN COMPANY LIMITED"
+      },
+      {
+        "name": "Trent",
+        "epic": "TRENT",
+        "symbol": "TRENT.NS",
+        "sector": "Consumer Services",
+        "yahooName": "TRENT LTD"
+      },
+      {
+        "name": "UltraTech Cement",
+        "epic": "ULTRACEMCO",
+        "symbol": "ULTRACEMCO.NS",
+        "sector": "Construction Materials",
+        "yahooName": "ULTRATECH CEMENT LIMITED"
+      }
+    ],
+    "SENSEX": [
+      {
+        "name": "Adani Ports & SEZ",
+        "epic": "ADANIPORTS",
+        "symbol": "ADANIPORTS.NS",
+        "sector": "Ports",
+        "yahooName": "ADANI PORT & SEZ LTD"
+      },
+      {
+        "name": "Asian Paints",
+        "epic": "ASIANPAINT",
+        "symbol": "ASIANPAINT.NS",
+        "sector": "Consumer Durables",
+        "yahooName": "ASIAN PAINTS LIMITED"
+      },
+      {
+        "name": "Axis Bank",
+        "epic": "AXISBANK",
+        "symbol": "AXISBANK.NS",
+        "sector": "Banks",
+        "yahooName": "AXIS BANK LIMITED"
+      },
+      {
+        "name": "Bajaj Finance",
+        "epic": "BAJFINANCE",
+        "symbol": "BAJFINANCE.NS",
+        "sector": "Finance",
+        "yahooName": "BAJAJ FINANCE LIMITED"
+      },
+      {
+        "name": "Bajaj Finserv",
+        "epic": "BAJAJFINSV",
+        "symbol": "BAJAJFINSV.NS",
+        "sector": "Finance",
+        "yahooName": "BAJAJ FINSERV LTD."
+      },
+      {
+        "name": "Bharat Electronics",
+        "epic": "BEL",
+        "symbol": "BEL.NS",
+        "sector": "Aerospace & Defence",
+        "yahooName": "BHARAT ELECTRONICS LTD"
+      },
+      {
+        "name": "Bharti Airtel",
+        "epic": "BHARTIARTL",
+        "symbol": "BHARTIARTL.NS",
+        "sector": "Telecommunication",
+        "yahooName": "BHARTI AIRTEL LIMITED"
+      },
+      {
+        "name": "Eternal",
+        "epic": "ETERNAL",
+        "symbol": "ETERNAL.NS",
+        "sector": "Retailing",
+        "yahooName": "ETERNAL LIMITED"
+      },
+      {
+        "name": "HCLTech",
+        "epic": "HCLTECH",
+        "symbol": "HCLTECH.NS",
+        "sector": "IT",
+        "yahooName": "HCL TECHNOLOGIES LTD"
+      },
+      {
+        "name": "HDFC Bank",
+        "epic": "HDFCBANK",
+        "symbol": "HDFCBANK.NS",
+        "sector": "Banks",
+        "yahooName": "HDFC BANK LTD"
+      },
+      {
+        "name": "Hindustan Unilever",
+        "epic": "HINDUNILVR",
+        "symbol": "HINDUNILVR.NS",
+        "sector": "FMCG",
+        "yahooName": "HINDUSTAN UNILEVER LTD."
+      },
+      {
+        "name": "ICICI Bank",
+        "epic": "ICICIBANK",
+        "symbol": "ICICIBANK.NS",
+        "sector": "Banks",
+        "yahooName": "ICICI BANK LTD."
+      },
+      {
+        "name": "IndiGo",
+        "epic": "INDIGO",
+        "symbol": "INDIGO.NS",
+        "sector": "Airlines",
+        "yahooName": "INTERGLOBE AVIATION LTD"
+      },
+      {
+        "name": "Infosys",
+        "epic": "INFY",
+        "symbol": "INFY.NS",
+        "sector": "IT",
+        "yahooName": "INFOSYS LIMITED"
+      },
+      {
+        "name": "ITC",
+        "epic": "ITC",
+        "symbol": "ITC.NS",
+        "sector": "FMCG",
+        "yahooName": "ITC LTD"
+      },
+      {
+        "name": "Kotak Mahindra Bank",
+        "epic": "KOTAKBANK",
+        "symbol": "KOTAKBANK.NS",
+        "sector": "Banks",
+        "yahooName": "KOTAK MAHINDRA BANK LTD"
+      },
+      {
+        "name": "Larsen & Toubro",
+        "epic": "LT",
+        "symbol": "LT.NS",
+        "sector": "Construction",
+        "yahooName": "LARSEN & TOUBRO LTD."
+      },
+      {
+        "name": "Mahindra & Mahindra",
+        "epic": "M&M",
+        "symbol": "M&M.NS",
+        "sector": "Automobiles",
+        "yahooName": "MAHINDRA & MAHINDRA LTD"
+      },
+      {
+        "name": "Maruti Suzuki",
+        "epic": "MARUTI",
+        "symbol": "MARUTI.NS",
+        "sector": "Automobiles",
+        "yahooName": "MARUTI SUZUKI INDIA LTD."
+      },
+      {
+        "name": "NTPC",
+        "epic": "NTPC",
+        "symbol": "NTPC.NS",
+        "sector": "Power",
+        "yahooName": "NTPC LTD"
+      },
+      {
+        "name": "Power Grid",
+        "epic": "POWERGRID",
+        "symbol": "POWERGRID.NS",
+        "sector": "Power",
+        "yahooName": "POWER GRID CORP. LTD."
+      },
+      {
+        "name": "Reliance Industries",
+        "epic": "RELIANCE",
+        "symbol": "RELIANCE.NS",
+        "sector": "Petroleum",
+        "yahooName": "RELIANCE INDUSTRIES LTD"
+      },
+      {
+        "name": "State Bank of India",
+        "epic": "SBIN",
+        "symbol": "SBIN.NS",
+        "sector": "Banks",
+        "yahooName": "STATE BANK OF INDIA"
+      },
+      {
+        "name": "Sun Pharma",
+        "epic": "SUNPHARMA",
+        "symbol": "SUNPHARMA.NS",
+        "sector": "Pharmaceuticals",
+        "yahooName": "SUN PHARMACEUTICAL IND L"
+      },
+      {
+        "name": "Tata Consultancy Services",
+        "epic": "TCS",
+        "symbol": "TCS.NS",
+        "sector": "IT",
+        "yahooName": "TATA CONSULTANCY SERV LT"
+      },
+      {
+        "name": "Tata Steel",
+        "epic": "TATASTEEL",
+        "symbol": "TATASTEEL.NS",
+        "sector": "Metals",
+        "yahooName": "TATA STEEL LIMITED"
+      },
+      {
+        "name": "Tech Mahindra",
+        "epic": "TECHM",
+        "symbol": "TECHM.NS",
+        "sector": "IT",
+        "yahooName": "TECH MAHINDRA LIMITED"
+      },
+      {
+        "name": "Titan Company",
+        "epic": "TITAN",
+        "symbol": "TITAN.NS",
+        "sector": "Consumer Durables",
+        "yahooName": "TITAN COMPANY LIMITED"
+      },
+      {
+        "name": "Trent",
+        "epic": "TRENT",
+        "symbol": "TRENT.NS",
+        "sector": "Retailing",
+        "yahooName": "TRENT LTD"
+      },
+      {
+        "name": "UltraTech Cement",
+        "epic": "ULTRACEMCO",
+        "symbol": "ULTRACEMCO.NS",
+        "sector": "Cement",
+        "yahooName": "ULTRATECH CEMENT LIMITED"
+      }
+    ],
+    "NIFTYNEXT50": [
+      {
+        "name": "ABB India",
+        "epic": "ABB",
+        "symbol": "ABB.NS",
+        "sector": "Capital Goods",
+        "yahooName": "ABB INDIA LIMITED"
+      },
+      {
+        "name": "Adani Energy Solutions",
+        "epic": "ADANIENSOL",
+        "symbol": "ADANIENSOL.NS",
+        "sector": "Power",
+        "yahooName": "ADANI ENERGY SOLUTION LTD"
+      },
+      {
+        "name": "Adani Green Energy",
+        "epic": "ADANIGREEN",
+        "symbol": "ADANIGREEN.NS",
+        "sector": "Power",
+        "yahooName": "ADANI GREEN ENERGY LTD"
+      },
+      {
+        "name": "Adani Power",
+        "epic": "ADANIPOWER",
+        "symbol": "ADANIPOWER.NS",
+        "sector": "Power",
+        "yahooName": "ADANI POWER LTD"
+      },
+      {
+        "name": "Ambuja Cements",
+        "epic": "AMBUJACEM",
+        "symbol": "AMBUJACEM.NS",
+        "sector": "Construction Materials",
+        "yahooName": "AMBUJA CEMENTS LTD"
+      },
+      {
+        "name": "Bajaj Holdings",
+        "epic": "BAJAJHLDNG",
+        "symbol": "BAJAJHLDNG.NS",
+        "sector": "Financial Services",
+        "yahooName": "BAJAJ HOLDINGS & INVS LTD"
+      },
+      {
+        "name": "Bank of Baroda",
+        "epic": "BANKBARODA",
+        "symbol": "BANKBARODA.NS",
+        "sector": "Financial Services",
+        "yahooName": "BANK OF BARODA"
+      },
+      {
+        "name": "Bharat Petroleum",
+        "epic": "BPCL",
+        "symbol": "BPCL.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "BHARAT PETROLEUM CORP  LT"
+      },
+      {
+        "name": "Britannia Industries",
+        "epic": "BRITANNIA",
+        "symbol": "BRITANNIA.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "BRITANNIA INDUSTRIES LTD"
+      },
+      {
+        "name": "Bosch",
+        "epic": "BOSCHLTD",
+        "symbol": "BOSCHLTD.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "BOSCH LIMITED"
+      },
+      {
+        "name": "Canara Bank",
+        "epic": "CANBK",
+        "symbol": "CANBK.NS",
+        "sector": "Financial Services",
+        "yahooName": "CANARA BANK"
+      },
+      {
+        "name": "CG Power and Industrial Solutions",
+        "epic": "CGPOWER",
+        "symbol": "CGPOWER.NS",
+        "sector": "Capital Goods",
+        "yahooName": "CG POWER AND IND SOL LTD"
+      },
+      {
+        "name": "Cholamandalam",
+        "epic": "CHOLAFIN",
+        "symbol": "CHOLAFIN.NS",
+        "sector": "Financial Services",
+        "yahooName": "CHOLAMANDALAM IN & FIN CO"
+      },
+      {
+        "name": "Cummins India",
+        "epic": "CUMMINSIND",
+        "symbol": "CUMMINSIND.NS",
+        "sector": "Capital Goods",
+        "yahooName": "CUMMINS INDIA LTD"
+      },
+      {
+        "name": "Divi's Laboratories",
+        "epic": "DIVISLAB",
+        "symbol": "DIVISLAB.NS",
+        "sector": "Healthcare",
+        "yahooName": "DIVI S LABORATORIES LTD"
+      },
+      {
+        "name": "DLF",
+        "epic": "DLF",
+        "symbol": "DLF.NS",
+        "sector": "Realty",
+        "yahooName": "DLF LIMITED"
+      },
+      {
+        "name": "DMart",
+        "epic": "DMART",
+        "symbol": "DMART.NS",
+        "sector": "Consumer Services",
+        "yahooName": "AVENUE SUPERMARTS LIMITED"
+      },
+      {
+        "name": "GAIL",
+        "epic": "GAIL",
+        "symbol": "GAIL.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "GAIL (INDIA) LTD"
+      },
+      {
+        "name": "Godrej Consumer Products",
+        "epic": "GODREJCP",
+        "symbol": "GODREJCP.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "GODREJ CONSUMER PRODUCTS"
+      },
+      {
+        "name": "HDFC Asset Management",
+        "epic": "HDFCAMC",
+        "symbol": "HDFCAMC.NS",
+        "sector": "Financial Services",
+        "yahooName": "HDFC AMC LIMITED"
+      },
+      {
+        "name": "Hindustan Aeronautics",
+        "epic": "HAL",
+        "symbol": "HAL.NS",
+        "sector": "Capital Goods",
+        "yahooName": "HINDUSTAN AERONAUTICS LTD"
+      },
+      {
+        "name": "Hindustan Zinc",
+        "epic": "HINDZINC",
+        "symbol": "HINDZINC.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "HINDUSTAN ZINC LIMITED"
+      },
+      {
+        "name": "Hyundai Motor India",
+        "epic": "HYUNDAI",
+        "symbol": "HYUNDAI.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "HYUNDAI MOTOR INDIA LTD"
+      },
+      {
+        "name": "Indian Hotels Company",
+        "epic": "INDHOTEL",
+        "symbol": "INDHOTEL.NS",
+        "sector": "Consumer Services",
+        "yahooName": "THE INDIAN HOTELS CO. LTD"
+      },
+      {
+        "name": "Indian Oil Corporation",
+        "epic": "IOC",
+        "symbol": "IOC.NS",
+        "sector": "Oil, Gas & Consumable Fuels",
+        "yahooName": "INDIAN OIL CORP LTD"
+      },
+      {
+        "name": "IRFC",
+        "epic": "IRFC",
+        "symbol": "IRFC.NS",
+        "sector": "Financial Services",
+        "yahooName": "INDIAN RAILWAY FIN CORP L"
+      },
+      {
+        "name": "Jindal Steel",
+        "epic": "JINDALSTEL",
+        "symbol": "JINDALSTEL.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "JINDAL STEEL LIMITED"
+      },
+      {
+        "name": "Lodha",
+        "epic": "LODHA",
+        "symbol": "LODHA.NS",
+        "sector": "Realty",
+        "yahooName": "LODHA DEVELOPERS LIMITED"
+      },
+      {
+        "name": "LTM",
+        "epic": "LTM",
+        "symbol": "LTM.NS",
+        "sector": "Information Technology",
+        "yahooName": "LTM LIMITED"
+      },
+      {
+        "name": "Mazagon Dock Shipbuilders",
+        "epic": "MAZDOCK",
+        "symbol": "MAZDOCK.NS",
+        "sector": "Capital Goods",
+        "yahooName": "MAZAGON DOCK SHIPBUIL LTD"
+      },
+      {
+        "name": "Muthoot Finance",
+        "epic": "MUTHOOTFIN",
+        "symbol": "MUTHOOTFIN.NS",
+        "sector": "Financial Services",
+        "yahooName": "MUTHOOT FINANCE LIMITED"
+      },
+      {
+        "name": "Pidilite Industries",
+        "epic": "PIDILITIND",
+        "symbol": "PIDILITIND.NS",
+        "sector": "Chemicals",
+        "yahooName": "PIDILITE INDUSTRIES LTD"
+      },
+      {
+        "name": "Power Finance Corporation",
+        "epic": "PFC",
+        "symbol": "PFC.NS",
+        "sector": "Financial Services",
+        "yahooName": "POWER FIN CORP LTD."
+      },
+      {
+        "name": "Punjab National Bank",
+        "epic": "PNB",
+        "symbol": "PNB.NS",
+        "sector": "Financial Services",
+        "yahooName": "PUNJAB NATIONAL BANK"
+      },
+      {
+        "name": "REC",
+        "epic": "RECLTD",
+        "symbol": "RECLTD.NS",
+        "sector": "Financial Services",
+        "yahooName": "REC LIMITED"
+      },
+      {
+        "name": "Samvardhana Motherson",
+        "epic": "MOTHERSON",
+        "symbol": "MOTHERSON.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "SAMVRDHNA MTHRSN INTL LTD"
+      },
+      {
+        "name": "Shree Cement",
+        "epic": "SHREECEM",
+        "symbol": "SHREECEM.NS",
+        "sector": "Construction Materials",
+        "yahooName": "SHREE CEMENT LIMITED"
+      },
+      {
+        "name": "Siemens",
+        "epic": "SIEMENS",
+        "symbol": "SIEMENS.NS",
+        "sector": "Capital Goods",
+        "yahooName": "SIEMENS LTD"
+      },
+      {
+        "name": "Siemens Energy",
+        "epic": "ENRIN",
+        "symbol": "ENRIN.NS",
+        "sector": "Capital Goods",
+        "yahooName": "SIEMENS ENERGY INDIA LTD"
+      },
+      {
+        "name": "Solar Industries",
+        "epic": "SOLARINDS",
+        "symbol": "SOLARINDS.NS",
+        "sector": "Chemicals",
+        "yahooName": "SOLAR INDUSTRIES (I) LTD"
+      },
+      {
+        "name": "Tata Capital",
+        "epic": "TATACAP",
+        "symbol": "TATACAP.NS",
+        "sector": "Financial Services",
+        "yahooName": "TATA CAPITAL LIMITED"
+      },
+      {
+        "name": "Tata Motors",
+        "epic": "TMCV",
+        "symbol": "TMCV.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "TATA MOTORS LIMITED"
+      },
+      {
+        "name": "Tata Power",
+        "epic": "TATAPOWER",
+        "symbol": "TATAPOWER.NS",
+        "sector": "Power",
+        "yahooName": "TATA POWER CO LTD"
+      },
+      {
+        "name": "Torrent Pharmaceuticals",
+        "epic": "TORNTPHARM",
+        "symbol": "TORNTPHARM.NS",
+        "sector": "Healthcare",
+        "yahooName": "TORRENT PHARMACEUTICALS L"
+      },
+      {
+        "name": "TVS Motor Company",
+        "epic": "TVSMOTOR",
+        "symbol": "TVSMOTOR.NS",
+        "sector": "Automobile and Auto Components",
+        "yahooName": "TVS MOTOR COMPANY  LTD"
+      },
+      {
+        "name": "Union Bank of India",
+        "epic": "UNIONBANK",
+        "symbol": "UNIONBANK.NS",
+        "sector": "Financial Services",
+        "yahooName": "UNION BANK OF INDIA"
+      },
+      {
+        "name": "United Spirits",
+        "epic": "UNITDSPR",
+        "symbol": "UNITDSPR.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "UNITED SPIRITS LIMITED"
+      },
+      {
+        "name": "Varun Beverages",
+        "epic": "VBL",
+        "symbol": "VBL.NS",
+        "sector": "Fast Moving Consumer Goods",
+        "yahooName": "VARUN BEVERAGES LIMITED"
+      },
+      {
+        "name": "Vedanta",
+        "epic": "VEDL",
+        "symbol": "VEDL.NS",
+        "sector": "Metals & Mining",
+        "yahooName": "VEDANTA LIMITED"
+      },
+      {
+        "name": "Zydus Lifesciences",
+        "epic": "ZYDUSLIFE",
+        "symbol": "ZYDUSLIFE.NS",
+        "sector": "Healthcare",
+        "yahooName": "ZYDUS LIFESCIENCES LTD"
+      }
+    ],
+    "NIFTYBANK": [
+      {
+        "name": "HDFC Bank",
+        "epic": "HDFCBANK",
+        "symbol": "HDFCBANK.NS",
+        "sector": "Banking",
+        "yahooName": "HDFC BANK LTD"
+      },
+      {
+        "name": "ICICI Bank",
+        "epic": "ICICIBANK",
+        "symbol": "ICICIBANK.NS",
+        "sector": "Banking",
+        "yahooName": "ICICI BANK LTD."
+      },
+      {
+        "name": "State Bank of India",
+        "epic": "SBIN",
+        "symbol": "SBIN.NS",
+        "sector": "Banking",
+        "yahooName": "STATE BANK OF INDIA"
+      },
+      {
+        "name": "Axis Bank",
+        "epic": "AXISBANK",
+        "symbol": "AXISBANK.NS",
+        "sector": "Banking",
+        "yahooName": "AXIS BANK LIMITED"
+      },
+      {
+        "name": "Kotak Mahindra Bank",
+        "epic": "KOTAKBANK",
+        "symbol": "KOTAKBANK.NS",
+        "sector": "Banking",
+        "yahooName": "KOTAK MAHINDRA BANK LTD"
+      },
+      {
+        "name": "IndusInd Bank",
+        "epic": "INDUSINDBK",
+        "symbol": "INDUSINDBK.NS",
+        "sector": "Banking",
+        "yahooName": "INDUSIND BANK LIMITED"
+      },
+      {
+        "name": "Bank of Baroda",
+        "epic": "BANKBARODA",
+        "symbol": "BANKBARODA.NS",
+        "sector": "Banking",
+        "yahooName": "BANK OF BARODA"
+      },
+      {
+        "name": "Punjab National Bank",
+        "epic": "PNB",
+        "symbol": "PNB.NS",
+        "sector": "Banking",
+        "yahooName": "PUNJAB NATIONAL BANK"
+      },
+      {
+        "name": "Canara Bank",
+        "epic": "CANBK",
+        "symbol": "CANBK.NS",
+        "sector": "Banking",
+        "yahooName": "CANARA BANK"
+      },
+      {
+        "name": "Federal Bank",
+        "epic": "FEDERALBNK",
+        "symbol": "FEDERALBNK.NS",
+        "sector": "Banking",
+        "yahooName": "FEDERAL BANK LTD"
+      },
+      {
+        "name": "IDFC First Bank",
+        "epic": "IDFCFIRSTB",
+        "symbol": "IDFCFIRSTB.NS",
+        "sector": "Banking",
+        "yahooName": "IDFC FIRST BANK LIMITED"
+      },
+      {
+        "name": "AU Small Finance Bank",
+        "epic": "AUBANK",
+        "symbol": "AUBANK.NS",
+        "sector": "Banking",
+        "yahooName": "AU SMALL FINANCE BANK LTD"
       }
     ]
   }
