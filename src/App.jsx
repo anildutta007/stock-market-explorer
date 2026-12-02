@@ -20,6 +20,7 @@ import {
   saveFollowing,
   PERIODS
 } from './lib/market-data.js';
+import { formatMarketTime } from './utils/format.js';
 
 const VALID_INDICES = new Set(['FTSE100', 'FTSE250', 'FTSE350', 'FTSESMALL', 'FTSEALL', 'FTSEAIM']);
 const VALID_PERIODS = new Set(PERIODS.map((p) => p.id));
@@ -155,6 +156,14 @@ export default function App() {
     indices.find((i) => i.id === selectedIndexId) || constituentData?.index || null;
   const activeIndexName = activeIndexMeta?.name || 'FTSE 100';
   const isMarketOpen = activeIndexMeta?.marketState === 'REGULAR';
+  const delayMins = activeIndexMeta?.exchangeDataDelayedBy ?? 15;
+  const indexQuoteTime = formatMarketTime(activeIndexMeta?.regularMarketTime);
+  const statusLabel = isMarketOpen
+    ? `Market open · ${delayMins} min delayed`
+    : 'Market closed · delayed';
+  const statusTooltip = indexQuoteTime
+    ? `${activeIndexName} quote as of ${indexQuoteTime} (${delayMins} min LSE exchange delay)`
+    : `London Stock Exchange quotes are ${delayMins} min delayed`;
 
   return (
     <div className="page-shell">
@@ -178,9 +187,9 @@ export default function App() {
               <span className="hide-xs">What is an index?</span>
             </button>
 
-            <div className={`status-pill ${isMarketOpen ? 'is-open' : ''}`}>
+            <div className={`status-pill ${isMarketOpen ? 'is-open' : ''}`} title={statusTooltip}>
               <span className="status-dot" aria-hidden="true" />
-              <span>{isMarketOpen ? 'Market open · live' : 'Market closed · delayed'}</span>
+              <span>{statusLabel}</span>
             </div>
 
             <button
@@ -267,9 +276,9 @@ export default function App() {
       <footer className="site-footer">
         <div className="site-footer-inner">
           <p>
-            Live and delayed London Stock Exchange market data provided via Yahoo Finance for
-            general information only — <strong>not financial advice</strong>. Share values can go
-            down as well as up.
+            London Stock Exchange market data (15 min delayed during trading hours) provided via
+            Yahoo Finance for general information only — <strong>not financial advice</strong>. Share
+            values can go down as well as up.
           </p>
         </div>
       </footer>

@@ -131,7 +131,8 @@ function normalizeQuote(q) {
     forwardPE: q.forwardPE ?? null,
     dividendYieldPct,
     marketState: q.marketState || 'CLOSED',
-    regularMarketTime: q.regularMarketTime || null
+    regularMarketTime: q.regularMarketTime || null,
+    exchangeDataDelayedBy: q.exchangeDataDelayedBy ?? 15
   };
 }
 

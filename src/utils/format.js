@@ -110,6 +110,40 @@ export function formatFullDate(isoDate) {
   });
 }
 
+export function formatMarketTime(unixSeconds) {
+  if (!unixSeconds || !Number.isFinite(unixSeconds)) return null;
+  const date = new Date(unixSeconds * 1000);
+  if (Number.isNaN(date.getTime())) return null;
+
+  const now = new Date();
+  const londonDayFmt = new Intl.DateTimeFormat('en-GB', {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    timeZone: 'Europe/London'
+  });
+  const isSameLondonDay = londonDayFmt.format(date) === londonDayFmt.format(now);
+
+  const timeStr = new Intl.DateTimeFormat('en-GB', {
+    hour: '2-digit',
+    minute: '2-digit',
+    timeZone: 'Europe/London',
+    timeZoneName: 'short'
+  }).format(date);
+
+  if (isSameLondonDay) {
+    return timeStr;
+  }
+
+  const dayStr = new Intl.DateTimeFormat('en-GB', {
+    day: '2-digit',
+    month: 'short',
+    timeZone: 'Europe/London'
+  }).format(date);
+
+  return `${dayStr}, ${timeStr}`;
+}
+
 export function downloadStockCsv(stock, history) {
   if (!history?.series?.length) return;
   const currency = history.currency || stock?.currency || 'GBp';

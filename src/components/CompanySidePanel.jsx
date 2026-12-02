@@ -14,7 +14,8 @@ import {
   Download,
   ChevronDown,
   ChevronUp,
-  Sparkles
+  Sparkles,
+  Clock
 } from 'lucide-react';
 import ChangeBadge from './ChangeBadge.jsx';
 import InfoTooltip from './InfoTooltip.jsx';
@@ -25,6 +26,7 @@ import {
   formatVolume,
   formatFullDate,
   formatShortDate,
+  formatMarketTime,
   downloadStockCsv
 } from '../utils/format.js';
 
@@ -108,6 +110,9 @@ export default function CompanySidePanel({
 
   const mcapGBP = quote?.marketCapGBP ?? company.marketCapGBP;
   const volume = quote?.volume ?? company.volume ?? stats.avgVolume;
+  const quoteTimeStr = formatMarketTime(quote?.regularMarketTime ?? company.regularMarketTime);
+  const delayMins = quote?.exchangeDataDelayedBy ?? company.exchangeDataDelayedBy ?? 15;
+  const isQuoteOpen = (quote?.marketState ?? company.marketState) === 'REGULAR';
 
   const exampleEnd =
     change3m != null && Number.isFinite(change3m)
@@ -154,6 +159,16 @@ export default function CompanySidePanel({
               <ChangeBadge value={changeToday} size="md" pill />
               <span className="muted-copy">today</span>
             </div>
+            {quoteTimeStr && (
+              <div className="sheet-timestamp">
+                <Clock size={13} className="shrink-0" aria-hidden="true" />
+                <span>
+                  {isQuoteOpen
+                    ? `Price as of ${quoteTimeStr} · ${delayMins} min delayed`
+                    : `Last close · ${quoteTimeStr}`}
+                </span>
+              </div>
+            )}
           </div>
 
           {/* 3-Month Chart Card */}

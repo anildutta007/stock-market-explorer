@@ -59,6 +59,7 @@ export async function handleIndices(req, res) {
         fiftyTwoWeekLow: q.fiftyTwoWeekLow ?? null,
         marketState: q.marketState || 'CLOSED',
         regularMarketTime: q.regularMarketTime || null,
+        exchangeDataDelayedBy: q.exchangeDataDelayedBy ?? 15,
         threeMonthChangePct: spark?.changePct ?? null,
         threeMonthHigh: spark?.high ?? null,
         threeMonthLow: spark?.low ?? null,
@@ -137,6 +138,8 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
         trailingPE: q.trailingPE ?? null,
         dividendYieldPct: q.dividendYieldPct ?? null,
         marketState: q.marketState || 'CLOSED',
+        regularMarketTime: q.regularMarketTime || null,
+        exchangeDataDelayedBy: q.exchangeDataDelayedBy ?? 15,
         threeMonthChangePct: spark?.changePct ?? null,
         threeMonthStartPrice: spark?.startPrice ?? null,
         threeMonthHigh: spark?.high ?? null,
@@ -211,6 +214,8 @@ export async function handleConstituents(req, res, explicitIndexId = null) {
         change: idxQ.change ?? null,
         changePercent: idxQ.changePercent ?? null,
         marketState: idxQ.marketState || 'CLOSED',
+        regularMarketTime: idxQ.regularMarketTime || null,
+        exchangeDataDelayedBy: idxQ.exchangeDataDelayedBy ?? 15,
         history: indexHistory
       },
       summary: {
